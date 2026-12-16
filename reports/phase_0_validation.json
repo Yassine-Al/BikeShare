@@ -1,0 +1,586 @@
+{
+  "phase": "0",
+  "step": "0.4",
+  "validated_at_utc": "2026-12-15T23:40:27.757634+00:00",
+  "global_status": "PASS",
+  "pending": [],
+  "platform": {
+    "validated_at": "2026-12-15T23:30:44.972709+00:00",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture_bits": 64,
+    "python": "3.13.15",
+    "sys_version": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:17:48) [MSC v.1942 64 bit (AMD64)]",
+    "sys_executable": ".\\.venv\\Scripts\\python.exe",
+    "sys_prefix": ".\\.venv",
+    "sys_base_prefix": "<USERPROFILE>\\.anaconda-desktop\\micromamba\\envs\\assistant",
+    "isolated": true,
+    "direct_count": 12,
+    "application_count": 146,
+    "installed_distribution_count": 147,
+    "pip": "26.2.1",
+    "previous_inventory_identical": true,
+    "all_distribution_origins_inside_venv": true,
+    "direct": {
+      "numpy": {
+        "version": "2.5.5",
+        "origin": ".venv\\Lib\\site-packages\\numpy\\__init__.py",
+        "status": "PASS"
+      },
+      "pandas": {
+        "version": "3.1.2",
+        "origin": ".venv\\Lib\\site-packages\\pandas\\__init__.py",
+        "status": "PASS"
+      },
+      "matplotlib": {
+        "version": "3.11.2",
+        "origin": ".venv\\Lib\\site-packages\\matplotlib\\__init__.py",
+        "status": "PASS"
+      },
+      "seaborn": {
+        "version": "0.13.2",
+        "origin": ".venv\\Lib\\site-packages\\seaborn\\__init__.py",
+        "status": "PASS"
+      },
+      "scikit-learn": {
+        "version": "1.9.1",
+        "origin": ".venv\\Lib\\site-packages\\sklearn\\__init__.py",
+        "status": "PASS"
+      },
+      "jupyterlab": {
+        "version": "4.6.7",
+        "origin": ".venv\\Lib\\site-packages\\jupyterlab\\__init__.py",
+        "status": "PASS"
+      },
+      "ipykernel": {
+        "version": "7.4.0",
+        "origin": ".venv\\Lib\\site-packages\\ipykernel\\__init__.py",
+        "status": "PASS"
+      },
+      "nbconvert": {
+        "version": "7.17.2",
+        "origin": ".venv\\Lib\\site-packages\\nbconvert\\__init__.py",
+        "status": "PASS"
+      },
+      "streamlit": {
+        "version": "1.68.0",
+        "origin": ".venv\\Lib\\site-packages\\streamlit\\__init__.py",
+        "status": "PASS"
+      },
+      "plotly": {
+        "version": "7.2.0",
+        "origin": ".venv\\Lib\\site-packages\\plotly\\__init__.py",
+        "status": "PASS"
+      },
+      "pytest": {
+        "version": "9.2.0",
+        "origin": ".venv\\Lib\\site-packages\\pytest\\__init__.py",
+        "status": "PASS"
+      },
+      "manim": {
+        "version": "0.22.1",
+        "origin": ".venv\\Lib\\site-packages\\manim\\__init__.py",
+        "status": "PASS"
+      }
+    }
+  },
+  "tools": {
+    "git": "git version 2.55.0.windows.5",
+    "jupyterlab": "4.6.7",
+    "streamlit": "1.68.0",
+    "manim": "0.22.1",
+    "miktex": "25.12",
+    "latex": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)",
+    "dvisvgm": "dvisvgm 3.4.3"
+  },
+  "dependencies": {
+    "status": "PASS",
+    "direct_count": 12,
+    "locked_application_count": 146,
+    "installed_with_pip_count": 147,
+    "unchanged_since_previous_inventory": true,
+    "requirements_unchanged": true,
+    "lock_unchanged": true,
+    "all_imports_from_venv": true,
+    "clean_resolution": {
+      "status": "PASS",
+      "packages": 146,
+      "dry_run": true,
+      "ignore_installed": true,
+      "real_new_environment_reproduction": false,
+      "source_exception": "srt: source Python pure ; autres distributions binaires",
+      "package_install_performed": false,
+      "command": ".\\.venv\\Scripts\\python.exe -m pip --isolated --disable-pip-version-check install --dry-run --ignore-installed --only-binary=:all: --no-binary=srt --no-cache-dir --index-url https://pypi.org/simple --report .\\.venv\\.step04-validation\\resolution.json -r requirements-lock.txt",
+      "returncode": 0,
+      "output_summary": "Would install Jinja2-3.1.6 ManimPango-0.7.1 MarkupSafe-3.0.4 PyYAML-6.0.4 Pygments-2.21.0 Send2Trash-2.2.0 altair-6.3.0 anyio-4.16.0 argon2-cffi-25.1.0 argon2-cffi-bindings-26.2.0 arrow-1.4.0 asttokens-3.0.2 async-lru-2.4.0 attrs-26.1.0 audioop-lts-0.2.2 av-19.0.2 babel-2.19.0 beautifulsoup4-4.15.0 bleach-6.4.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 cloup-4.0.0 colorama-0.4.6 comm-0.2.3 contourpy-1.4.0 cycler-0.12.1 debugpy-1.8.22 decorator-5.3.2 defusedxml-0.7.1 executing-2.3.0 fastjsonschema-2.22.3 fonttools-4.69.1 fqdn-1.6.0 glcontext-3.2.0 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.21 iniconfig-2.3.1 ipykernel-7.4.0 ipython-9.19.1 ipython_pygments_lexers-1.2.0 isoduration-20.11.0 isosurfaces-0.1.2 itsdangerous-2.2.0 jedi-0.20.1 joblib-1.6.0 json5-0.17.3 jsonpointer-3.12 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-events-0.12.1 jupyter-lsp-2.3.1 jupyter_builder-1.3.1 jupyter_client-8.10.0 jupyter_core-5.9.1 jupyter_server-2.21.1 jupyter_server_terminals-0.5.4 jupyterlab-4.6.7 jupyterlab_pygments-0.3.0 jupyterlab_server-2.28.1 kiwisolver-1.5.1 lark-1.3.1 manim-0.22.1 mapbox_earcut-2.1.0 markdown-it-py-4.3.0 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdurl-0.1.2 mistune-3.4.0 moderngl-5.13.0 moderngl-window-3.1.1 narwhals-2.30.0 nbclient-0.11.0 nbconvert-7.17.2 nbformat-5.11.1 nest-asyncio2-1.7.4 networkx-3.7 notebook_shim-0.2.4 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pandocfilters-1.5.1 parso-0.8.7 pillow-13.0.0 platformdirs-4.14.9 plotly-7.2.0 pluggy-1.7.0 prometheus_client-0.26.0 prompt_toolkit-3.0.53 protobuf-7.36.2 psutil-7.2.2 pure_eval-0.2.4 pyarrow-26.0.1 pycairo-1.29.2 pycparser-3.12 pydeck-0.9.3 pydub-0.25.1 pyglet-2.1.19 pyglm-2.8.4 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 python-json-logger-4.2.0 python-multipart-0.0.34 pywinpty-3.1.2 pyzmq-27.3.0 referencing-0.37.0 requests-2.34.2 rfc3339-validator-0.1.4 rfc3986-validator-0.1.1 rfc3987-syntax-1.1.0 rich-15.0.0 rpds-py-2026.9.1 scikit-learn-1.9.1 scipy-1.18.1 screeninfo-0.8.1 seaborn-0.13.2 six-1.17.0 skia-pathops-0.9.2 soupsieve-4.1.4 srt-3.5.3 stack-data-0.6.3 starlette-1.10.0 streamlit-1.68.0 svgelements-1.9.6 terminado-0.18.1 threadpoolctl-3.8.0 tinycss2-1.5.1 tornado-6.6.2 tqdm-4.70.1 traitlets-5.16.1 typing_extensions-4.16.0 tzdata-2026.6 uri-template-1.3.0 urllib3-2.8.0 uvicorn-0.55.0 watchdog-7.1.1 wcwidth-0.9.6 webcolors-25.10.0 webencodings-0.6.1 websocket-client-1.9.2 websockets-17.4"
+    },
+    "initial_pip_check": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    "final_pip_check": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  },
+  "latex_path_audit": {
+    "no_profile_process": true,
+    "inherited_latex_available": false,
+    "inherited_dvisvgm_available": false,
+    "user_path_contains_miktex": true,
+    "machine_path_contains_miktex": false,
+    "temporary_path_added": true,
+    "persistent_path_modified": false,
+    "latex_path": "<USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latex.exe",
+    "latex_version": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)",
+    "dvisvgm_path": "<USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\dvisvgm.exe",
+    "dvisvgm_version": "dvisvgm 3.4.3",
+    "new_windows_user_session_tested": false,
+    "status": "PASS"
+  },
+  "jupyter": {
+    "status": "PASS",
+    "version": "4.6.7",
+    "kernel": "bikeshare-demand",
+    "kernel_json": ".venv\\share\\jupyter\\kernels\\bikeshare-demand\\kernel.json",
+    "kernel_spec": {
+      "argv": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-Xfrozen_modules=off",
+        "-m",
+        "ipykernel_launcher",
+        "-f",
+        "{connection_file}"
+      ],
+      "env": {},
+      "display_name": "Python 3.13 - BikeShare Demand",
+      "language": "python",
+      "interrupt_mode": "signal",
+      "metadata": {
+        "debugger": true,
+        "supported_encryption": [
+          "curve"
+        ]
+      },
+      "kernel_protocol_version": "5.5"
+    },
+    "notebook_output": ".\\.venv\\Scripts\\python.exe\nNumPy/Pandas et produit matriciel : PASS\n",
+    "kernel_stopped": true,
+    "server_started": false,
+    "execution": {
+      "command": ".\\.venv\\Scripts\\python.exe -m nbconvert --to notebook --execute .\\.venv\\.step04-validation\\validation.ipynb --output executed.ipynb --output-dir .\\.venv\\.step04-validation --ExecutePreprocessor.kernel_name=bikeshare-demand --ExecutePreprocessor.timeout=60",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "[NbConvertApp] Converting notebook .\\.venv\\.step04-validation\\validation.ipynb to notebook\n.\\.venv\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n  self._get_loop()\n[IPKernelApp] WARNING | Could not set permissions on <USERPROFILE>\\.ipython\\profile_default\\security\n[IPKernelApp] WARNING | Could not set permissions on <USERPROFILE>\\.ipython\\profile_default\\pid\n[IPKernelApp] WARNING | Could not set permissions on <USERPROFILE>\\.ipython\\profile_default\\security\n[IPKernelApp] WARNING | Could not set permissions on <USERPROFILE>\\.ipython\\profile_default\\pid\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[IPKernelApp] ERROR | Failed to create history session in <USERPROFILE>\\.ipython\\profile_default\\history.sqlite. History will not be saved.\nTraceback (most recent call last):\n  File \".\\.venv\\Lib\\site-packages\\IPython\\core\\history.py\", line 794, in __init__\n    self.new_session()\n    ~~~~~~~~~~~~~~~~^^\n  File \".\\.venv\\Lib\\site-packages\\IPython\\core\\history.py\", line 163, in wrapper\n    return f(*a, **kw)\n  File \".\\.venv\\Lib\\site-packages\\IPython\\core\\history.py\", line 884, in new_session\n    cur = conn.execute(\n        \"\"\"INSERT INTO sessions VALUES (NULL, ?, NULL,\n                    NULL, '') \"\"\",\n        (datetime.datetime.now().isoformat(\" \"),),\n    )\nsqlite3.OperationalError: attempt to write a readonly database\n[NbConvertApp] Writing 1810 bytes to .\\.venv\\.step04-validation\\executed.ipynb\n"
+    }
+  },
+  "streamlit": {
+    "status": "PASS",
+    "version": "1.68.0",
+    "apptest": "PASS",
+    "numpy_pandas_plotly_integration": "PASS",
+    "displayed_plotly_charts": 1,
+    "http_status": 200,
+    "health_status": 200,
+    "health_body": "ok",
+    "bind": "127.0.0.1",
+    "port": 50557,
+    "server_returncode": 0,
+    "server_stopped": true,
+    "port_closed": true
+  },
+  "manim": {
+    "status": "PASS",
+    "version": "0.22.1",
+    "renderer": "cairo",
+    "cairo": "1.18.6",
+    "pango": "1.58.2",
+    "pyav": "19.0.2",
+    "libav": {
+      "libavutil": [
+        61,
+        1,
+        102
+      ],
+      "libavcodec": [
+        63,
+        1,
+        102
+      ],
+      "libavformat": [
+        63,
+        1,
+        102
+      ],
+      "libavdevice": [
+        63,
+        1,
+        102
+      ],
+      "libavfilter": [
+        12,
+        1,
+        102
+      ],
+      "libswscale": [
+        10,
+        1,
+        102
+      ],
+      "libswresample": [
+        7,
+        1,
+        102
+      ]
+    },
+    "fresh_media_directory": true,
+    "disable_caching": true,
+    "cached_segments": 0,
+    "latex_and_svg_new_compilation": "PASS",
+    "compiled_formulas": [
+      {
+        "expression": "\\hat{y} = w x + b",
+        "dvi_bytes": 1752,
+        "svg_bytes": 7601,
+        "paths": 7,
+        "glyph_uses": 7
+      },
+      {
+        "expression": "J(w,b)=\\frac{1}{m}\\sum_{i=1}^{m}(\\hat{y}_i-y_i)^2",
+        "dvi_bytes": 2060,
+        "svg_bytes": 17964,
+        "paths": 18,
+        "glyph_uses": 23
+      },
+      {
+        "expression": "w \\leftarrow w-\\alpha\\frac{\\partial J}{\\partial w}",
+        "dvi_bytes": 1796,
+        "svg_bytes": 6810,
+        "paths": 6,
+        "glyph_uses": 9
+      }
+    ],
+    "math_video": {
+      "mp4": ".venv\\.step04-validation\\fresh-manim-media\\videos\\math_test\\480p30\\MathFormulaTest.mp4",
+      "bytes": 93480,
+      "width": 854,
+      "height": 480,
+      "fps": 30.0,
+      "duration_seconds": 8.0,
+      "decoded_frames": 240,
+      "full_decode": "PASS",
+      "sample_images": [
+        {
+          "time_seconds": 1.5,
+          "visually_inspected": true,
+          "temporary_file_removed_after_validation": true
+        },
+        {
+          "time_seconds": 3.5,
+          "visually_inspected": true,
+          "temporary_file_removed_after_validation": true
+        },
+        {
+          "time_seconds": 6.0,
+          "visually_inspected": true,
+          "temporary_file_removed_after_validation": true
+        }
+      ],
+      "temporary_video_removed_after_validation": true
+    },
+    "previous_videos": {
+      "GeometryTest": {
+        "mp4": "manim\\media\\videos\\geometry_test\\480p30\\GeometryTest.mp4",
+        "bytes": 49986,
+        "width": 854,
+        "height": 480,
+        "fps": 30.0,
+        "duration_seconds": 5.0,
+        "decoded_frames": 150,
+        "full_decode": "PASS",
+        "sample_images": []
+      },
+      "RegressionPlotTest": {
+        "mp4": "manim\\media\\videos\\plot_test\\480p30\\RegressionPlotTest.mp4",
+        "bytes": 95699,
+        "width": 854,
+        "height": 480,
+        "fps": 30.0,
+        "duration_seconds": 7.0,
+        "decoded_frames": 210,
+        "full_decode": "PASS",
+        "sample_images": []
+      }
+    },
+    "visual_inspection": "PASS : trois images extraites à 1.5, 3.5 et 6.0 s ; formules complètes, lisibles et cadrées.",
+    "render_command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg --media_dir .\\.venv\\.step04-validation\\fresh-manim-media --disable_caching --no_latex_cleanup manim/smoke_tests/math_test.py MathFormulaTest",
+    "returncode": 0
+  },
+  "non_regression_tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest tests -v",
+    "returncode": 0,
+    "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- .\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: .\nplugins: anyio-4.16.0, platformdirs-4.14.9\ncollecting ... collected 25 items\n\ntests/test_environment.py::test_direct_dependency_import[numpy] PASSED   [  4%]\ntests/test_environment.py::test_direct_dependency_import[pandas] PASSED  [  8%]\ntests/test_environment.py::test_direct_dependency_import[matplotlib] PASSED [ 12%]\ntests/test_environment.py::test_direct_dependency_import[seaborn] PASSED [ 16%]\ntests/test_environment.py::test_direct_dependency_import[sklearn] PASSED [ 20%]\ntests/test_environment.py::test_direct_dependency_import[jupyterlab] PASSED [ 24%]\ntests/test_environment.py::test_direct_dependency_import[ipykernel] PASSED [ 28%]\ntests/test_environment.py::test_direct_dependency_import[nbconvert] PASSED [ 32%]\ntests/test_environment.py::test_direct_dependency_import[streamlit] PASSED [ 36%]\ntests/test_environment.py::test_direct_dependency_import[plotly] PASSED  [ 40%]\ntests/test_environment.py::test_direct_dependency_import[pytest] PASSED  [ 44%]\ntests/test_environment.py::test_numpy_vector_addition PASSED             [ 48%]\ntests/test_environment.py::test_pandas_mean PASSED                       [ 52%]\ntests/test_environment.py::test_mean_absolute_error PASSED               [ 56%]\ntests/test_environment.py::test_plotly_json_serialization PASSED         [ 60%]\ntests/test_manim_environment.py::test_manim_import_origin PASSED         [ 64%]\ntests/test_manim_environment.py::test_manim_classes_available[Scene] PASSED [ 68%]\ntests/test_manim_environment.py::test_manim_classes_available[MathTex] PASSED [ 72%]\ntests/test_manim_environment.py::test_manim_classes_available[Axes] PASSED [ 76%]\ntests/test_manim_environment.py::test_manim_classes_available[Dot] PASSED [ 80%]\ntests/test_manim_environment.py::test_circle_creation PASSED             [ 84%]\ntests/test_manim_environment.py::test_cairo_and_pango_components PASSED  [ 88%]\ntests/test_manim_environment.py::test_video_components PASSED            [ 92%]\ntests/test_manim_environment.py::test_latex_executable_available[latex] PASSED [ 96%]\ntests/test_manim_environment.py::test_latex_executable_available[dvisvgm] PASSED [100%]\n\n============================= 25 passed in 3.95s ==============================\n",
+    "stderr": "",
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "status": "PASS"
+  },
+  "permanent_script": {
+    "normal_run": {
+      "command": "powershell.exe -NoProfile -File .\\scripts\\check_environment.ps1",
+      "returncode": 0,
+      "stdout": "latex : <USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latex.exe\nMiKTeX-pdfTeX 4.23 (MiKTeX 25.12)\n© 1982 D. E. Knuth, © 1996-2025 Hàn Thế Thành\nTeX is a trademark of the American Mathematical Society.\nusing bzip2 version 1.0.8, 13-Jul-2019\ncompiled with curl version 8.4.0; using libcurl/8.4.0 Schannel\ncompiled with expat version 2.5; using expat_2.5.0\ncompiled with jpeg version 9.5\ncompiled with liblzma version 50040002; using 50040002\ncompiled with libpng version 1.6.44; using 1.6.44\ncompiled with libressl version LibreSSL 3.8.1; using LibreSSL 3.8.1\ncompiled with MiKTeX Application Framework version 4.8; using 4.8\ncompiled with MiKTeX Core version 4.24; using 4.24\ncompiled with MiKTeX Archive Extractor version 4.1; using 4.1\ncompiled with MiKTeX Package Manager version 4.10; using 4.10\ncompiled with uriparser version 0.9.7\ncompiled with xpdf version 4.04\ncompiled with zlib version 1.2.13; using 1.2.13\ndvisvgm : <USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\dvisvgm.exe\ndvisvgm 3.4.3\nPython 3.13.15\nNo broken requirements found.\n============================= test session starts =============================\nplatform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- .\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: .\nplugins: anyio-4.16.0, platformdirs-4.14.9\ncollecting ... collected 25 items\n\ntests/test_environment.py::test_direct_dependency_import[numpy] PASSED   [  4%]\ntests/test_environment.py::test_direct_dependency_import[pandas] PASSED  [  8%]\ntests/test_environment.py::test_direct_dependency_import[matplotlib] PASSED [ 12%]\ntests/test_environment.py::test_direct_dependency_import[seaborn] PASSED [ 16%]\ntests/test_environment.py::test_direct_dependency_import[sklearn] PASSED [ 20%]\ntests/test_environment.py::test_direct_dependency_import[jupyterlab] PASSED [ 24%]\ntests/test_environment.py::test_direct_dependency_import[ipykernel] PASSED [ 28%]\ntests/test_environment.py::test_direct_dependency_import[nbconvert] PASSED [ 32%]\ntests/test_environment.py::test_direct_dependency_import[streamlit] PASSED [ 36%]\ntests/test_environment.py::test_direct_dependency_import[plotly] PASSED  [ 40%]\ntests/test_environment.py::test_direct_dependency_import[pytest] PASSED  [ 44%]\ntests/test_environment.py::test_numpy_vector_addition PASSED             [ 48%]\ntests/test_environment.py::test_pandas_mean PASSED                       [ 52%]\ntests/test_environment.py::test_mean_absolute_error PASSED               [ 56%]\ntests/test_environment.py::test_plotly_json_serialization PASSED         [ 60%]\ntests/test_manim_environment.py::test_manim_import_origin PASSED         [ 64%]\ntests/test_manim_environment.py::test_manim_classes_available[Scene] PASSED [ 68%]\ntests/test_manim_environment.py::test_manim_classes_available[MathTex] PASSED [ 72%]\ntests/test_manim_environment.py::test_manim_classes_available[Axes] PASSED [ 76%]\ntests/test_manim_environment.py::test_manim_classes_available[Dot] PASSED [ 80%]\ntests/test_manim_environment.py::test_circle_creation PASSED             [ 84%]\ntests/test_manim_environment.py::test_cairo_and_pango_components PASSED  [ 88%]\ntests/test_manim_environment.py::test_video_components PASSED            [ 92%]\ntests/test_manim_environment.py::test_latex_executable_available[latex] PASSED [ 96%]\ntests/test_manim_environment.py::test_latex_executable_available[dvisvgm] PASSED [100%]\n\n============================= 25 passed in 4.23s ==============================\nValidation locale reussie.\n",
+      "stderr": ""
+    },
+    "fallback_from_another_directory": {
+      "status": "PASS",
+      "run_outside_project_root": true,
+      "initial_tex_path_removed_from_child_only": true,
+      "temporary_miktex_fallback": "PASS",
+      "returncode": 0,
+      "stdout": "MiKTeX ajoute uniquement au PATH de cette verification.\nlatex : <USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latex.exe\nMiKTeX-pdfTeX 4.23 (MiKTeX 25.12)\n© 1982 D. E. Knuth, © 1996-2025 Hàn Thế Thành\nTeX is a trademark of the American Mathematical Society.\nusing bzip2 version 1.0.8, 13-Jul-2019\ncompiled with curl version 8.4.0; using libcurl/8.4.0 Schannel\ncompiled with expat version 2.5; using expat_2.5.0\ncompiled with jpeg version 9.5\ncompiled with liblzma version 50040002; using 50040002\ncompiled with libpng version 1.6.44; using 1.6.44\ncompiled with libressl version LibreSSL 3.8.1; using LibreSSL 3.8.1\ncompiled with MiKTeX Application Framework version 4.8; using 4.8\ncompiled with MiKTeX Core version 4.24; using 4.24\ncompiled with MiKTeX Archive Extractor version 4.1; using 4.1\ncompiled with MiKTeX Package Manager version 4.10; using 4.10\ncompiled with uriparser version 0.9.7\ncompiled with xpdf version 4.04\ncompiled with zlib version 1.2.13; using 1.2.13\ndvisvgm : <USERPROFILE>\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\dvisvgm.exe\ndvisvgm 3.4.3\nPython 3.13.15\nNo broken requirements found.\n============================= test session starts =============================\nplatform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- .\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: .\nplugins: anyio-4.16.0, platformdirs-4.14.9\ncollecting ... collected 25 items\n\ntests/test_environment.py::test_direct_dependency_import[numpy] PASSED   [  4%]\ntests/test_environment.py::test_direct_dependency_import[pandas] PASSED  [  8%]\ntests/test_environment.py::test_direct_dependency_import[matplotlib] PASSED [ 12%]\ntests/test_environment.py::test_direct_dependency_import[seaborn] PASSED [ 16%]\ntests/test_environment.py::test_direct_dependency_import[sklearn] PASSED [ 20%]\ntests/test_environment.py::test_direct_dependency_import[jupyterlab] PASSED [ 24%]\ntests/test_environment.py::test_direct_dependency_import[ipykernel] PASSED [ 28%]\ntests/test_environment.py::test_direct_dependency_import[nbconvert] PASSED [ 32%]\ntests/test_environment.py::test_direct_dependency_import[streamlit] PASSED [ 36%]\ntests/test_environment.py::test_direct_dependency_import[plotly] PASSED  [ 40%]\ntests/test_environment.py::test_direct_dependency_import[pytest] PASSED  [ 44%]\ntests/test_environment.py::test_numpy_vector_addition PASSED             [ 48%]\ntests/test_environment.py::test_pandas_mean PASSED                       [ 52%]\ntests/test_environment.py::test_mean_absolute_error PASSED               [ 56%]\ntests/test_environment.py::test_plotly_json_serialization PASSED         [ 60%]\ntests/test_manim_environment.py::test_manim_import_origin PASSED         [ 64%]\ntests/test_manim_environment.py::test_manim_classes_available[Scene] PASSED [ 68%]\ntests/test_manim_environment.py::test_manim_classes_available[MathTex] PASSED [ 72%]\ntests/test_manim_environment.py::test_manim_classes_available[Axes] PASSED [ 76%]\ntests/test_manim_environment.py::test_manim_classes_available[Dot] PASSED [ 80%]\ntests/test_manim_environment.py::test_circle_creation PASSED             [ 84%]\ntests/test_manim_environment.py::test_cairo_and_pango_components PASSED  [ 88%]\ntests/test_manim_environment.py::test_video_components PASSED            [ 92%]\ntests/test_manim_environment.py::test_latex_executable_available[latex] PASSED [ 96%]\ntests/test_manim_environment.py::test_latex_executable_available[dvisvgm] PASSED [100%]\n\n============================= 25 passed in 3.74s ==============================\nValidation locale reussie.\n",
+      "stderr": ""
+    }
+  },
+  "clean_python_without_activation": {
+    "command": ".\\.venv\\Scripts\\python.exe -I -c \"import numpy as np,pandas as pd,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;assert (np.eye(2)@np.ones(2)).tolist()==[1.,1.];assert pd.DataFrame({'x':[2,4]}).x.mean()==3;plt.figure();plt.plot([1,2]);plt.close('all');print('NumPy/Pandas/Matplotlib PASS sans activation')\"",
+    "returncode": 0,
+    "stdout": "NumPy/Pandas/Matplotlib PASS sans activation\n",
+    "stderr": "Could not save font_manager cache [Errno 13] Permission denied: '%LOCALAPPDATA%\\\\matplotlib\\\\fontlist-v3.11.0.json.matplotlib-lock'\n"
+  },
+  "git_and_architecture": {
+    "status": "PASS",
+    "expected_directories": [
+      ".venv",
+      "data/raw",
+      "data/processed",
+      "notebooks",
+      "src",
+      "models",
+      "application/assets",
+      "application/components",
+      "application/pages",
+      "manim",
+      "tests",
+      "reports/figures",
+      "presentation",
+      "video",
+      "docs",
+      "scripts"
+    ],
+    "gitkeep_count": 13,
+    "git_root_matches_project": true,
+    "remotes": [],
+    "commit_count": 0,
+    "staged_files": [],
+    "ignored_probes": [
+      ".venv/Scripts/python.exe",
+      "tests/__pycache__/probe.pyc",
+      ".pytest_cache/probe",
+      "notebooks/.ipynb_checkpoints/probe.ipynb",
+      "manim/media/probe.mp4",
+      ".env",
+      ".env.local",
+      "probe.tmp"
+    ],
+    "trackable_sources": [
+      "scripts/check_environment.ps1",
+      "docs/quickstart.md",
+      "reports/phase_0_validation.json",
+      "requirements-lock.txt",
+      "manim/smoke_tests/math_test.py",
+      "tests/test_environment.py",
+      "README.md",
+      "AGENTS.md"
+    ],
+    "data_directories_empty": true,
+    "no_premature_notebook_model_application": true,
+    "preserved_hashed_files": 32,
+    "requirements_tests_scenes_and_previous_media_unchanged": true,
+    "permanent_21_rules_unchanged": true
+  },
+  "integrity": {
+    "status": "PASS",
+    "protected_file_sha256": {
+      "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+      "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+      ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+      "manim.cfg": "8c2c33a6eee36ae7cbaf35415c54a000a8a9d0f74ce92dfb9b7fb6785352f0fa",
+      "tests/test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+      "tests/test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce",
+      "reports/manim_dependency_inventory.json": "9646c8280dbf8f0200c4c1f63818e89c33532027485151b0d73f348c6cf84f88",
+      "reports/manim_render_validation.json": "8af4f93d585bfb288a7ee4bd856b9272da33d70bcdc5b4c70415dcc20c4b399d",
+      "manim\\smoke_tests\\geometry_test.py": "eafc059831c1ee0ec4f5f0614f3fdd1a5ba44305ecd280e65024ce31aafafe20",
+      "manim\\smoke_tests\\math_test.py": "8d67fcc924f830e727c6985a2fe7ce11df7b43ad8dde1d9944821f1344d84096",
+      "manim\\smoke_tests\\plot_test.py": "519cdff58d25cd6b63ec747774a367267e9898fcf294812d0b380d1a3492458c",
+      "manim\\media\\videos\\plot_test\\480p30\\RegressionPlotTest.mp4": "be06aa7b4f34df72ff47392ef46b40991e95d43731219dd172daf9bb4cc07b3c",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\044f10da9b66081d51befe6a41b133e211c6bf4e8f148cc90fecd4e8e773a2a8.mp4": "4a6ce0ac102cdbc1be82ff61eab79f122eff6dd065882a73d483dbf7a0ad174c",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\28053e04835d00267b4024472e5e5a42502e0588553de4a905455d5b301c94aa.mp4": "212c6e7f6eb44cee376f9ba09bb1ec228a0ffdaa822caef7bc3510dbbb779a2b",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\ad09c7ee6228298238a4f3a4700082b91c117d609f1c88a8f94fa8da3c1b790a.mp4": "dad6fe3239dd4eefd4fc3b60c7dd6367ff6bbddca0821d7f196fc84292a6d583",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\afcfa11895379a8919f818c38ecef126e618a67bb81c18fe20bcfd65b48d1d48.mp4": "8045eca89828f56b1b4578b5b1d0e1555907ab38bc271092f7cdd222fbc26ea5",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\c2ea2f89d8ab1890928e081370eb0deabdce3b6de38414425d3b6429f2dfa8d1.mp4": "79c63315fed84a190cc568fb716cfad7e187e6934861230b7200392eb649021b",
+      "manim\\media\\videos\\plot_test\\480p30\\partial_movie_files\\RegressionPlotTest\\eeb7bda4b6cd3e0078db05ace8aa8df8ead22eb29cb0f1312a58821e0e5b79c6.mp4": "9f67fa0fa5eecfbfe436d0a81b4a7d12a78b61ffad08358f1d2abee09674023f",
+      "manim\\media\\videos\\math_test\\480p30\\MathFormulaTest.mp4": "993db23fb452523d363b3e0998d8bb9ebed389533520f897c39039ec61e76e02",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\063b97402da3a78849be6a20ab7d7117579a83f6860e3f72656300dd5c9177ad.mp4": "4136225ec7377c1d52a86a0f8e045b01060e8c77e1d5201b363c9fae437ea5c9",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\17642221a4240e1f8a4c2f1f3db3a752f975606755b1b72e4ffca252223d56b1.mp4": "14dea401444728022ddee8559a2d0af12274bfe1752d9f8a423a19d304317bc4",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\4026da8683bd44f013ecaf5680ca27ebce5e2fa36c60ab8b627e8184998cbc8b.mp4": "a002aa7c3f386b1966a8e2f5b37fd0cbe896ce72003b269aaffd2b1bcde80868",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\4a0ab546c6875c8db85f551cd4886e07063ce51e25256633788e1e870511f131.mp4": "5aa7c2c3d13fdb629f2800780afeb7de47b66bedb5e5ec31512450b1a3bb1045",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\5989b4cb6fc80eed247da2687dd878abce4e3be1b5894d3c97c917b490adf6b3.mp4": "6b1dd13e0210e0593e7ee4f0206c7b3c78d925c9341428710daa01ff0534c406",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\5ac121a56c13b579f0b3d505d2e96827d8af1d95ea9e22748e4da66b33819b28.mp4": "41402a33867799bc302a2a07cdea626be970ca46ba0622f2c5cba3f2ca9c108d",
+      "manim\\media\\videos\\math_test\\480p30\\partial_movie_files\\MathFormulaTest\\e5bb6f3af99ee6e0b3f94addd8f725706e0371e45f82536e5c595c0abf91a2e8.mp4": "7f3036efb27fc5fb890e15890c935cf196e0c6703c17851dfd2aca8ae435ace4",
+      "manim\\media\\videos\\geometry_test\\480p30\\GeometryTest.mp4": "6d0b4b168df666ca4e5ccffedda513f3361091ded8d64835c2f9e4a04a452bec",
+      "manim\\media\\videos\\geometry_test\\480p30\\partial_movie_files\\GeometryTest\\825f6bab6724dea135d505a11dea75ee7b16f188f98a25be9f7f907ef88222d8.mp4": "f49216c660b0dab46865e0cedbfae7f4cfa033226692eb35b3f9f97f89b0b045",
+      "manim\\media\\videos\\geometry_test\\480p30\\partial_movie_files\\GeometryTest\\b6794c00211fb58f6d1815058537b5aec703d1ec2db043864a30450411487b05.mp4": "e2e3e46d2cd1d56b33e5fbf7ee2ed4e446428c64fb0207948b211eecf2f74eb9",
+      "manim\\media\\videos\\geometry_test\\480p30\\partial_movie_files\\GeometryTest\\cb60709061b7a759d38f7896f9bc4e5fe923f46773ecc55196bb3f7196a99772.mp4": "b7aa488a42dada481ffb9a774c82832c653b9345dce9da4f149762b3b4dbdbd7",
+      "manim\\media\\videos\\geometry_test\\480p30\\partial_movie_files\\GeometryTest\\d540261ace1328e34f5730f138991aa9a57928d13abb97c596d3e0222995b59f.mp4": "0e2cc771dac63770da49d2afb90abbaf70f4e5b3b82ef03878d3cc519afb67e7",
+      "manim\\media\\videos\\geometry_test\\480p30\\partial_movie_files\\GeometryTest\\f4f63ad20377ceffd16a879dd7d5000ff2b5ea06523bfa2acd2cd5bf891f31b5.mp4": "ad52b92bc34d48c5776430340ee0bc7acf99a36af98e98be230c72d838421413"
+    },
+    "previous_videos_and_all_partial_segments_preserved": true,
+    "tests_and_scenes_unmodified": true,
+    "permanent_21_rules_preserved": true
+  },
+  "cleanup": {
+    "temporary_directory": ".venv/.step04-validation",
+    "removed": true,
+    "streamlit_server_stopped": true,
+    "temporary_kernel_stopped": true,
+    "jupyter_server_started": false,
+    "remaining_validation_processes": [],
+    "preexisting_ignored_caches_preserved": true,
+    "post_cleanup_integrity_check": "PASS"
+  },
+  "issues_and_corrections": [
+    "Le PATH utilisateur contient MiKTeX avec un séparateur final ; normalisation requise pour sa comparaison. Le processus sans profil hérite encore du PATH ancien. Ajout temporaire uniquement.",
+    "Premier contrôle latex --version interrompu par Select-Object -First 1 ; capture complète corrigée, code de sortie 0 confirmé.",
+    "Transfert stdin PowerShell vers Python ayant altéré les accents du premier bloc de périmètre AGENTS ; corrigé via fichier UTF-8, puis comparaison des 21 règles originales réussie.",
+    "Matplotlib a signalé un accès refusé au cache utilisateur dans le bac à sable ; les validations suivantes utilisent MPLCONFIGDIR dans le dossier temporaire. Les opérations NumPy/Pandas/Matplotlib fonctionnent.",
+    "AppTest émet le rappel missing ScriptRunContext en mode bare ; aucune exception de l’application.",
+    "Accès aux outils MiKTeX existants effectué hors bac à sable selon les autorisations d’exécution ; aucune installation ni modification globale."
+  ],
+  "limitations": [
+    "Résolution propre simulée avec --dry-run --ignore-installed ; aucune installation complète dans un nouvel environnement ni sur un autre ordinateur.",
+    "Verrou pip freeze sans hachages, validé pour Windows x64 / Python 3.13 ; portabilité vers une autre plateforme non démontrée.",
+    "Nouveau PowerShell sans profil testé ; nouvelle ouverture de session utilisateur Windows non effectuée.",
+    "Le venv dépend encore du Python source micromamba ; aucune activation nécessaire et aucune modification de cet environnement.",
+    "Les artefacts temporaires de cette étape sont supprimés après inspection ; les vidéos validées de l’étape 0.3 et leur historique sont conservés."
+  ],
+  "scope": {
+    "dataset_downloaded": false,
+    "business_development_started": false,
+    "package_install_remove_update_performed": false,
+    "persistent_path_modified": false,
+    "commits_created": false,
+    "remote_created": false,
+    "next_phase_started": false
+  },
+  "files_created": [
+    "scripts/check_environment.ps1",
+    "docs/quickstart.md",
+    "reports/phase_0_validation.json"
+  ],
+  "files_modified": [
+    "AGENTS.md",
+    "README.md",
+    "docs/environment.md"
+  ],
+  "documentation_validation": {
+    "status": "PASS",
+    "all_six_files_present_and_readable": true,
+    "json_parsed": true,
+    "readme_current_status_and_links": true,
+    "scope_only_agents_update": true,
+    "protected_file_sha256_rechecked": true
+  },
+  "checks": [
+    {
+      "verification": "Python, isolation, imports et origines",
+      "command": "python explicite + sys/importlib.metadata",
+      "result": "12 imports directs, 147 distributions dans .venv, isolation confirmée",
+      "status": "PASS"
+    },
+    {
+      "verification": "Versions verrouillées",
+      "command": "comparaison importlib.metadata / requirements / inventaire précédent",
+      "result": "146 versions applicatives et pip inchangés",
+      "status": "PASS"
+    },
+    {
+      "verification": "Résolution propre simulée",
+      "command": ".\\.venv\\Scripts\\python.exe -m pip --isolated --disable-pip-version-check install --dry-run --ignore-installed --only-binary=:all: --no-binary=srt --no-cache-dir --index-url https://pypi.org/simple --report .\\.venv\\.step04-validation\\resolution.json -r requirements-lock.txt",
+      "result": "146 paquets résolus, aucune installation effectuée",
+      "status": "PASS"
+    },
+    {
+      "verification": "MiKTeX et PATH",
+      "command": "powershell.exe -NoProfile -File .venv/.step04-validation/tex_probe.ps1",
+      "result": "latex et dvisvgm fonctionnels après ajout temporaire ; PATH utilisateur déjà présent",
+      "status": "PASS"
+    },
+    {
+      "verification": "Jupyter",
+      "command": ".\\.venv\\Scripts\\python.exe -m nbconvert --to notebook --execute .\\.venv\\.step04-validation\\validation.ipynb --output executed.ipynb --output-dir .\\.venv\\.step04-validation --ExecutePreprocessor.kernel_name=bikeshare-demand --ExecutePreprocessor.timeout=60",
+      "result": "kernel local, notebook exécuté, assertion matricielle réussie, kernel arrêté",
+      "status": "PASS"
+    },
+    {
+      "verification": "Streamlit/Plotly",
+      "command": "AppTest.from_file(...).run() ; GET / et /_stcore/health sur 127.0.0.1",
+      "result": "AppTest sans exception, HTTP 200, santé ok, serveur arrêté et port fermé",
+      "status": "PASS"
+    },
+    {
+      "verification": "MathTex neuf sans cache",
+      "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg --media_dir .\\.venv\\.step04-validation\\fresh-manim-media --disable_caching --no_latex_cleanup manim/smoke_tests/math_test.py MathFormulaTest",
+      "result": "3 DVI + SVG nouveaux, MP4 240 images décodées, 3 images inspectées",
+      "status": "PASS"
+    },
+    {
+      "verification": "Vidéos précédentes",
+      "command": "av.open(...).decode(video=0)",
+      "result": "GeometryTest 150 images, RegressionPlotTest 210 images, aucun ancien média modifié",
+      "status": "PASS"
+    },
+    {
+      "verification": "Tests",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests -v",
+      "result": "25 passed in 3.95s ; 0 failed, 0 skipped, 0 xfailed",
+      "status": "PASS"
+    },
+    {
+      "verification": "Conflits",
+      "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+      "result": "No broken requirements found.",
+      "status": "PASS"
+    },
+    {
+      "verification": "Script permanent",
+      "command": "powershell.exe -NoProfile -File scripts/check_environment.ps1",
+      "result": "code 0, y compris hors racine et avec PATH sans MiKTeX",
+      "status": "PASS"
+    },
+    {
+      "verification": "Git et architecture",
+      "command": "git rev-parse / remote -v / rev-list --all --count / check-ignore ; assertions pathlib",
+      "result": "racine correcte, 0 commit/remote, exclusions correctes, 13 .gitkeep, aucun développement prématuré",
+      "status": "PASS"
+    },
+    {
+      "verification": "Documentation et intégrité",
+      "command": "lecture UTF-8, json.loads, empreintes SHA-256",
+      "result": "6 fichiers permanents contrôlés, 32 fichiers protégés et 21 règles inchangés",
+      "status": "PASS"
+    },
+    {
+      "verification": "Nettoyage et processus de validation",
+      "command": "Remove-Item sur le dossier temporaire controle ; pathlib / psutil",
+      "result": "Dossier temporaire absent ; aucun processus de validation restant ; empreintes protegees inchangees",
+      "status": "PASS"
+    }
+  ],
+  "publication_note": "Machine-specific paths normalized for public distribution; numeric results unchanged. Historical SHA-256 values describe files at their original validation time."
+}

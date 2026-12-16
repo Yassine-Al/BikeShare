@@ -1,0 +1,235 @@
+{
+  "application_policy": "non_negative",
+  "display_policy": "max(0,raw), optional floor(value+0.5); never rounded for metrics",
+  "evaluation_summary": {
+    "path": "reports/evaluation_summary.json",
+    "sha256": "2e2a48f595c72db297ac53289b6d5aa180568d51743701cdfea2b044ad0ce616"
+  },
+  "limitations": [
+    "Modèle affine des features ; interactions limitées et profils saisonniers contraints.",
+    "Données historiques Washington D.C. 2011–2012 ; dérive temporelle possible.",
+    "165 créneaux absents non imputés ; observations disponibles seulement.",
+    "Trois cas weathersit=4 sur train ne prouvent aucune généralisation ; catégories absentes non évaluables.",
+    "Les locations observées ne mesurent pas la demande non satisfaite ni les ruptures de stock.",
+    "Aucune garantie de généralisation à une autre ville ou période.",
+    "Ambiguïtés documentaires des saisons/températures, unité du vent et fuseau non confirmé."
+  ],
+  "models": {
+    "V1": {
+      "artifact": {
+        "path": "models/trained/v1.json",
+        "sha256": "934af2d07cfeb72196972aaca21876a746b5125be40da5efa49a6e2dd9e41e26"
+      },
+      "feature_names": [
+        "season_2",
+        "season_3",
+        "season_4",
+        "hr",
+        "workingday",
+        "weathersit_2",
+        "weathersit_3",
+        "weathersit_4",
+        "temp",
+        "hum",
+        "windspeed"
+      ],
+      "hyperparameters": {
+        "divergence_factor": 1000000000000.0,
+        "learning_rate": 0.4167204170121289,
+        "max_iterations": 30000,
+        "record_parameter_history": false,
+        "tolerance": 0.001
+      },
+      "metrics": {
+        "test": {
+          "n": 2600,
+          "negative_count": 22,
+          "non_negative": {
+            "mae": 131.3937898131643,
+            "mse": 38890.398089030205,
+            "r2": 0.15288547165102861,
+            "rmse": 197.2064859202917
+          },
+          "raw": {
+            "mae": 131.5238452878373,
+            "mse": 38899.130316714836,
+            "r2": 0.1526952653970436,
+            "rmse": 197.22862448619074
+          }
+        },
+        "train": {
+          "n": 12163,
+          "negative_count": 324,
+          "non_negative": {
+            "mae": 90.24401171940607,
+            "mse": 15138.336841770913,
+            "r2": 0.3497783770701084,
+            "rmse": 123.03794878723764
+          },
+          "raw": {
+            "mae": 90.79163584063782,
+            "mse": 15179.166485995787,
+            "r2": 0.3480246627876852,
+            "rmse": 123.20376003189102
+          }
+        },
+        "validation": {
+          "n": 2616,
+          "negative_count": 0,
+          "non_negative": {
+            "mae": 142.74449963591792,
+            "mse": 40793.524892970316,
+            "r2": 0.18578910248727043,
+            "rmse": 201.97406985296482
+          },
+          "raw": {
+            "mae": 142.74449963591792,
+            "mse": 40793.524892970316,
+            "r2": 0.18578910248727043,
+            "rmse": 201.97406985296482
+          }
+        }
+      },
+      "preprocessor": {
+        "path": "models/preprocessors/v1.json",
+        "sha256": "1550ccae3a96e6196ee29d4e3517710b545673eb92168c6b6ceb574cd8d83dd8"
+      }
+    },
+    "V2": {
+      "artifact": {
+        "path": "models/trained/v2.json",
+        "sha256": "cf05939d0387eb8af7fbebbdd044effa8d861de3dc20878ab247f10d803c6384"
+      },
+      "feature_names": [
+        "season_2",
+        "season_3",
+        "season_4",
+        "hr_1",
+        "hr_2",
+        "hr_3",
+        "hr_4",
+        "hr_5",
+        "hr_6",
+        "hr_7",
+        "hr_8",
+        "hr_9",
+        "hr_10",
+        "hr_11",
+        "hr_12",
+        "hr_13",
+        "hr_14",
+        "hr_15",
+        "hr_16",
+        "hr_17",
+        "hr_18",
+        "hr_19",
+        "hr_20",
+        "hr_21",
+        "hr_22",
+        "hr_23",
+        "workingday",
+        "weathersit_2",
+        "weathersit_3",
+        "weathersit_4",
+        "temp",
+        "hum",
+        "windspeed",
+        "hr_1_x_workingday",
+        "hr_2_x_workingday",
+        "hr_3_x_workingday",
+        "hr_4_x_workingday",
+        "hr_5_x_workingday",
+        "hr_6_x_workingday",
+        "hr_7_x_workingday",
+        "hr_8_x_workingday",
+        "hr_9_x_workingday",
+        "hr_10_x_workingday",
+        "hr_11_x_workingday",
+        "hr_12_x_workingday",
+        "hr_13_x_workingday",
+        "hr_14_x_workingday",
+        "hr_15_x_workingday",
+        "hr_16_x_workingday",
+        "hr_17_x_workingday",
+        "hr_18_x_workingday",
+        "hr_19_x_workingday",
+        "hr_20_x_workingday",
+        "hr_21_x_workingday",
+        "hr_22_x_workingday",
+        "hr_23_x_workingday"
+      ],
+      "hyperparameters": {
+        "divergence_factor": 1000000000000.0,
+        "learning_rate": 0.40332418321698604,
+        "max_iterations": 30000,
+        "record_parameter_history": false,
+        "tolerance": 0.001
+      },
+      "metrics": {
+        "test": {
+          "n": 2600,
+          "negative_count": 282,
+          "non_negative": {
+            "mae": 98.56381924102361,
+            "mse": 19404.03199431853,
+            "r2": 0.5773394406170402,
+            "rmse": 139.29835603595086
+          },
+          "raw": {
+            "mae": 101.12405954646,
+            "mse": 19559.575948268153,
+            "r2": 0.5739513667051732,
+            "rmse": 139.85555386994167
+          }
+        },
+        "train": {
+          "n": 12163,
+          "negative_count": 1222,
+          "non_negative": {
+            "mae": 49.64461375268128,
+            "mse": 5166.753117244223,
+            "r2": 0.7780776955693892,
+            "rmse": 71.88013019774118
+          },
+          "raw": {
+            "mae": 53.04942294346325,
+            "mse": 5403.782367173564,
+            "r2": 0.7678968186882746,
+            "rmse": 73.51042352737171
+          }
+        },
+        "validation": {
+          "n": 2616,
+          "negative_count": 26,
+          "non_negative": {
+            "mae": 98.65763677012728,
+            "mse": 18584.46829795933,
+            "r2": 0.6290667047679942,
+            "rmse": 136.32486309532584
+          },
+          "raw": {
+            "mae": 98.82475410816173,
+            "mse": 18594.172510917007,
+            "r2": 0.6288730153047115,
+            "rmse": 136.36045068463585
+          }
+        }
+      },
+      "preprocessor": {
+        "path": "models/preprocessors/v2.json",
+        "sha256": "0f00a9cf3a8415912765d249e122a7facb8feed5bcde45021572c1e991d1f36a"
+      }
+    }
+  },
+  "principal_model": "V2",
+  "schema_version": "1.0",
+  "selection_manifest": {
+    "path": "models/trained/selection_manifest.json",
+    "sha256": "66d2f7537affb4d2306916196fea744f9e7ef9f5d9b844a97c196778906cced3"
+  },
+  "training_summary": {
+    "path": "reports/training_summary.json",
+    "sha256": "fcf7ce0490b6a2c69a06dbb137c8753cd94b1463de4ce2a78f43aaae1c526b46"
+  },
+  "version": "phase_6_7_v1"
+}

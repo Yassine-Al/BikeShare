@@ -1,0 +1,106 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# Caches et fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter et outils de test / analyse
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Variables d'environnement et secrets locaux
+.env
+.env.*
+
+# Fichiers temporaires, journaux et fichiers système
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Fichiers volumineux et caches générés par Manim
+/media/
+/manim/media/
+/manim/.cache/
+partial_movie_files/
+
+# Vidéos et rendus animés générés (conserver les sources et .gitkeep)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.[gG][iI][fF]
+
+# Artefacts binaires de modèles générés
+/models/*.pkl
+/models/*.pickle
+/models/*.joblib
+/models/*.npy
+/models/*.npz
+
+# Poste de développement et caches locaux
+.vscode/
+.idea/
+.vs/
+.jupyter/
+.ipython/
+.matplotlib/
+.cache/
+.streamlit/cache/
+.streamlit/secrets.toml
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Archives redondantes ; conserver l'archive source vérifiée par le validateur UCI
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+!/data/raw/bike-sharing-dataset.zip
+
+# Captures de diagnostic locales : DevTools, vues intermédiaires, notifications.
+# Les captures propres sélectionnées restent dans screenshots/presentation/ et assets/.
+/reports/screenshots/after/
+
+# Uniquement les cinq vidéos définitives, nécessaires à l'application et aux tests
+!/video/animations/01_linear_regression.mp4
+!/video/animations/02_mean_squared_error.mp4
+!/video/animations/03_gradient_descent.mp4
+!/video/animations/04_model_convergence.mp4
+!/video/animations/bikeshare_math_complete.mp4

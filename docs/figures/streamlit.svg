@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Architecture Streamlit</title><desc id="desc">Les pages affichent les résultats archivés ou appellent le service V2 ; elles ne modifient aucun artefact scientifique.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="310" rx="18" fill="#F8FAFC"/>
+<text x="24" y="42" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0F172A">Architecture Streamlit</text>
+<text x="24" y="67" font-family="Arial,sans-serif" font-size="14" fill="#475569">BIKESHARE DEMAND AI · ARCHITECTURE ET MÉTHODE</text>
+<line x1="234" y1="152" x2="254" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="38" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">01 Point d’entrée</text>
+<text x="38" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">application/app.py</text>
+<text x="38" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Navigation native</text>
+<text x="38" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Huit pages</text>
+<line x1="470" y1="152" x2="490" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="260" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="274" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">02 Vues</text>
+<text x="274" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">EDA sur train</text>
+<text x="274" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Prédiction / scénarios</text>
+<text x="274" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Journée / performances</text>
+<line x1="706" y1="152" x2="726" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="496" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="510" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">03 Composants</text>
+<text x="510" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">Contrôles partagés</text>
+<text x="510" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Plotly / cartes KPI</text>
+<text x="510" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Styles locaux</text>
+<line x1="942" y1="152" x2="962" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="732" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="746" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">04 Services</text>
+<text x="746" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">ModelService</text>
+<text x="746" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Lecteurs de rapports</text>
+<text x="746" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Caches par empreinte</text>
+<rect x="968" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="982" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">05 Artefacts figés</text>
+<text x="982" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">Modèles / préprocesseurs</text>
+<text x="982" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Données et rapports</text>
+<text x="982" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Aucun entraînement UI</text>
+<text x="24" y="255" font-family="Arial,sans-serif" font-size="13" fill="#475569">Les pages affichent les résultats archivés ou appellent le service V2 ; elles ne modifient aucun artefact scientifique.</text>
+</svg>

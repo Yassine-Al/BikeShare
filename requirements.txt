@@ -1,0 +1,24 @@
+# Dépendances directes réellement installées et validées pour Python 3.13 / Windows x64.
+# Étapes 0.2 et 0.3 ; voir docs/environment.md et docs/manim_setup.md.
+
+# Data Science et Machine Learning
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+
+# Jupyter
+jupyterlab==4.6.7
+ipykernel==7.4.0
+nbconvert==7.17.2
+
+# Application web
+streamlit==1.68.0
+plotly==7.2.0
+
+# Tests
+pytest==9.2.0
+
+# Animations mathématiques (Manim Community)
+manim==0.22.1

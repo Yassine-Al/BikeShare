@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-label="Bicycle and demand curve">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 150H340M50 120V35M130 120V60M210 120V20M290 120V45" stroke="#27465F" stroke-width="2"/>
+<path d="M32 100L90 74L151 88L220 36L322 18" stroke="#2DD4BF" stroke-width="4"/>
+<circle cx="85" cy="124" r="39" stroke="#CBD5E1" stroke-width="5"/><circle cx="271" cy="124" r="39" stroke="#CBD5E1" stroke-width="5"/>
+<path d="M85 124L136 59L178 124H85L153 87H249L271 124M136 59H115M239 42H258L249 87M178 124L153 87" stroke="#F59E0B" stroke-width="6"/>
+<circle cx="178" cy="124" r="7" stroke="#F59E0B" stroke-width="4"/></g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" role="img" aria-label="BikeShare">
+<rect width="56" height="56" rx="16" fill="#2563EB"/>
+<g stroke="#FFFFFF" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="36" r="9"/><circle cx="42" cy="36" r="9"/>
+<path d="M14 36l10-20 8 20H14l14-13h9l5 13M21 15h7M35 12h7l-5 11"/></g>
+</svg>

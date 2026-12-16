@@ -1,0 +1,14 @@
+{
+  "path": "video/animations/bikeshare_math_complete.mp4",
+  "bytes": 5406089,
+  "frames": 3300,
+  "fps": 30.0,
+  "duration": 110.0,
+  "width": 1920,
+  "height": 1080,
+  "codec": "h264",
+  "audio_streams": 0,
+  "full_decode": "PASS",
+  "uniform_presentation_timestamps": "PASS",
+  "compressed_payload_sha256": "b81daa0c7742bdb1c4c6193322efed8539bdc087f91ce2ae93641d4c0a127550"
+}

@@ -1,0 +1,678 @@
+{
+  "format_version": "1.0",
+  "validated_at_utc": "2026-12-16T12:13:15.222975+00:00",
+  "status": "PASS",
+  "phase_4": "PASS",
+  "phase_5": "PASS",
+  "scope": {
+    "data": "synthetic_only",
+    "real_bikeshare_models_fitted": false,
+    "real_validation_test_used_for_coefficients": false
+  },
+  "platform": {
+    "system": "Windows",
+    "architecture_bits": 64,
+    "python": "3.13.15",
+    "executable": ".venv/Scripts/python.exe",
+    "venv_isolated": true
+  },
+  "dependencies": {
+    "direct_count": 12,
+    "locked_application_count": 146,
+    "installed_including_pip": 147,
+    "pip": "26.2.1",
+    "numpy": "2.5.5",
+    "unchanged_against_initial_snapshot": true,
+    "all_locked_versions_match": true,
+    "all_distributions_in_venv": true,
+    "matches_previous_manim_inventory": true,
+    "requirements_sha256": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+    "lock_sha256": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711"
+  },
+  "implementation": {
+    "imports": [
+      "__future__",
+      "numbers",
+      "pathlib",
+      "hashlib",
+      "json",
+      "numpy"
+    ],
+    "no_direct_solver_or_prebuilt_regression": true,
+    "mse_half_factor": false,
+    "gradient_factor": 2,
+    "batch_updates_simultaneous": true,
+    "initialization": "zeros",
+    "convergence": "L2([dw,db]) <= tolerance",
+    "history": "initial state then each accepted update"
+  },
+  "demonstration": {
+    "data_scope": "synthetic_only",
+    "dimension_checks": [
+      {
+        "bias_error": 4.053173352502881e-10,
+        "converged": true,
+        "data": "synthetic",
+        "iterations": 521,
+        "m": 64,
+        "max_coefficient_error": 7.764791032371932e-10,
+        "mse": 6.066370040163662e-19,
+        "n": 11,
+        "single_prediction_shape": [
+          1
+        ]
+      },
+      {
+        "bias_error": 3.2366220814594726e-10,
+        "converged": true,
+        "data": "synthetic",
+        "iterations": 726,
+        "m": 244,
+        "max_coefficient_error": 7.072173853484021e-10,
+        "mse": 9.364213151678291e-19,
+        "n": 56,
+        "single_prediction_shape": [
+          1
+        ]
+      }
+    ],
+    "figures": [
+      "reports/figures/linear_regression/01_simple_initial_final.png",
+      "reports/figures/linear_regression/02_cost_and_gradient_history.png",
+      "reports/figures/linear_regression/03_loss_landscape_trajectory.png",
+      "reports/figures/linear_regression/04_learning_rate_comparison.png"
+    ],
+    "gradient_checks": [
+      {
+        "absolute_errors": [
+          1.1004996913754894e-10,
+          3.310041130077934e-11,
+          1.7811085939456461e-10,
+          1.1698469970511383e-10
+        ],
+        "analytic": [
+          -1.3483380685287696,
+          0.9548218525503425,
+          1.4831896598237782,
+          0.435143004178939
+        ],
+        "epsilon": 1e-06,
+        "m": 5,
+        "max_absolute_error": 1.7811085939456461e-10,
+        "n": 3,
+        "numerical": [
+          -1.3483380684187196,
+          0.9548218525834429,
+          1.4831896596456673,
+          0.4351430042959237
+        ],
+        "relative_l2_error": 5.3504212709730715e-11
+      },
+      {
+        "absolute_errors": [
+          2.9409097379584637e-10,
+          7.536598012336526e-10,
+          2.621658445889352e-11
+        ],
+        "analytic": [
+          0.9602266114071485,
+          2.6485387768739472,
+          -1.9152237143145332
+        ],
+        "epsilon": 1e-06,
+        "m": 7,
+        "max_absolute_error": 7.536598012336526e-10,
+        "n": 2,
+        "numerical": [
+          0.9602266111130575,
+          2.648538777627607,
+          -1.9152237142883166
+        ],
+        "relative_l2_error": 1.1880372606295096e-10
+      },
+      {
+        "absolute_errors": [
+          4.5774406487453234e-10,
+          5.65997027024423e-10
+        ],
+        "analytic": [
+          -7.239214034018614,
+          7.1187413922426614
+        ],
+        "epsilon": 1e-06,
+        "m": 4,
+        "max_absolute_error": 5.65997027024423e-10,
+        "n": 1,
+        "numerical": [
+          -7.23921403356087,
+          7.1187413928086585
+        ],
+        "relative_l2_error": 3.584815473884149e-11
+      }
+    ],
+    "learning_rates": [
+      {
+        "converged": false,
+        "explicit_error": null,
+        "failed_iteration": null,
+        "gradient_norm": 5.26166970185862,
+        "initial_mse": 37.300000000000004,
+        "iterations": 400,
+        "last_accepted_mse": 6.416376121026556,
+        "learning_rate": 0.001,
+        "stop_reason": "max_iterations"
+      },
+      {
+        "converged": false,
+        "explicit_error": null,
+        "failed_iteration": null,
+        "gradient_norm": 0.003095912620205447,
+        "initial_mse": 37.300000000000004,
+        "iterations": 400,
+        "last_accepted_mse": 2.3951085013383862e-06,
+        "learning_rate": 0.01,
+        "stop_reason": "max_iterations"
+      },
+      {
+        "converged": true,
+        "explicit_error": null,
+        "failed_iteration": null,
+        "gradient_norm": 8.958901111716759e-11,
+        "initial_mse": 37.300000000000004,
+        "iterations": 114,
+        "last_accepted_mse": 2.0065477283808056e-21,
+        "learning_rate": 0.1,
+        "stop_reason": "gradient_tolerance"
+      },
+      {
+        "converged": false,
+        "explicit_error": null,
+        "failed_iteration": null,
+        "gradient_norm": 12.93213052826177,
+        "initial_mse": 37.300000000000004,
+        "iterations": 400,
+        "last_accepted_mse": 37.300000000000004,
+        "learning_rate": 1e-30,
+        "stop_reason": "max_iterations"
+      },
+      {
+        "converged": false,
+        "explicit_error": "Fit interrompu (loss_diverged) : Divergence : coût au-delà du facteur de protection",
+        "failed_iteration": 18,
+        "gradient_norm": 94364.65715753728,
+        "initial_mse": 37.300000000000004,
+        "iterations": 17,
+        "last_accepted_mse": 1628906443.3767467,
+        "learning_rate": 1.0,
+        "stop_reason": "loss_diverged"
+      }
+    ],
+    "real_bikeshare_models_fitted": false,
+    "reproducibility": {
+      "exact_weights_bias_history": true,
+      "no_real_data_loaded": true,
+      "seeded_data": true,
+      "zero_initialization": true
+    },
+    "serialization": {
+      "exact_prediction_equality": true,
+      "feature_names": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "format_version": "1.0",
+      "temporary_only": true
+    },
+    "synthetic_cases": [
+      {
+        "case": "simple",
+        "converged": true,
+        "expected_bias": 5.0,
+        "expected_weights": [
+          3.0
+        ],
+        "gradient_norm": 8.958901111716759e-11,
+        "iterations": 114,
+        "m": 81,
+        "mse": 2.0065477283808056e-21,
+        "n": 1,
+        "obtained_bias": 4.999999999955206,
+        "obtained_weights": [
+          2.9999999999999996
+        ],
+        "stop_reason": "gradient_tolerance"
+      },
+      {
+        "case": "multiple",
+        "converged": true,
+        "expected_bias": 7.0,
+        "expected_weights": [
+          2.0,
+          -4.0,
+          3.0
+        ],
+        "gradient_norm": 8.102353479263966e-11,
+        "iterations": 117,
+        "m": 8,
+        "mse": 1.641203297684456e-21,
+        "n": 3,
+        "obtained_bias": 6.999999999967891,
+        "obtained_weights": [
+          1.9999999999908262,
+          -3.999999999981652,
+          2.999999999986239
+        ],
+        "stop_reason": "gradient_tolerance"
+      }
+    ]
+  },
+  "independent_gradient_checks": [
+    {
+      "m": 5,
+      "n": 3,
+      "epsilon": 1e-06,
+      "analytic": [
+        -1.3483380685287696,
+        0.9548218525503425,
+        1.4831896598237782,
+        0.435143004178939
+      ],
+      "numerical": [
+        -1.3483380684187196,
+        0.9548218525834429,
+        1.4831896596456673,
+        0.4351430042959237
+      ],
+      "absolute_errors": [
+        1.1004996913754894e-10,
+        3.310041130077934e-11,
+        1.7811085939456461e-10,
+        1.1698469970511383e-10
+      ],
+      "max_absolute_error": 1.7811085939456461e-10,
+      "relative_l2_error": 5.3504212709730715e-11
+    },
+    {
+      "m": 7,
+      "n": 2,
+      "epsilon": 1e-06,
+      "analytic": [
+        0.9602266114071485,
+        2.6485387768739472,
+        -1.9152237143145332
+      ],
+      "numerical": [
+        0.9602266111130575,
+        2.648538777627607,
+        -1.9152237142883166
+      ],
+      "absolute_errors": [
+        2.9409097379584637e-10,
+        7.536598012336526e-10,
+        2.621658445889352e-11
+      ],
+      "max_absolute_error": 7.536598012336526e-10,
+      "relative_l2_error": 1.1880372606295096e-10
+    },
+    {
+      "m": 4,
+      "n": 1,
+      "epsilon": 1e-06,
+      "analytic": [
+        -7.239214034018614,
+        7.1187413922426614
+      ],
+      "numerical": [
+        -7.23921403356087,
+        7.1187413928086585
+      ],
+      "absolute_errors": [
+        4.5774406487453234e-10,
+        5.65997027024423e-10
+      ],
+      "max_absolute_error": 5.65997027024423e-10,
+      "relative_l2_error": 3.584815473884149e-11
+    }
+  ],
+  "analytical_test_reference": {
+    "data": "synthetic_noisy_only",
+    "seed": 4506,
+    "m": 60,
+    "n": 4,
+    "rank_with_bias": 5,
+    "lstsq_parameters_weights_then_bias": [
+      1.4693905314520515,
+      -2.000295423836734,
+      0.6916326065333267,
+      3.0208016915273253,
+      2.0183361295283526
+    ],
+    "gradient_descent_parameters_weights_then_bias": [
+      1.4693905314599294,
+      -2.000295423817412,
+      0.6916326065280444,
+      3.0208016914529603,
+      2.0183361295377575
+    ],
+    "max_parameter_difference": 7.436495863544224e-11,
+    "max_prediction_difference": 1.3219114691764844e-10,
+    "mse_lstsq": 0.007247860338616951,
+    "mse_gradient_descent": 0.007247860338616951,
+    "mse_difference": 0.0,
+    "converged": true,
+    "iterations": 392
+  },
+  "notebook": {
+    "path": "notebooks/03_linear_regression_from_scratch.ipynb",
+    "kernel": "bikeshare-demand",
+    "executed_code_cells": 6,
+    "error_outputs": 0,
+    "local_kernel_binding": "127.0.0.1",
+    "all_figure_outputs_match_exported_png": true,
+    "nbformat_valid": true
+  },
+  "figures": [
+    {
+      "path": "reports/figures/linear_regression/01_simple_initial_final.png",
+      "width": 2948,
+      "height": 1474,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 193769,
+      "sha256": "f151a22490848447853324335e4d077e7d6a4fb00c4c09514a5491e6f6200040",
+      "embedded_matches_file": true,
+      "visual_inspection": "PASS : titres, axes, légendes, courbes et cadrage inspectés"
+    },
+    {
+      "path": "reports/figures/linear_regression/02_cost_and_gradient_history.png",
+      "width": 3551,
+      "height": 1474,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 217950,
+      "sha256": "2d4fad59c81978ef0dad855b1ec1a290c743bc2781bbeebc335fc6e809ddc173",
+      "embedded_matches_file": true,
+      "visual_inspection": "PASS : titres, axes, légendes, courbes et cadrage inspectés"
+    },
+    {
+      "path": "reports/figures/linear_regression/03_loss_landscape_trajectory.png",
+      "width": 2853,
+      "height": 2063,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 308002,
+      "sha256": "9a95fe6ec76fe1c0deae1a5aa9018962fed880049d91eb2e9536f485474b3278",
+      "embedded_matches_file": true,
+      "visual_inspection": "PASS : titres, axes, légendes, courbes et cadrage inspectés"
+    },
+    {
+      "path": "reports/figures/linear_regression/04_learning_rate_comparison.png",
+      "width": 3842,
+      "height": 1474,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "bytes": 274989,
+      "sha256": "c754d3df4a7262804d60e9815640da21be55a29ed0d4d800bf0e3aea148e6477",
+      "embedded_matches_file": true,
+      "visual_inspection": "PASS : titres, axes, légendes, courbes et cadrage inspectés"
+    }
+  ],
+  "tests": {
+    "passed": 194,
+    "failed": 0,
+    "existing_passed": 182,
+    "new_passed": 12,
+    "seconds": 12.88,
+    "summary": "194 passed in 12.88s",
+    "command": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "tests",
+      "-v",
+      "--basetemp=.venv/.phase45-validation/full-tmp",
+      "-o",
+      "cache_dir=.venv/.phase45-validation/full-cache"
+    ],
+    "returncode": 0
+  },
+  "commands": {
+    "notebook": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-m",
+        "nbconvert",
+        "--to",
+        "notebook",
+        "--execute",
+        "--inplace",
+        "--ExecutePreprocessor.kernel_name=bikeshare-demand",
+        "--ExecutePreprocessor.timeout=180",
+        "--KernelManager.ip=127.0.0.1",
+        "notebooks/03_linear_regression_from_scratch.ipynb"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "[NbConvertApp] Converting notebook notebooks/03_linear_regression_from_scratch.ipynb to notebook\n.\\.venv\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.\n  self._get_loop()\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 1365392 bytes to notebooks\\03_linear_regression_from_scratch.ipynb\n",
+      "finished_at_utc": "2026-12-16T12:06:34.802498+00:00"
+    },
+    "pytest": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-v",
+        "--basetemp=.venv/.phase45-validation/full-tmp",
+        "-o",
+        "cache_dir=.venv/.phase45-validation/full-cache"
+      ],
+      "returncode": 0,
+      "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- .\\.venv\\Scripts\\python.exe\ncachedir: .venv\\.phase45-validation\\full-cache\nrootdir: .\nplugins: anyio-4.16.0, platformdirs-4.14.9\ncollecting ... collected 194 items\n\ntests/test_data_dictionary.py::test_seventeen_unique_ordered_variables PASSED [  0%]\ntests/test_data_dictionary.py::test_duplicate_names_detected PASSED      [  1%]\ntests/test_data_dictionary.py::test_header_order_mismatch PASSED         [  1%]\ntests/test_data_dictionary.py::test_missing_variable PASSED              [  2%]\ntests/test_data_dictionary.py::test_missing_required_field PASSED        [  2%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[semantic_type-inconnu-s\\xe9mantique] PASSED [  3%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[semantic_type-continuous_normalized-s\\xe9mantique] PASSED [  3%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[category-unknown-cat\\xe9gorie] PASSED [  4%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[documentation_status-MAYBE-statut] PASSED [  4%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[distinct_count-999-cardinalit\\xe9] PASSED [  5%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[storage_type-float64-stockage] PASSED [  5%]\ntests/test_data_dictionary.py::test_invalid_contract_fields[sources-value6-source] PASSED [  6%]\ntests/test_data_dictionary.py::test_observed_domain_mismatch PASSED      [  6%]\ntests/test_data_dictionary.py::test_categorical_codes_incomplete PASSED  [  7%]\ntests/test_data_dictionary.py::test_nonexistent_example PASSED           [  7%]\ntests/test_data_dictionary.py::test_example_must_match_its_record PASSED [  8%]\ntests/test_data_dictionary.py::test_target_identification PASSED         [  8%]\ntests/test_data_dictionary.py::test_direct_leakage_components[casual] PASSED [  9%]\ntests/test_data_dictionary.py::test_direct_leakage_components[registered] PASSED [  9%]\ntests/test_data_dictionary.py::test_valid_strict_json PASSED             [ 10%]\ntests/test_data_dictionary.py::test_nonstandard_json_rejected[NaN] PASSED [ 10%]\ntests/test_data_dictionary.py::test_nonstandard_json_rejected[Infinity] PASSED [ 11%]\ntests/test_data_dictionary.py::test_nonstandard_json_rejected[-Infinity] PASSED [ 11%]\ntests/test_data_dictionary.py::test_duplicate_json_keys_rejected PASSED  [ 12%]\ntests/test_data_dictionary.py::test_absolute_paths_rejected[C:\\\\private\\\\source.csv] PASSED [ 12%]\ntests/test_data_dictionary.py::test_absolute_paths_rejected[/home/member/source.csv] PASSED [ 13%]\ntests/test_data_dictionary.py::test_absolute_paths_rejected[\\\\\\\\server\\\\share\\\\source.csv] PASSED [ 13%]\ntests/test_data_dictionary.py::test_unknown_information_can_remain_null PASSED [ 14%]\ntests/test_data_dictionary.py::test_documented_ambiguities_are_accepted[season] PASSED [ 14%]\ntests/test_data_dictionary.py::test_documented_ambiguities_are_accepted[temp] PASSED [ 15%]\ntests/test_data_dictionary.py::test_documented_ambiguities_are_accepted[atemp] PASSED [ 15%]\ntests/test_data_dictionary.py::test_unresolved_without_precaution_rejected PASSED [ 16%]\ntests/test_data_dictionary.py::test_validation_preserves_inputs PASSED   [ 17%]\ntests/test_data_dictionary.py::test_cli_returns_nonzero_on_invalid_dictionary PASSED [ 17%]\ntests/test_data_inspection.py::test_conforming_dataset PASSED            [ 18%]\ntests/test_data_inspection.py::test_required_column_missing PASSED       [ 18%]\ntests/test_data_inspection.py::test_invalid_numeric_type PASSED          [ 19%]\ntests/test_data_inspection.py::test_missing_value PASSED                 [ 19%]\ntests/test_data_inspection.py::test_infinite_value PASSED                [ 20%]\ntests/test_data_inspection.py::test_exact_duplicate PASSED               [ 20%]\ntests/test_data_inspection.py::test_duplicate_identifier PASSED          [ 21%]\ntests/test_data_inspection.py::test_duplicate_timestamp PASSED           [ 21%]\ntests/test_data_inspection.py::test_hour_outside_domain PASSED           [ 22%]\ntests/test_data_inspection.py::test_invalid_category PASSED              [ 22%]\ntests/test_data_inspection.py::test_negative_counter PASSED              [ 23%]\ntests/test_data_inspection.py::test_invalid_date PASSED                  [ 23%]\ntests/test_data_inspection.py::test_missing_hour PASSED                  [ 24%]\ntests/test_data_inspection.py::test_duplicate_does_not_hide_gap PASSED   [ 24%]\ntests/test_data_inspection.py::test_incorrect_count_relation PASSED      [ 25%]\ntests/test_data_inspection.py::test_incorrect_workingday PASSED          [ 25%]\ntests/test_data_inspection.py::test_calendar_relationship[yr-1-year] PASSED [ 26%]\ntests/test_data_inspection.py::test_calendar_relationship[mnth-2-month] PASSED [ 26%]\ntests/test_data_inspection.py::test_calendar_relationship[weekday-2-weekday] PASSED [ 27%]\ntests/test_data_inspection.py::test_weekday_convention_sunday_zero PASSED [ 27%]\ntests/test_data_inspection.py::test_daily_aggregation_matches PASSED     [ 28%]\ntests/test_data_inspection.py::test_daily_aggregation_differs PASSED     [ 28%]\ntests/test_data_inspection.py::test_dates_only_in_one_file PASSED        [ 29%]\ntests/test_data_inspection.py::test_input_frames_preserved PASSED        [ 29%]\ntests/test_data_inspection.py::test_csv_readonly_and_textual_missing PASSED [ 30%]\ntests/test_data_inspection.py::test_malformed_csv_detected PASSED        [ 30%]\ntests/test_data_inspection.py::test_duplicate_csv_columns_detected PASSED [ 31%]\ntests/test_data_inspection.py::test_noninteger_counter PASSED            [ 31%]\ntests/test_data_inspection.py::test_missing_calendar_day_reported PASSED [ 32%]\ntests/test_data_inspection.py::test_valid_json_reports_and_missing_csv PASSED [ 32%]\ntests/test_data_inspection.py::test_nonfinite_json_serialization PASSED  [ 33%]\ntests/test_data_inspection.py::test_integrity_mismatch_stops_inspection PASSED [ 34%]\ntests/test_dataset_phase_validation.py::test_coherent_deliverables PASSED [ 34%]\ntests/test_dataset_phase_validation.py::test_missing_required_file PASSED [ 35%]\ntests/test_dataset_phase_validation.py::test_metadata_hash_pinned_independently PASSED [ 35%]\ntests/test_dataset_phase_validation.py::test_dictionary_specification_contradiction PASSED [ 36%]\ntests/test_dataset_phase_validation.py::test_forbidden_feature PASSED    [ 36%]\ntests/test_dataset_phase_validation.py::test_incoherent_split_policy PASSED [ 37%]\ntests/test_dataset_phase_validation.py::test_strict_json_report_without_overwriting_sources PASSED [ 37%]\ntests/test_dataset_phase_validation.py::test_documented_warning_vs_mandatory_failure PASSED [ 38%]\ntests/test_dataset_phase_validation.py::test_all_inputs_preserved PASSED [ 38%]\ntests/test_download_dataset.py::test_valid_zip PASSED                    [ 39%]\ntests/test_download_dataset.py::test_sha256_known_bytes PASSED           [ 39%]\ntests/test_download_dataset.py::test_invalid_archive PASSED              [ 40%]\ntests/test_download_dataset.py::test_only_authorized_files_extracted PASSED [ 40%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[../outside.txt] PASSED [ 41%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[/absolute.txt] PASSED [ 41%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[C:/outside.txt] PASSED [ 42%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[..\\\\outside.txt] PASSED [ 42%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[\\\\\\\\server\\\\share\\\\file] PASSED [ 43%]\ntests/test_download_dataset.py::test_missing_file_rejected PASSED        [ 43%]\ntests/test_download_dataset.py::test_original_bytes_preserved PASSED     [ 44%]\ntests/test_download_dataset.py::test_preexisting_different_file_preserved PASSED [ 44%]\ntests/test_download_dataset.py::test_crc_corruption_rejected PASSED      [ 45%]\ntests/test_download_dataset.py::test_second_execution_does_not_download PASSED [ 45%]\ntests/test_eda.py::test_nearest_boundaries_earliest_ties_and_complete_dates PASSED [ 46%]\ntests/test_eda.py::test_split_reads_only_dates_and_ignores_target PASSED [ 46%]\ntests/test_eda.py::test_split_rejects_insufficient_dates_and_invalid_calendar PASSED [ 47%]\ntests/test_eda.py::test_holdout_fields_never_converted_or_analyzed PASSED [ 47%]\ntests/test_eda.py::test_analysis_rejects_holdout_and_incomplete_membership PASSED [ 48%]\ntests/test_eda.py::test_descriptive_statistics_and_no_categorical_correlations PASSED [ 48%]\ntests/test_eda.py::test_configuration_is_not_silently_rewritten PASSED   [ 49%]\ntests/test_eda.py::test_json_strict_with_undefined_correlation_and_png_export PASSED [ 50%]\ntests/test_environment.py::test_direct_dependency_import[numpy] PASSED   [ 50%]\ntests/test_environment.py::test_direct_dependency_import[pandas] PASSED  [ 51%]\ntests/test_environment.py::test_direct_dependency_import[matplotlib] PASSED [ 51%]\ntests/test_environment.py::test_direct_dependency_import[seaborn] PASSED [ 52%]\ntests/test_environment.py::test_direct_dependency_import[sklearn] PASSED [ 52%]\ntests/test_environment.py::test_direct_dependency_import[jupyterlab] PASSED [ 53%]\ntests/test_environment.py::test_direct_dependency_import[ipykernel] PASSED [ 53%]\ntests/test_environment.py::test_direct_dependency_import[nbconvert] PASSED [ 54%]\ntests/test_environment.py::test_direct_dependency_import[streamlit] PASSED [ 54%]\ntests/test_environment.py::test_direct_dependency_import[plotly] PASSED  [ 55%]\ntests/test_environment.py::test_direct_dependency_import[pytest] PASSED  [ 55%]\ntests/test_environment.py::test_numpy_vector_addition PASSED             [ 56%]\ntests/test_environment.py::test_pandas_mean PASSED                       [ 56%]\ntests/test_environment.py::test_mean_absolute_error PASSED               [ 57%]\ntests/test_environment.py::test_plotly_json_serialization PASSED         [ 57%]\ntests/test_feature_spec.py::test_conforming_configuration PASSED         [ 58%]\ntests/test_feature_spec.py::test_missing_required_field PASSED           [ 58%]\ntests/test_feature_spec.py::test_missing_required_variable PASSED        [ 59%]\ntests/test_feature_spec.py::test_unknown_feature PASSED                  [ 59%]\ntests/test_feature_spec.py::test_duplicate_feature PASSED                [ 60%]\ntests/test_feature_spec.py::test_overlap_between_groups PASSED           [ 60%]\ntests/test_feature_spec.py::test_wrong_target PASSED                     [ 61%]\ntests/test_feature_spec.py::test_target_used_as_feature PASSED           [ 61%]\ntests/test_feature_spec.py::test_forbidden_numeric_inputs[casual] PASSED [ 62%]\ntests/test_feature_spec.py::test_forbidden_numeric_inputs[registered] PASSED [ 62%]\ntests/test_feature_spec.py::test_forbidden_numeric_inputs[instant] PASSED [ 63%]\ntests/test_feature_spec.py::test_forbidden_numeric_inputs[yr] PASSED     [ 63%]\ntests/test_feature_spec.py::test_forbidden_numeric_inputs[dteday] PASSED [ 64%]\ntests/test_feature_spec.py::test_allowed_domain_incompatible PASSED      [ 64%]\ntests/test_feature_spec.py::test_observed_domain_incompatible PASSED     [ 65%]\ntests/test_feature_spec.py::test_storage_type_incompatible PASSED        [ 65%]\ntests/test_feature_spec.py::test_incomplete_input_contract PASSED        [ 66%]\ntests/test_feature_spec.py::test_feature_order_inconsistent PASSED       [ 67%]\ntests/test_feature_spec.py::test_contract_observed_domain_incompatible PASSED [ 67%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[method-random] PASSED [ 68%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[shuffle-True] PASSED [ 68%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[group_by-None] PASSED [ 69%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[split_performed-True] PASSED [ 69%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[test_role-feature_selection] PASSED [ 70%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[target_eda_scope-full_dataset] PASSED [ 70%]\ntests/test_feature_spec.py::test_invalid_temporal_policy[fix_before_target_eda-False] PASSED [ 71%]\ntests/test_feature_spec.py::test_invalid_split_fractions PASSED          [ 71%]\ntests/test_feature_spec.py::test_nonportable_path[C:\\\\member\\\\data.csv] PASSED [ 72%]\ntests/test_feature_spec.py::test_nonportable_path[/home/member/data.csv] PASSED [ 72%]\ntests/test_feature_spec.py::test_nonportable_path[\\\\\\\\server\\\\share\\\\data.csv] PASSED [ 73%]\ntests/test_feature_spec.py::test_premature_parameters_rejected[mean_] PASSED [ 73%]\ntests/test_feature_spec.py::test_premature_parameters_rejected[scaler_mean] PASSED [ 74%]\ntests/test_feature_spec.py::test_premature_parameters_rejected[fitted_categories] PASSED [ 74%]\ntests/test_feature_spec.py::test_premature_parameters_rejected[preprocessing_parameters] PASSED [ 75%]\ntests/test_feature_spec.py::test_premature_parameters_rejected[coefficients] PASSED [ 75%]\ntests/test_feature_spec.py::test_target_components_leakage_rule PASSED   [ 76%]\ntests/test_feature_spec.py::test_preprocessing_must_fit_train_only PASSED [ 76%]\ntests/test_feature_spec.py::test_unseen_category_not_claimed_learned PASSED [ 77%]\ntests/test_feature_spec.py::test_date_context_separate PASSED            [ 77%]\ntests/test_feature_spec.py::test_raw_and_processed_outputs_distinguished PASSED [ 78%]\ntests/test_feature_spec.py::test_no_uncomputed_uncertainty_promised PASSED [ 78%]\ntests/test_feature_spec.py::test_both_models_linear_in_coefficients PASSED [ 79%]\ntests/test_feature_spec.py::test_v1_weather_codes_categorical PASSED     [ 79%]\ntests/test_feature_spec.py::test_unknown_unit_may_remain_null PASSED     [ 80%]\ntests/test_feature_spec.py::test_real_csv_header_mismatch PASSED         [ 80%]\ntests/test_feature_spec.py::test_valid_strict_json PASSED                [ 81%]\ntests/test_feature_spec.py::test_validation_preserves_configuration PASSED [ 81%]\ntests/test_feature_spec.py::test_cli_failure_returns_nonzero PASSED      [ 82%]\ntests/test_linear_regression.py::test_exact_predictions_mse_gradients_and_simultaneous_update PASSED [ 82%]\ntests/test_linear_regression.py::test_gradient_check_each_weight_and_bias_multiple_configurations PASSED [ 83%]\ntests/test_linear_regression.py::test_known_simple_and_multiple_regressions PASSED [ 84%]\ntests/test_linear_regression.py::test_independent_analytical_reference_on_identifiable_noisy_data PASSED [ 84%]\ntests/test_linear_regression.py::test_convergence_history_and_stopping_semantics PASSED [ 85%]\ntests/test_linear_regression.py::test_invalid_hyperparameters_and_data_shapes PASSED [ 85%]\ntests/test_linear_regression.py::test_prediction_guards_and_no_clipping PASSED [ 86%]\ntests/test_linear_regression.py::test_numeric_divergence_is_explicit_and_model_invalidated PASSED [ 86%]\ntests/test_linear_regression.py::test_synthetic_v1_v2_dimensions_and_single_prediction PASSED [ 87%]\ntests/test_linear_regression.py::test_input_preservation_reproducibility_and_refit_reset PASSED [ 87%]\ntests/test_linear_regression.py::test_transparent_serialization_predictions_and_integrity PASSED [ 88%]\ntests/test_linear_regression.py::test_explicit_parameter_evaluation_does_not_fit_or_mutate PASSED [ 88%]\ntests/test_manim_environment.py::test_manim_import_origin PASSED         [ 89%]\ntests/test_manim_environment.py::test_manim_classes_available[Scene] PASSED [ 89%]\ntests/test_manim_environment.py::test_manim_classes_available[MathTex] PASSED [ 90%]\ntests/test_manim_environment.py::test_manim_classes_available[Axes] PASSED [ 90%]\ntests/test_manim_environment.py::test_manim_classes_available[Dot] PASSED [ 91%]\ntests/test_manim_environment.py::test_circle_creation PASSED             [ 91%]\ntests/test_manim_environment.py::test_cairo_and_pango_components PASSED  [ 92%]\ntests/test_manim_environment.py::test_video_components PASSED            [ 92%]\ntests/test_manim_environment.py::test_latex_executable_available[latex] PASSED [ 93%]\ntests/test_manim_environment.py::test_latex_executable_available[dvisvgm] PASSED [ 93%]\ntests/test_preprocessing.py::test_encoding_stable_order_and_forbidden_columns PASSED [ 94%]\ntests/test_preprocessing.py::test_train_standardization_and_binary_indicators PASSED [ 94%]\ntests/test_preprocessing.py::test_constant_numerical_feature_and_future_warning PASSED [ 95%]\ntests/test_preprocessing.py::test_transform_requires_fit PASSED          [ 95%]\ntests/test_preprocessing.py::test_invalid_inputs_and_no_implicit_coercion PASSED [ 96%]\ntests/test_preprocessing.py::test_valid_but_unseen_category_rejected PASSED [ 96%]\ntests/test_preprocessing.py::test_single_observation_rare_and_observed_range_warning PASSED [ 97%]\ntests/test_preprocessing.py::test_hour_workingday_interactions_and_reference PASSED [ 97%]\ntests/test_preprocessing.py::test_partitions_preserve_alignment_and_reject_overlap PASSED [ 98%]\ntests/test_preprocessing.py::test_future_changes_do_not_influence_train_parameters PASSED [ 98%]\ntests/test_preprocessing.py::test_serialization_reload_determinism_and_copy_isolation PASSED [ 99%]\ntests/test_preprocessing.py::test_permanent_audit_and_explicit_historical_scope PASSED [100%]\n\n============================ 194 passed in 12.88s =============================\n",
+      "stderr": "",
+      "finished_at_utc": "2026-12-16T12:10:51.431348+00:00"
+    },
+    "pip_check": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": "",
+      "finished_at_utc": "2026-12-16T12:10:52.035398+00:00"
+    },
+    "dataset_audit": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/validate_dataset_phase.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS : livrables\nPASS : sources_et_acquisition_1_1\nPASS : qualite_recalculee_1_2\nPASS : dictionnaire_1_3\nPASS : features_contrat_anti_fuite_1_4\nPASS : coherence_documentaire\nPASS : conventions_et_qualite_dictionnaire\nPASS : architecture_permanente\nPASS : preservation_des_entrees\nAudit : PASS ; 4 WARNING documentés.\nPytest, pip check et audit Git : commandes séparées, non exécutées par ce script.\n",
+      "stderr": "",
+      "finished_at_utc": "2026-12-16T12:10:53.077676+00:00"
+    }
+  },
+  "integrity": {
+    "protected_existing_files": 99,
+    "all_sha256_unchanged": true,
+    "existing_file_hashes": {
+      ".gitattributes": "ce66df07beb63568f9a8ccddb11454154bd605b946051102cb13a2ef7bc7b034",
+      ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+      "manim.cfg": "8c2c33a6eee36ae7cbaf35415c54a000a8a9d0f74ce92dfb9b7fb6785352f0fa",
+      "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+      "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+      "config/feature_spec.json": "ada9ab3ac7ecc86e1048c4f2b419f879e76f4429787320cef00d5562a29a4421",
+      "config/split_spec.json": "5353f0400bba30b837948265d5e695748f47c10b7994033f3543113450176604",
+      "docs/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "docs/dataset.md": "e3f3a50af5b5665cef8bff490ba56c78931aff5ae78a283453eb0d8f4ef4e436",
+      "docs/data_conventions.md": "cb7e822b0968c4630cc4579479d93aed01705f05118bb790b448da33b997f7c1",
+      "docs/data_dictionary.json": "07acfccab668cdd66f2d4ba783088a248ef032107bf946934ee7decdf6a90901",
+      "docs/data_dictionary.md": "4d175fab99466815f32721604f354596ade0d9781e3f4e2955ac458fafb2a3b7",
+      "docs/environment.md": "41331a50543ce00d2637257f5305156b1564df1a98c90a873353d49ac6329b67",
+      "docs/feature_selection.md": "e8848732e7b7d7c86027af7cd3d8b627e1d1048942c1f260b870071e55442a63",
+      "docs/manim_setup.md": "e9bc33cdced8eb300b7b92cf9a699673da54815958cc078798dd1a425e5724c2",
+      "docs/prediction_contract.md": "9be43f12730c46aa92edfc7aeffc818006d55221fc763f8df21da977086b8d90",
+      "docs/quickstart.md": "fee4f0b079b0d9b7edc5161986c69d0d43a3e392bce7a03969fbd25f3da1795d",
+      "manim/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notebooks/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notebooks/01_eda.ipynb": "acd05372da144d7c78aea1d38c0c449e552c13e404138e524e9865614bfc6758",
+      "notebooks/02_preprocessing.ipynb": "984774b5119da344a0fd81bef5834176ffa0a82beed14a56130fc286f62a9a5a",
+      "presentation/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/data_quality_report.json": "c5a8ddab90dfd9847f1f2f866e35d921f021450b9849fb19133f684e8c6933b1",
+      "reports/data_quality_report.md": "7fe61f87b6e401999eb47d0b41837cd87e0b488169aae3275de5c5bf7e0f3cbd",
+      "reports/eda_report.md": "c45e9d33c23328fda0a2d8c11f830f887c1e930a5cd2f04ce7941814b2a01fd7",
+      "reports/eda_summary.json": "551f46b12f661e4b72f97002fc37ce1a975efeb689b685e97c42308494040918",
+      "reports/manim_dependency_inventory.json": "9646c8280dbf8f0200c4c1f63818e89c33532027485151b0d73f348c6cf84f88",
+      "reports/manim_render_validation.json": "8af4f93d585bfb288a7ee4bd856b9272da33d70bcdc5b4c70415dcc20c4b399d",
+      "reports/missing_hours.csv": "ccc149712574403ed41244359d3825be49c3d1d04f415adaee88e44d5e3dbd46",
+      "reports/phase_0_validation.json": "af82323d5be708436ada91a5bcf12c582d72e7fb9e529d3cdb30c5b19790189a",
+      "reports/phase_1_validation.json": "88e7262f8fe471c1ae9e777ee13a6059322cb307334246093e9bc2c239c2016d",
+      "reports/phase_1_validation.md": "e92a73a87ea5bb6548aa5e59bf0ff24d6626965d675e6aba7b14db831f4eaf0d",
+      "reports/preprocessing_report.md": "ad2cd825da05d1f5a3e7cb77321049c5d0833f6238b4baaa86ed30d6c0bc6f5e",
+      "reports/preprocessing_summary.json": "2a73f51290d8911e0d9a8d5a7e866f041bc55623788d6187b86cbeffd252115c",
+      "scripts/check_environment.ps1": "e95367bb1941deee583a2fb97c587c29dcaa9b462e9ddb27b38f84ac6aab4079",
+      "scripts/download_dataset.py": "a09d86a97f8815fde308d2ae196320d688ed644bbeefc5a539615dfa5aa9b73a",
+      "scripts/inspect_dataset.py": "6cd65b23299d7a894198908edee38c48c9944fe7b71c3d64685181991e528503",
+      "scripts/run_eda.py": "7afe73e8527481f405b6bc2ec1b17448f20a2dcd479bb9efccf44d56a9ab8eab",
+      "scripts/run_preprocessing.py": "e818e9028e18b99769ef362197b67f0a2d93ce6fe70b200d8d4b0b1ac674378f",
+      "scripts/validate_dataset_phase.py": "37ba33c8d3e27b83244999ab914bf921904eb8bfe84181058e9617746d65c8f2",
+      "scripts/validate_data_dictionary.py": "78eb7b36b881a4095e17de211180213b4417181dd70193874c0fec80ed700591",
+      "scripts/validate_feature_spec.py": "640c2a51843ab679a2d0880dc74d722806bc10d4f9a2efe32bad89ef276728f3",
+      "src/data_inspection.py": "ddecc0379710749787b060906f6dc1b8e962ffc7d4d29db258371112b8b6a067",
+      "src/eda.py": "04350b8b961763b3dad97bfad96e31b51f7fc9a5befe39d275f5adeef42648f8",
+      "src/preprocessing.py": "ab157d14b173b17c44d59c828fec8b826ef8081996c4afd781e643aa690f0cfe",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_dataset_phase_validation.py": "7780f423aa00ccb021d374a65b023211f6ccf416265aa214eaa1f6fcfecd2da1",
+      "tests/test_data_dictionary.py": "87f9cfbf471763ab5bfa17c7f500e5627edf934024d54cdd603f82d17f54c9b9",
+      "tests/test_data_inspection.py": "a94d1caf1237f75fb92f65e33bc6c974904e8bc955748785cf3e3ae1d287a2e8",
+      "tests/test_download_dataset.py": "4722cefe3d7a643a891cfe61e7425970320a734bbbfb80060967cf7754380d7e",
+      "tests/test_eda.py": "1441c3305b68d6a13d37edc2f7bbc2a1dd312914abc087d1740876e0073e2f74",
+      "tests/test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+      "tests/test_feature_spec.py": "4d26b6eccafdf965f3f72a25d6cfcc7d9f23c7c73a7ba376bb7450977af1612c",
+      "tests/test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce",
+      "tests/test_preprocessing.py": "e754b3d4247d5586057a643bc8b6af6d25992b4cc454b57fc20edfc84a2715a0",
+      "video/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/figures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/figures/eda/01_target_distribution.png": "4d55150a8319e8dc1b1330804d3e75443ca59ac2b4795e12732f1395044f20c2",
+      "reports/figures/eda/02_weather_distributions.png": "3d20c2fc7d9b4f9b3c19edf6601ce50687ce838c713563b9716155edda5c7571",
+      "reports/figures/eda/03_category_coverage.png": "9e60a3daedcafb5abe25a5531420fb86e2761a24e373492f743d39bc1db3e097",
+      "reports/figures/eda/04_quantitative_correlations.png": "e2fb4fce22eeb315c86bfd83a19abc98e761c920542a6d46f096fbc3af508e3e",
+      "reports/figures/eda/05_weather_target_relations.png": "bbfca231b1a60ae5c5000854b08c4f06fd979b67d6bf7675e9e5ef325f5e3bc0",
+      "reports/figures/eda/06_categorical_target.png": "61ac644b8898a61eb1f4694bf75c2dc9fdb854f28f95a3560ff379339efe7b86",
+      "reports/figures/eda/07_hourly_profiles.png": "55890cfefb6f63f2f801c3e1363bd67426a489b4b53c9bcf4ffcabb02b8c084b",
+      "reports/figures/eda/08_calendar_profiles.png": "55d1b074805202a8de871ebffe2eb7a212991318ae82ed513bfc453c2d090919",
+      "reports/figures/eda/09_training_chronology.png": "912b7d0cc34048d2859480aeb755ab8d4f5b38fde50c967e0fe9bc1a9164c558",
+      "reports/figures/eda/10_hour_weekday_heatmap.png": "e95b9d5a8326c540fd6ca96be7b469b400b7560d1ed3d81f9553a0b7879134d3",
+      "reports/figures/eda/11_seasonal_hourly_profiles.png": "e2f3f2239633ffbfab7775648d30a26308e863cf77008b60dd187f71038c9163",
+      "reports/figures/eda/12_temp_atemp_comparison.png": "7435f4cbfc735d0dba8bf98f52b7d83c5a55c75a67481eee181d6e622e8ff8d6",
+      "models/preprocessors/v1.json": "1550ccae3a96e6196ee29d4e3517710b545673eb92168c6b6ceb574cd8d83dd8",
+      "models/preprocessors/v2.json": "0f00a9cf3a8415912765d249e122a7facb8feed5bcde45021572c1e991d1f36a",
+      "manim/smoke_tests/geometry_test.py": "eafc059831c1ee0ec4f5f0614f3fdd1a5ba44305ecd280e65024ce31aafafe20",
+      "manim/smoke_tests/math_test.py": "8d67fcc924f830e727c6985a2fe7ce11df7b43ad8dde1d9944821f1344d84096",
+      "manim/smoke_tests/plot_test.py": "519cdff58d25cd6b63ec747774a367267e9898fcf294812d0b380d1a3492458c",
+      "data/processed/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/processed/manifest.json": "4d038e16e83d6bfb67d30ae2f159bbcecd7ae50ab18341001b2bbb31d916e3e0",
+      "data/raw/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/raw/bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "data/raw/dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25",
+      "data/raw/day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+      "data/raw/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+      "data/raw/Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+      "data/processed/common/test_rows.json": "aec97f0258eacf37a80afef0436a4fa94c331fb219d4a5f92b01ced205ae5716",
+      "data/processed/common/test_y.npy": "5f9bccf720041439a5716b3dae1939eeefd7a173a57f0c4357d3c715b618631b",
+      "data/processed/common/train_rows.json": "0ef787a500a9433e462459a8aec4f9f6fe2de96c03864172eaeddb358b1f84ad",
+      "data/processed/common/train_y.npy": "33492a4c1e30119325df000091beb5edf898be1c96c4615300295656f402da8b",
+      "data/processed/common/validation_rows.json": "bef644af939af3df388c11394503b6d06987d7e5ae2181817f4d2dbee74f51e2",
+      "data/processed/common/validation_y.npy": "a5f707e7960243d8dcbbf9e1e4af9e199bb63c59ec2de687d065ae1a62e5fe0e",
+      "data/processed/V1/test.npy": "aba6440d76fe395389debb7440e2908b95dcbb0623c8a52bba613bd725807e98",
+      "data/processed/V1/train.npy": "2ce5ae55f5dfaa4cf9f73dc54ac66a3479d6f4c64aeee00dcfe637d9ec49fb34",
+      "data/processed/V1/validation.npy": "e40c1981d8e3e2a41aa4805b88039f372ae851169815a3d29896d075f193497b",
+      "data/processed/V2/test.npy": "29a1280ed095d987a9d0f2c70335e9a99658e14dc50a20ea5d500dcffb2cfa7f",
+      "data/processed/V2/train.npy": "e88d7e08d9b60247c2b33c12dd9d906006df164b9c35cd4077cc11334290906c",
+      "data/processed/V2/validation.npy": "3a7ac1380a2997aff1d904c9433f48adcbd150d7288a156f60577f97cbf59508",
+      "application/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/components/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/pages/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "permanent_agent_rules_unchanged": true,
+    "permanent_agent_rules_sha256": "b4e2e9d627c1b344ddcc0f1caaecc3cea18a7f08ad6309c748758d662765e057",
+    "new_files_trackable": true,
+    "git_commits": 0,
+    "git_remotes": [],
+    "git_index_entries": 0,
+    "venv_ignored": true,
+    "post_cleanup_sha256_verified": true,
+    "permanent_agent_rules_reverified_after_cleanup": true
+  },
+  "limitations": [
+    "Résultats exclusivement synthétiques ; aucune performance BikeShare mesurée.",
+    "Tolérance absolue dépendante des unités ; stabilité non garantie pour tout taux positif.",
+    "Le SHA-256 JSON vérifie les altérations accidentelles, pas l’authenticité.",
+    "Avertissements Windows Proactor et TCP Jupyter ; kernel explicitement lié à 127.0.0.1, sans serveur public."
+  ],
+  "cleanup": {
+    "status": "PASS",
+    "temporary_validation_root_removed": true,
+    "synthetic_serialization_directories_remaining": 0,
+    "only_created_temporary_files_removed": true,
+    "resolved_absolute_target_and_no_reparse_points_verified": true,
+    "checked_at_utc": "2026-12-16T12:13:15.222959+00:00"
+  },
+  "files_created": [
+    "src/linear_regression.py",
+    "tests/test_linear_regression.py",
+    "docs/linear_regression_math.md",
+    "notebooks/03_linear_regression_from_scratch.ipynb",
+    "reports/linear_regression_validation.json",
+    "reports/linear_regression_report.md",
+    "reports/figures/linear_regression/01_simple_initial_final.png",
+    "reports/figures/linear_regression/02_cost_and_gradient_history.png",
+    "reports/figures/linear_regression/03_loss_landscape_trajectory.png",
+    "reports/figures/linear_regression/04_learning_rate_comparison.png"
+  ],
+  "files_modified": [
+    "AGENTS.md",
+    "README.md"
+  ],
+  "process_audit": {
+    "checked_at_utc": "2026-12-16T12:10:50.5553159Z",
+    "method": "Get-CimInstance Win32_Process, filtre Python + BikeShare + ipykernel/nbconvert/streamlit/jupyter/manim",
+    "active_count": 0,
+    "status": "PASS"
+  },
+  "incidents": [
+    {
+      "stage": "cleanup_report_finalization",
+      "initial_result": "AssertionError on prefix marker",
+      "cause": "PowerShell stdin encoding replaced accented characters in inline Python marker",
+      "correction": "Construct marker with Unicode code points in an ASCII-only verification command",
+      "recheck": "PASS; permanent rule prefix SHA-256 equals initial snapshot; no project source changed"
+    }
+  ],
+  "deliverable_sha256": {
+    "src/linear_regression.py": "9fdad108e24b856cfad1c2d42ba160c82a3cb5c2879a051366b8ebe4b787751e",
+    "tests/test_linear_regression.py": "ef3c242dfb26df6bfae763a00b18ffe9688b9fd94215dba1c45796bef0bc0a25",
+    "docs/linear_regression_math.md": "5f359f3b4f07056dfed1364c40779c15b908f3e82b1702ef5567cdce2b1e514e",
+    "notebooks/03_linear_regression_from_scratch.ipynb": "0e337e221ec6805060e119455e0458d7736050ab41a02c94694d9d03069eefc2",
+    "reports/figures/linear_regression/01_simple_initial_final.png": "f151a22490848447853324335e4d077e7d6a4fb00c4c09514a5491e6f6200040",
+    "reports/figures/linear_regression/02_cost_and_gradient_history.png": "2d4fad59c81978ef0dad855b1ec1a290c743bc2781bbeebc335fc6e809ddc173",
+    "reports/figures/linear_regression/03_loss_landscape_trajectory.png": "9a95fe6ec76fe1c0deae1a5aa9018962fed880049d91eb2e9536f485474b3278",
+    "reports/figures/linear_regression/04_learning_rate_comparison.png": "c754d3df4a7262804d60e9815640da21be55a29ed0d4d800bf0e3aea148e6477",
+    "AGENTS.md": "240e6981457cbe1aad34b19749979589d8fddc4f590c2d4cb6237dd76a4a1b1b",
+    "README.md": "b5c5ecc2d8fca3389b8087e79db5748482025595f5ecf1ccfdce7d546e8854ff"
+  }
+}

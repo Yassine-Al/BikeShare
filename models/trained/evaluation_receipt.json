@@ -1,0 +1,14 @@
+{
+  "campaign_id": "phase_7_final_test_001",
+  "created_before_test_load_utc": "2026-12-16T13:35:10.184948+00:00",
+  "model_list": [
+    "Mean Baseline",
+    "V1",
+    "V2",
+    "sklearn_V1",
+    "sklearn_V2"
+  ],
+  "selection_locked_at_utc": "2026-12-16T13:34:41.497756+00:00",
+  "selection_manifest_sha256": "66d2f7537affb4d2306916196fea744f9e7ef9f5d9b844a97c196778906cced3",
+  "status": "STARTED_WITH_LOCKED_MODELS"
+}

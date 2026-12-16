@@ -1,0 +1,845 @@
+{
+  "step": "1.5",
+  "validated_at_utc": "2026-12-16T01:13:08.038814+00:00",
+  "technical_status": "PASS",
+  "checks": [
+    {
+      "name": "livrables",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "sources_et_acquisition_1_1",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "qualite_recalculee_1_2",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "dictionnaire_1_3",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "features_contrat_anti_fuite_1_4",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "coherence_documentaire",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "conventions_et_qualite_dictionnaire",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "architecture_et_perimetre",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "preservation_des_entrees",
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "warnings": [
+    {
+      "file": "hour.csv",
+      "column_or_relation": "timestamps",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "165 créneaux absents de la grille naïve",
+      "potential_impact": "Couverture temporelle irrégulière ; absence différente de zéro location",
+      "recommendation": "Décider ultérieurement du traitement des lacunes, sans créer de lignes à cette étape.",
+      "kind": "data"
+    },
+    {
+      "file": "Readme.txt / page UCI",
+      "column_or_relation": "season",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Libellés officiels des saisons contradictoires",
+      "potential_impact": "Interprétation des codes ambiguë ; catégories numériques 1 à 4 valides",
+      "recommendation": "Conserver les codes ; clarifier le dictionnaire avant interprétation.",
+      "kind": "documentation"
+    },
+    {
+      "file": "Readme.txt / page UCI",
+      "column_or_relation": "temp / atemp",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Descriptions de normalisation différentes",
+      "potential_impact": "Conversion en températures physiques ambiguë",
+      "recommendation": "Ne pas inverser arbitrairement une formule ; documenter la convention retenue ultérieurement.",
+      "kind": "documentation"
+    },
+    {
+      "file": "hour.csv",
+      "column_or_relation": "fuseau horaire / DST",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Aucun fuseau ni décalage UTC par ligne",
+      "potential_impact": "Une grille naïve ne démontre pas des heures physiques manquantes liées au changement d'heure",
+      "recommendation": "Garder les timestamps naïfs et clarifier toute politique de fuseau ultérieurement.",
+      "kind": "limitation"
+    }
+  ],
+  "tests": {
+    "status": "PASS",
+    "old_passed": 153,
+    "new_passed": 9,
+    "passed": 162,
+    "failed": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "summary": "162 passed in 12.04s",
+    "command": [
+      ".\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "tests",
+      "-v",
+      "--basetemp=.venv/.step15-validation/final-tmp",
+      "-o",
+      "cache_dir=.venv/.step15-validation/final-cache"
+    ],
+    "returncode": 0,
+    "complete_stdout": "reports/phase_1_validation.md"
+  },
+  "dependencies": {
+    "status": "PASS",
+    "direct_count": 12,
+    "locked_application_count": 146,
+    "installed_distribution_count_with_pip": 147,
+    "pip_version": "26.2.1",
+    "direct_versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "scikit-learn": "1.9.1",
+      "jupyterlab": "4.6.7",
+      "ipykernel": "7.4.0",
+      "nbconvert": "7.17.2",
+      "streamlit": "1.68.0",
+      "plotly": "7.2.0",
+      "pytest": "9.2.0",
+      "manim": "0.22.1"
+    },
+    "changed_versions": [],
+    "missing": [],
+    "unexpected": [],
+    "origins": ".venv/Lib/site-packages",
+    "lock_matches_installation": true,
+    "matches_previous_inventory": true,
+    "requirements_files_unchanged": true,
+    "pip_check": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  },
+  "scope": "Audit seul ; aucun preprocessing, EDA, découpage ou modèle.",
+  "source_inventory": {
+    "bike-sharing-dataset.zip": {
+      "path": "data/raw/bike-sharing-dataset.zip",
+      "size_bytes": 279992,
+      "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+    },
+    "hour.csv": {
+      "path": "data/raw/hour.csv",
+      "size_bytes": 1156736,
+      "sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+    },
+    "day.csv": {
+      "path": "data/raw/day.csv",
+      "size_bytes": 57569,
+      "sha256": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be"
+    },
+    "Readme.txt": {
+      "path": "data/raw/Readme.txt",
+      "size_bytes": 5607,
+      "sha256": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175"
+    },
+    "dataset_metadata.json": {
+      "path": "data/raw/dataset_metadata.json",
+      "size_bytes": 3251,
+      "sha256": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25"
+    }
+  },
+  "dataset": {
+    "dataset_name": "Bike Sharing Dataset",
+    "uci_id": 275,
+    "authors": [
+      "Hadi Fanaee-T",
+      "João Gama"
+    ],
+    "doi": "10.24432/C5W894",
+    "license": {
+      "identifier": "CC-BY-4.0",
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "verified_source": "https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset"
+    }
+  },
+  "quality": {
+    "status": "utilisable avec réserves",
+    "comparison": "RECOMPUTED_IN_MEMORY",
+    "severity_counts": {
+      "INFO": 2,
+      "WARNING": 4,
+      "ERROR": 0,
+      "CRITICAL": 0
+    },
+    "dimensions": {
+      "hour.csv": [
+        17379,
+        17
+      ],
+      "day.csv": [
+        731,
+        16
+      ]
+    },
+    "temporal": {
+      "status": "PASS",
+      "first_timestamp": "2011-01-01T00:00:00",
+      "last_timestamp": "2012-12-31T23:00:00",
+      "invalid_dates": 0,
+      "invalid_timestamps": 0,
+      "chronological": true,
+      "distinct_dates": 731,
+      "years": [
+        2011,
+        2012
+      ],
+      "leap_day_2012_present": true,
+      "observed_rows": 17379,
+      "unique_timestamps": 17379,
+      "duplicate_timestamps": 0,
+      "theoretical_slots": 17544,
+      "missing_count": 165,
+      "time_convention": "Heures locales naïves sans fuseau ni décalage UTC fourni ; aucune correction DST supposée.",
+      "days_24": 655,
+      "days_under_24": 76,
+      "days_over_24": 0,
+      "calendar_days": 731,
+      "covers_full_2011_2012": true,
+      "full_period_expected_hours": 17544,
+      "full_period_row_difference": 165
+    },
+    "hourly_daily_comparison": {
+      "status": "PASS",
+      "common_dates": 731,
+      "dates_only_hour": [],
+      "dates_only_day": [],
+      "all_counters_identical_days": 731,
+      "all_counters_different_days": 0,
+      "counters": {
+        "casual": {
+          "identical_days": 731,
+          "different_days": 0,
+          "maximum_absolute_difference": 0,
+          "total_absolute_difference": 0
+        },
+        "registered": {
+          "identical_days": 731,
+          "different_days": 0,
+          "maximum_absolute_difference": 0,
+          "total_absolute_difference": 0
+        },
+        "cnt": {
+          "identical_days": 731,
+          "different_days": 0,
+          "maximum_absolute_difference": 0,
+          "total_absolute_difference": 0
+        }
+      },
+      "differences": [],
+      "examples": []
+    },
+    "relations": {
+      "hour.csv": {
+        "cnt_sum": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "year": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "month": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday_convention": "0=dimanche, 1=lundi, ..., 6=samedi ; vérifiée par comparaison aux dates",
+        "monday_zero_mismatch_count": 17379
+      },
+      "day.csv": {
+        "cnt_sum": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "year": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "month": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday_convention": "0=dimanche, 1=lundi, ..., 6=samedi ; vérifiée par comparaison aux dates",
+        "monday_zero_mismatch_count": 731
+      }
+    }
+  },
+  "groups": {
+    "baseline_features": [
+      "season",
+      "hr",
+      "workingday",
+      "weathersit",
+      "temp",
+      "hum",
+      "windspeed"
+    ],
+    "candidate_features": [
+      "mnth",
+      "holiday",
+      "weekday",
+      "atemp"
+    ],
+    "excluded_features": [
+      "instant",
+      "yr",
+      "casual",
+      "registered"
+    ],
+    "context_columns": [
+      "dteday"
+    ],
+    "target": "cnt"
+  },
+  "experimental_protocol": {
+    "method": "chronological",
+    "time_columns": [
+      "dteday",
+      "hr"
+    ],
+    "group_by": "dteday",
+    "shuffle": false,
+    "approximate_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "split_performed": false,
+    "boundaries_status": "NOT_COMPUTED",
+    "day_boundary_rule": "Toutes les observations existantes d’une date dans un seul ensemble, même si ce jour comporte moins de 24 lignes.",
+    "fix_before_target_eda": true,
+    "target_eda_scope": "train_only",
+    "structural_checks_scope": "full_dataset_allowed",
+    "validation_role": "model_and_feature_choices",
+    "test_role": "final_evaluation_only",
+    "seasonal_limitations": "Sur deux années, les blocs successifs peuvent couvrir des saisons et distributions différentes ; aucune représentation de chaque catégorie dans train n’est garantie.",
+    "missing_hours": "Conserver les observations existantes ; ne pas créer de ligne ni remplacer une absence par zéro."
+  },
+  "methodological_schedule": {
+    "phase_2": "Fixer les frontières sans cnt avant EDA guidant le modèle ; configuration reproductible.",
+    "target_eda": "train_only",
+    "physical_split_and_preprocessing": "phase_3",
+    "boundaries_computed_here": false
+  },
+  "limitations": [
+    "Pertinence statistique des sept variables non démontrée à cette étape.",
+    "Exclure yr peut perdre une information de tendance annuelle ; ce choix n’est pas une preuve de fuite intrinsèque.",
+    "Météo historique observée : évaluation conditionnelle, distincte d’une chaîne réelle de prévision météo future.",
+    "Catégorie weathersit=4 rare ; généralisation et estimation potentiellement instables.",
+    "165 créneaux absents ; absence de ligne différente de zéro location.",
+    "Horizon de prévision et provenance de la météo à documenter lors du déploiement futur.",
+    "Bornes observées ne constituent pas des bornes théoriques ni une garantie de généralisation.",
+    "Aucun modèle, performance, paramètre appris, encodage ou découpage produit."
+  ],
+  "remaining_decisions": [
+    "Encodages et références",
+    "Standardisation train uniquement",
+    "Ajout des candidates",
+    "Horizon et provenance météo",
+    "Support des catégories",
+    "Post-traitement et affichage"
+  ],
+  "input_sha256": {
+    "AGENTS.md": "61d573ab5cab49499ef3e550bb3024aa6df712a503898b7108106ec711006d95",
+    "README.md": "11d2b6607f148f6f72c936f16cf3748a572c1ba28bb0d4a88ba0738db458e594",
+    "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+    "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+    ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+    ".gitattributes": "e351937d3cbdd96c42ede007969d8ffca01526b985ce63ded6dec5a22edc653f",
+    "manim.cfg": "8c2c33a6eee36ae7cbaf35415c54a000a8a9d0f74ce92dfb9b7fb6785352f0fa",
+    "data/raw/bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+    "data/raw/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+    "data/raw/day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+    "data/raw/Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+    "data/raw/dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25",
+    "docs/dataset.md": "e3f3a50af5b5665cef8bff490ba56c78931aff5ae78a283453eb0d8f4ef4e436",
+    "docs/data_dictionary.md": "4d175fab99466815f32721604f354596ade0d9781e3f4e2955ac458fafb2a3b7",
+    "docs/data_dictionary.json": "07acfccab668cdd66f2d4ba783088a248ef032107bf946934ee7decdf6a90901",
+    "docs/data_conventions.md": "cb7e822b0968c4630cc4579479d93aed01705f05118bb790b448da33b997f7c1",
+    "docs/feature_selection.md": "e8848732e7b7d7c86027af7cd3d8b627e1d1048942c1f260b870071e55442a63",
+    "docs/prediction_contract.md": "085082e5c531972fec5261057ade9bf64d3551edd7e8ed3782ca2e9b70381cb9",
+    "docs/environment.md": "41331a50543ce00d2637257f5305156b1564df1a98c90a873353d49ac6329b67",
+    "docs/quickstart.md": "fee4f0b079b0d9b7edc5161986c69d0d43a3e392bce7a03969fbd25f3da1795d",
+    "config/feature_spec.json": "ada9ab3ac7ecc86e1048c4f2b419f879e76f4429787320cef00d5562a29a4421",
+    "src/data_inspection.py": "ddecc0379710749787b060906f6dc1b8e962ffc7d4d29db258371112b8b6a067",
+    "reports/phase_0_validation.json": "af82323d5be708436ada91a5bcf12c582d72e7fb9e529d3cdb30c5b19790189a",
+    "reports/data_quality_report.json": "c5a8ddab90dfd9847f1f2f866e35d921f021450b9849fb19133f684e8c6933b1",
+    "reports/data_quality_report.md": "7fe61f87b6e401999eb47d0b41837cd87e0b488169aae3275de5c5bf7e0f3cbd",
+    "reports/missing_hours.csv": "ccc149712574403ed41244359d3825be49c3d1d04f415adaee88e44d5e3dbd46",
+    "scripts/download_dataset.py": "a09d86a97f8815fde308d2ae196320d688ed644bbeefc5a539615dfa5aa9b73a",
+    "scripts/inspect_dataset.py": "6cd65b23299d7a894198908edee38c48c9944fe7b71c3d64685181991e528503",
+    "scripts/validate_data_dictionary.py": "78eb7b36b881a4095e17de211180213b4417181dd70193874c0fec80ed700591",
+    "scripts/validate_feature_spec.py": "640c2a51843ab679a2d0880dc74d722806bc10d4f9a2efe32bad89ef276728f3",
+    "scripts/validate_dataset_phase.py": "51ecdfc2c720a27852aebc75aff9c608b76ba11a62f6a08c92ac95f45a1f8e9a",
+    "tests/test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+    "tests/test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce",
+    "tests/test_download_dataset.py": "4722cefe3d7a643a891cfe61e7425970320a734bbbfb80060967cf7754380d7e",
+    "tests/test_data_inspection.py": "a94d1caf1237f75fb92f65e33bc6c974904e8bc955748785cf3e3ae1d287a2e8",
+    "tests/test_data_dictionary.py": "87f9cfbf471763ab5bfa17c7f500e5627edf934024d54cdd603f82d17f54c9b9",
+    "tests/test_feature_spec.py": "4d26b6eccafdf965f3f72a25d6cfcc7d9f23c7c73a7ba376bb7450977af1612c",
+    "tests/test_dataset_phase_validation.py": "7780f423aa00ccb021d374a65b023211f6ccf416265aa214eaa1f6fcfecd2da1"
+  },
+  "consultation_date_local": "2026-12-16",
+  "consultation_timezone": "Africa/Casablanca",
+  "phase": 1,
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "python": "3.13.15",
+    "python_executable": ".venv/Scripts/python.exe",
+    "venv_isolated": true
+  },
+  "executions": {
+    "dictionary": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/validate_data_dictionary.py"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stdout": "PASS : 17 variables uniques et ordonnees ; champs, types, domaines, exemples reels, cible, fuites et portabilite conformes.\n",
+      "stderr": ""
+    },
+    "features": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/validate_feature_spec.py"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stdout": "PASS : 17 variables partitionnees ; 7 baseline, 4 candidates, 4 exclues, 1 contexte, 1 cible ; contrats, anti-fuite et protocole conformes. Aucun traitement execute.\n",
+      "stderr": ""
+    },
+    "global_root": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "scripts/validate_dataset_phase.py"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stdout": "PASS : livrables\nPASS : sources_et_acquisition_1_1\nPASS : qualite_recalculee_1_2\nPASS : dictionnaire_1_3\nPASS : features_contrat_anti_fuite_1_4\nPASS : coherence_documentaire\nPASS : conventions_et_qualite_dictionnaire\nPASS : architecture_et_perimetre\nPASS : preservation_des_entrees\nAudit : PASS ; 4 WARNING documentés.\nPytest, pip check et audit Git : commandes séparées, non exécutées par ce script.\n",
+      "stderr": ""
+    },
+    "global_other_cwd": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        ".\\scripts\\validate_dataset_phase.py"
+      ],
+      "cwd": ".venv/.step15-validation",
+      "returncode": 0,
+      "stdout": "PASS : livrables\nPASS : sources_et_acquisition_1_1\nPASS : qualite_recalculee_1_2\nPASS : dictionnaire_1_3\nPASS : features_contrat_anti_fuite_1_4\nPASS : coherence_documentaire\nPASS : conventions_et_qualite_dictionnaire\nPASS : architecture_et_perimetre\nPASS : preservation_des_entrees\nAudit : PASS ; 4 WARNING documentés.\nPytest, pip check et audit Git : commandes séparées, non exécutées par ce script.\n",
+      "stderr": ""
+    },
+    "pip_check": {
+      "command": [
+        ".\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": ".",
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  },
+  "integrity": {
+    "protected_before_sha256": {
+      ".gitattributes": "e351937d3cbdd96c42ede007969d8ffca01526b985ce63ded6dec5a22edc653f",
+      ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+      "manim.cfg": "8c2c33a6eee36ae7cbaf35415c54a000a8a9d0f74ce92dfb9b7fb6785352f0fa",
+      "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+      "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+      "config/feature_spec.json": "ada9ab3ac7ecc86e1048c4f2b419f879e76f4429787320cef00d5562a29a4421",
+      "docs/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "docs/data_conventions.md": "cb7e822b0968c4630cc4579479d93aed01705f05118bb790b448da33b997f7c1",
+      "docs/data_dictionary.json": "07acfccab668cdd66f2d4ba783088a248ef032107bf946934ee7decdf6a90901",
+      "docs/data_dictionary.md": "4d175fab99466815f32721604f354596ade0d9781e3f4e2955ac458fafb2a3b7",
+      "docs/environment.md": "41331a50543ce00d2637257f5305156b1564df1a98c90a873353d49ac6329b67",
+      "docs/manim_setup.md": "e9bc33cdced8eb300b7b92cf9a699673da54815958cc078798dd1a425e5724c2",
+      "docs/prediction_contract.md": "085082e5c531972fec5261057ade9bf64d3551edd7e8ed3782ca2e9b70381cb9",
+      "manim/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notebooks/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "presentation/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/data_quality_report.json": "c5a8ddab90dfd9847f1f2f866e35d921f021450b9849fb19133f684e8c6933b1",
+      "reports/data_quality_report.md": "7fe61f87b6e401999eb47d0b41837cd87e0b488169aae3275de5c5bf7e0f3cbd",
+      "reports/manim_dependency_inventory.json": "9646c8280dbf8f0200c4c1f63818e89c33532027485151b0d73f348c6cf84f88",
+      "reports/manim_render_validation.json": "8af4f93d585bfb288a7ee4bd856b9272da33d70bcdc5b4c70415dcc20c4b399d",
+      "reports/missing_hours.csv": "ccc149712574403ed41244359d3825be49c3d1d04f415adaee88e44d5e3dbd46",
+      "reports/phase_0_validation.json": "af82323d5be708436ada91a5bcf12c582d72e7fb9e529d3cdb30c5b19790189a",
+      "scripts/check_environment.ps1": "e95367bb1941deee583a2fb97c587c29dcaa9b462e9ddb27b38f84ac6aab4079",
+      "scripts/download_dataset.py": "a09d86a97f8815fde308d2ae196320d688ed644bbeefc5a539615dfa5aa9b73a",
+      "scripts/inspect_dataset.py": "6cd65b23299d7a894198908edee38c48c9944fe7b71c3d64685181991e528503",
+      "scripts/validate_data_dictionary.py": "78eb7b36b881a4095e17de211180213b4417181dd70193874c0fec80ed700591",
+      "scripts/validate_feature_spec.py": "640c2a51843ab679a2d0880dc74d722806bc10d4f9a2efe32bad89ef276728f3",
+      "src/data_inspection.py": "ddecc0379710749787b060906f6dc1b8e962ffc7d4d29db258371112b8b6a067",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_data_dictionary.py": "87f9cfbf471763ab5bfa17c7f500e5627edf934024d54cdd603f82d17f54c9b9",
+      "tests/test_data_inspection.py": "a94d1caf1237f75fb92f65e33bc6c974904e8bc955748785cf3e3ae1d287a2e8",
+      "tests/test_download_dataset.py": "4722cefe3d7a643a891cfe61e7425970320a734bbbfb80060967cf7754380d7e",
+      "tests/test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+      "tests/test_feature_spec.py": "4d26b6eccafdf965f3f72a25d6cfcc7d9f23c7c73a7ba376bb7450977af1612c",
+      "tests/test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce",
+      "video/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/figures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manim/smoke_tests/geometry_test.py": "eafc059831c1ee0ec4f5f0614f3fdd1a5ba44305ecd280e65024ce31aafafe20",
+      "manim/smoke_tests/math_test.py": "8d67fcc924f830e727c6985a2fe7ce11df7b43ad8dde1d9944821f1344d84096",
+      "manim/smoke_tests/plot_test.py": "519cdff58d25cd6b63ec747774a367267e9898fcf294812d0b380d1a3492458c",
+      "data/processed/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/raw/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/raw/bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "data/raw/dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25",
+      "data/raw/day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+      "data/raw/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+      "data/raw/Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+      "application/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/components/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/pages/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "protected_after_sha256": {
+      ".gitattributes": "e351937d3cbdd96c42ede007969d8ffca01526b985ce63ded6dec5a22edc653f",
+      ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+      "manim.cfg": "8c2c33a6eee36ae7cbaf35415c54a000a8a9d0f74ce92dfb9b7fb6785352f0fa",
+      "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+      "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+      "config/feature_spec.json": "ada9ab3ac7ecc86e1048c4f2b419f879e76f4429787320cef00d5562a29a4421",
+      "docs/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "docs/data_conventions.md": "cb7e822b0968c4630cc4579479d93aed01705f05118bb790b448da33b997f7c1",
+      "docs/data_dictionary.json": "07acfccab668cdd66f2d4ba783088a248ef032107bf946934ee7decdf6a90901",
+      "docs/data_dictionary.md": "4d175fab99466815f32721604f354596ade0d9781e3f4e2955ac458fafb2a3b7",
+      "docs/environment.md": "41331a50543ce00d2637257f5305156b1564df1a98c90a873353d49ac6329b67",
+      "docs/manim_setup.md": "e9bc33cdced8eb300b7b92cf9a699673da54815958cc078798dd1a425e5724c2",
+      "docs/prediction_contract.md": "085082e5c531972fec5261057ade9bf64d3551edd7e8ed3782ca2e9b70381cb9",
+      "manim/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "models/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notebooks/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "presentation/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/data_quality_report.json": "c5a8ddab90dfd9847f1f2f866e35d921f021450b9849fb19133f684e8c6933b1",
+      "reports/data_quality_report.md": "7fe61f87b6e401999eb47d0b41837cd87e0b488169aae3275de5c5bf7e0f3cbd",
+      "reports/manim_dependency_inventory.json": "9646c8280dbf8f0200c4c1f63818e89c33532027485151b0d73f348c6cf84f88",
+      "reports/manim_render_validation.json": "8af4f93d585bfb288a7ee4bd856b9272da33d70bcdc5b4c70415dcc20c4b399d",
+      "reports/missing_hours.csv": "ccc149712574403ed41244359d3825be49c3d1d04f415adaee88e44d5e3dbd46",
+      "reports/phase_0_validation.json": "af82323d5be708436ada91a5bcf12c582d72e7fb9e529d3cdb30c5b19790189a",
+      "scripts/check_environment.ps1": "e95367bb1941deee583a2fb97c587c29dcaa9b462e9ddb27b38f84ac6aab4079",
+      "scripts/download_dataset.py": "a09d86a97f8815fde308d2ae196320d688ed644bbeefc5a539615dfa5aa9b73a",
+      "scripts/inspect_dataset.py": "6cd65b23299d7a894198908edee38c48c9944fe7b71c3d64685181991e528503",
+      "scripts/validate_data_dictionary.py": "78eb7b36b881a4095e17de211180213b4417181dd70193874c0fec80ed700591",
+      "scripts/validate_feature_spec.py": "640c2a51843ab679a2d0880dc74d722806bc10d4f9a2efe32bad89ef276728f3",
+      "src/data_inspection.py": "ddecc0379710749787b060906f6dc1b8e962ffc7d4d29db258371112b8b6a067",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_data_dictionary.py": "87f9cfbf471763ab5bfa17c7f500e5627edf934024d54cdd603f82d17f54c9b9",
+      "tests/test_data_inspection.py": "a94d1caf1237f75fb92f65e33bc6c974904e8bc955748785cf3e3ae1d287a2e8",
+      "tests/test_download_dataset.py": "4722cefe3d7a643a891cfe61e7425970320a734bbbfb80060967cf7754380d7e",
+      "tests/test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+      "tests/test_feature_spec.py": "4d26b6eccafdf965f3f72a25d6cfcc7d9f23c7c73a7ba376bb7450977af1612c",
+      "tests/test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce",
+      "video/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reports/figures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manim/smoke_tests/geometry_test.py": "eafc059831c1ee0ec4f5f0614f3fdd1a5ba44305ecd280e65024ce31aafafe20",
+      "manim/smoke_tests/math_test.py": "8d67fcc924f830e727c6985a2fe7ce11df7b43ad8dde1d9944821f1344d84096",
+      "manim/smoke_tests/plot_test.py": "519cdff58d25cd6b63ec747774a367267e9898fcf294812d0b380d1a3492458c",
+      "data/processed/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/raw/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "data/raw/bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "data/raw/dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25",
+      "data/raw/day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+      "data/raw/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+      "data/raw/Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+      "application/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/components/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "application/pages/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "protected_files_preserved": true,
+    "protected_count": 52,
+    "permanent_21_rules_preserved_in_bytes": true,
+    "permanent_rules_sha256": "b4e2e9d627c1b344ddcc0f1caaecc3cea18a7f08ad6309c748758d662765e057",
+    "old_tests_preserved": true,
+    "old_reports_preserved": true,
+    "raw_hashes_equal_step_1_1": true,
+    "crc": "PASS",
+    "extracted_bytes_match_archive": true
+  },
+  "git_and_scope": {
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "git",
+          "rev-parse",
+          "--show-toplevel"
+        ],
+        "returncode": 0,
+        "stdout": ".\n"
+      },
+      {
+        "command": [
+          "git",
+          "rev-list",
+          "--all",
+          "--count"
+        ],
+        "returncode": 0,
+        "stdout": "0\n"
+      },
+      {
+        "command": [
+          "git",
+          "remote",
+          "-v"
+        ],
+        "returncode": 0,
+        "stdout": ""
+      },
+      {
+        "command": [
+          "git",
+          "diff",
+          "--cached",
+          "--name-only"
+        ],
+        "returncode": 0,
+        "stdout": ""
+      },
+      {
+        "command": [
+          "git",
+          "check-attr",
+          "text",
+          "--",
+          "data/raw/hour.csv",
+          "data/raw/day.csv",
+          "data/raw/Readme.txt",
+          "data/raw/bike-sharing-dataset.zip"
+        ],
+        "returncode": 0,
+        "stdout": "data/raw/hour.csv: text: unset\ndata/raw/day.csv: text: unset\ndata/raw/Readme.txt: text: unset\ndata/raw/bike-sharing-dataset.zip: text: unset\n"
+      },
+      {
+        "command": [
+          "git",
+          "check-ignore",
+          "--",
+          ".venv/Scripts/python.exe",
+          ".pytest_cache/x",
+          "tests/__pycache__/x.pyc",
+          "manim/media/x.mp4",
+          ".env",
+          "local.tmp"
+        ],
+        "returncode": 0,
+        "stdout": ".venv/Scripts/python.exe\n.pytest_cache/x\ntests/__pycache__/x.pyc\nmanim/media/x.mp4\n.env\nlocal.tmp\n"
+      },
+      {
+        "command": [
+          "git",
+          "check-ignore",
+          "--",
+          "scripts/validate_dataset_phase.py",
+          "tests/test_dataset_phase_validation.py",
+          "reports/phase_1_validation.json",
+          "reports/phase_1_validation.md",
+          "config/feature_spec.json"
+        ],
+        "returncode": 1,
+        "stdout": ""
+      },
+      {
+        "command": [
+          "git",
+          "status",
+          "--short"
+        ],
+        "returncode": 0,
+        "stdout": "?? .gitattributes\n?? .gitignore\n?? AGENTS.md\n?? README.md\n?? application/\n?? config/\n?? data/\n?? docs/\n?? manim.cfg\n?? manim/\n?? models/\n?? notebooks/\n?? presentation/\n?? reports/\n?? requirements-lock.txt\n?? requirements.txt\n?? scripts/\n?? src/\n?? tests/\n?? video/\n"
+      }
+    ],
+    "commit_count": 0,
+    "remotes": [],
+    "staged_files": [],
+    "new_files_trackable": true,
+    "raw_git_text": "unset",
+    "secret_pattern_scan": "No match for private key / sk-token / AWS access key patterns; non-exhaustive",
+    "personal_paths_in_portable_specifications": [],
+    "processed_empty_except_gitkeep": true,
+    "premature_business_development_found": false,
+    "initial_gitkeep_count_preserved": 13
+  },
+  "documentary_review": {
+    "automated": "17 fiches Markdown/JSON : types, domaines, unités, exemples, catégories, preuves ; tables du contrat et des groupes.",
+    "manual": "Conventions, saison empirique, températures ambiguës, vent sans unité, dimanche=0, fériés DC ; limites V1/V2 et anti-fuite relues.",
+    "historical_documents": "Les formulations de périmètre 1.2/1.3 restent des états historiques, complétés par la synthèse actuelle.",
+    "external_sources_reconsulted_during_step_1_5": false
+  },
+  "step_results": {
+    "1.1": {
+      "status": "PASS",
+      "evidence": "Empreintes fixes, métadonnées, CRC et octets ; acquisition historique relue, aucun nouveau téléchargement."
+    },
+    "1.2": {
+      "status": "PASS",
+      "evidence": "Recalcul complet en mémoire identique au rapport 1.2 ; liste exacte des 165 absences identique."
+    },
+    "1.3": {
+      "status": "PASS",
+      "evidence": "Validateur exécuté ; 17 fiches, tableaux Markdown et conventions cohérents."
+    },
+    "1.4": {
+      "status": "PASS",
+      "evidence": "Validateur exécuté ; groupes, domaines, contrats et protocole conformes ; configuration inchangée."
+    },
+    "1.5": {
+      "status": "PASS",
+      "evidence": "Audit hors ligne depuis deux répertoires ; 162 tests ; pip check ; audit Git et intégrité."
+    }
+  },
+  "phase_status": "PASS",
+  "phase_2_technical_readiness": "PASS",
+  "phase_2_authorization": "WAITING_FOR_USER_VALIDATION",
+  "not_performed": [
+    "Aucune reconsultation réseau des publications ni vérification indépendante du calendrier DCHR.",
+    "Aucune reproduction complète de l’environnement sur un autre ordinateur.",
+    "Aucune validation opérationnelle hors Washington D.C. 2011–2012.",
+    "Aucune frontière calculée, EDA, sélection statistique, preprocessing, performance ou modèle.",
+    "Aucun nouveau rendu Manim, notebook ou serveur lancé ; la phase 0 et ses tests sont réutilisés."
+  ],
+  "cleanup": {
+    "temporary_root": ".venv/.step15-validation",
+    "status": "PASS",
+    "servers_or_kernels_started": false,
+    "temporary_files_removed": true,
+    "all_started_subprocesses_waited": true,
+    "checked_at_utc": "2026-12-16T01:14:58.907823+00:00"
+  },
+  "files_created": [
+    "scripts/validate_dataset_phase.py",
+    "tests/test_dataset_phase_validation.py",
+    "reports/phase_1_validation.json",
+    "reports/phase_1_validation.md"
+  ],
+  "files_modified": [
+    "AGENTS.md",
+    "README.md",
+    "docs/dataset.md",
+    "docs/feature_selection.md",
+    "docs/quickstart.md"
+  ],
+  "supplemental_cli_checks": {
+    "explicit_new_report": {
+      "status": "PASS",
+      "returncode": 0,
+      "strict_json": true,
+      "cwd": ".venv/.step15-validation"
+    },
+    "missing_required_files": {
+      "status": "PASS",
+      "observed_returncode": 1,
+      "expected_returncode": 1,
+      "audit_status": "BLOCKED"
+    },
+    "source_preservation": true
+  },
+  "final_integrity_check_at_utc": "2026-12-16T01:14:58.907834+00:00"
+}

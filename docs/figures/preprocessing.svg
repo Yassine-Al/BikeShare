@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Des sept sources à la matrice</title><desc id="desc">casual, registered et cnt sont exclus des entrées. Numériques standardisés avec les états train ; pas d’imputation.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#2563EB"/></marker></defs>
+<rect width="1200" height="310" rx="18" fill="#F8FAFC"/>
+<text x="24" y="42" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#0F172A">Des sept sources à la matrice</text>
+<text x="24" y="67" font-family="Arial,sans-serif" font-size="14" fill="#475569">BIKESHARE DEMAND AI · ARCHITECTURE ET MÉTHODE</text>
+<line x1="234" y1="152" x2="254" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="38" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">01 Sept sources</text>
+<text x="38" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">season, hr, workingday</text>
+<text x="38" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">weathersit, temp</text>
+<text x="38" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">hum, windspeed</text>
+<line x1="470" y1="152" x2="490" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="260" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="274" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">02 Contrat strict</text>
+<text x="274" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">Types et catégories</text>
+<text x="274" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Valeurs finies / domaines</text>
+<text x="274" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Champs supplémentaires refusés</text>
+<line x1="706" y1="152" x2="726" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="496" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="510" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">03 Encodage sauvegardé</text>
+<text x="510" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">One-Hot avec référence</text>
+<text x="510" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">V2 : indicateurs horaires</text>
+<text x="510" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">hr × workingday</text>
+<line x1="942" y1="152" x2="962" y2="152" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="732" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="746" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">04 Échelles train</text>
+<text x="746" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">Moyennes / écarts-types</text>
+<text x="746" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">Numériques uniquement</text>
+<text x="746" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Aucun réajustement</text>
+<rect x="968" y="92" width="208" height="122" rx="12" fill="white" stroke="#CBD5E1"/>
+<text x="982" y="118" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F766E">05 Matrice X</text>
+<text x="982" y="146" font-family="Arial,sans-serif" font-size="13" fill="#334155">V1 : m × 11</text>
+<text x="982" y="169" font-family="Arial,sans-serif" font-size="13" fill="#334155">V2 : m × 56</text>
+<text x="982" y="192" font-family="Arial,sans-serif" font-size="13" fill="#334155">Biais ajouté par le modèle</text>
+<text x="24" y="255" font-family="Arial,sans-serif" font-size="13" fill="#475569">casual, registered et cnt sont exclus des entrées. Numériques standardisés avec les états train ; pas d’imputation.</text>
+</svg>

@@ -1,0 +1,256 @@
+[
+  {
+    "scene": "GeometryTest",
+    "validated_on": "2026-12-15",
+    "stage": "0.3-B",
+    "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/geometry_test.py GeometryTest",
+    "returncode": 0,
+    "render_seconds": 1.783,
+    "log": "manim/media/validation/step03b/GeometryTest.log",
+    "mp4": "manim/media/videos/geometry_test/480p30/GeometryTest.mp4",
+    "bytes": 49986,
+    "width": 854,
+    "height": 480,
+    "fps": 30.0,
+    "duration_seconds": 5.0,
+    "decoded_frames": 150,
+    "full_decode": "PASS",
+    "sample_frames": [
+      "manim/media/validation/step03b/GeometryTest_1.00s.png",
+      "manim/media/validation/step03b/GeometryTest_3.50s.png"
+    ],
+    "cached_segments": 5,
+    "cache_used": true,
+    "visual_inspection": "PASS: images extraites inspectées ; contenu lisible et entièrement cadré.",
+    "status": "PASS",
+    "history": [
+      {
+        "stage": "0.3 initiale",
+        "scene": "GeometryTest",
+        "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/geometry_test.py GeometryTest",
+        "returncode": 0,
+        "render_seconds": 2.604,
+        "log": "manim/media/validation/GeometryTest.log",
+        "visual_inspection": "PASS: images extraites inspectées ; contenu lisible et entièrement cadré.",
+        "status": "PASS",
+        "mp4": "manim/media/videos/geometry_test/480p30/GeometryTest.mp4",
+        "bytes": 49986,
+        "width": 854,
+        "height": 480,
+        "fps": 30.0,
+        "duration_seconds": 5.0,
+        "decoded_frames": 150,
+        "sample_frames": [
+          "manim/media/validation/GeometryTest_1.00s.png",
+          "manim/media/validation/GeometryTest_3.50s.png"
+        ],
+        "background_corner_rgb": [
+          10,
+          17,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "MathFormulaTest",
+    "validated_on": "2026-12-15",
+    "stage": "0.3-B",
+    "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/math_test.py MathFormulaTest",
+    "returncode": 0,
+    "render_seconds": 4.202,
+    "log": "manim/media/validation/step03b/MathFormulaTest.log",
+    "mp4": "manim/media/videos/math_test/480p30/MathFormulaTest.mp4",
+    "bytes": 93480,
+    "width": 854,
+    "height": 480,
+    "fps": 30.0,
+    "duration_seconds": 8.0,
+    "decoded_frames": 240,
+    "full_decode": "PASS",
+    "sample_frames": [
+      "manim/media/validation/step03b/MathFormulaTest_1.50s.png",
+      "manim/media/validation/step03b/MathFormulaTest_3.50s.png",
+      "manim/media/validation/step03b/MathFormulaTest_6.00s.png"
+    ],
+    "cached_segments": 0,
+    "cache_used": false,
+    "visual_inspection": "PASS: images extraites inspectées ; contenu lisible et entièrement cadré.",
+    "status": "PASS",
+    "compiled_formulas": [
+      {
+        "expression": "\\hat{y} = w x + b",
+        "svg": "manim/media/Tex/ef3220e89cdf4da1.svg",
+        "bytes": 7601,
+        "paths": 7,
+        "glyph_uses": 7
+      },
+      {
+        "expression": "J(w,b)=\\frac{1}{m}\\sum_{i=1}^{m}(\\hat{y}_i-y_i)^2",
+        "svg": "manim/media/Tex/68e8a4d5b42acd65.svg",
+        "bytes": 17964,
+        "paths": 18,
+        "glyph_uses": 23
+      },
+      {
+        "expression": "w \\leftarrow w-\\alpha\\frac{\\partial J}{\\partial w}",
+        "svg": "manim/media/Tex/aa618ebdf6db284b.svg",
+        "bytes": 6810,
+        "paths": 6,
+        "glyph_uses": 9
+      }
+    ],
+    "history": [
+      {
+        "stage": "0.3 initiale",
+        "scene": "MathFormulaTest",
+        "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/math_test.py MathFormulaTest",
+        "returncode": 1,
+        "render_seconds": 2.054,
+        "log": "manim/media/validation/MathFormulaTest.log",
+        "visual_inspection": "BLOCKED: aucune formule compilée et aucun MP4 produit.",
+        "status": "BLOCKED",
+        "reason": "Outils LaTeX absents : latex, dvisvgm",
+        "mp4": null
+      }
+    ],
+    "latex_environment": {
+      "tools": {
+        "latex": {
+          "path": "%LOCALAPPDATA%\\Programs\\MiKTeX\\miktex\\bin\\x64\\latex.exe",
+          "returncode": 0,
+          "version_output": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)\n© 1982 D. E. Knuth, © 1996-2025 Hàn Thế Thành\nTeX is a trademark of the American Mathematical Society.\nusing bzip2 version 1.0.8, 13-Jul-2019\ncompiled with curl version 8.4.0; using libcurl/8.4.0 Schannel\ncompiled with expat version 2.5; using expat_2.5.0\ncompiled with jpeg version 9.5\ncompiled with liblzma version 50040002; using 50040002\ncompiled with libpng version 1.6.44; using 1.6.44\ncompiled with libressl version LibreSSL 3.8.1; using LibreSSL 3.8.1\ncompiled with MiKTeX Application Framework version 4.8; using 4.8\ncompiled with MiKTeX Core version 4.24; using 4.24\ncompiled with MiKTeX Archive Extractor version 4.1; using 4.1\ncompiled with MiKTeX Package Manager version 4.10; using 4.10\ncompiled with uriparser version 0.9.7\ncompiled with xpdf version 4.04\ncompiled with zlib version 1.2.13; using 1.2.13",
+          "stderr": ""
+        },
+        "dvisvgm": {
+          "path": "%LOCALAPPDATA%\\Programs\\MiKTeX\\miktex\\bin\\x64\\dvisvgm.exe",
+          "returncode": 0,
+          "version_output": "dvisvgm 3.4.3",
+          "stderr": ""
+        },
+        "miktex": {
+          "path": "%LOCALAPPDATA%\\Programs\\MiKTeX\\miktex\\bin\\x64\\miktex.exe",
+          "returncode": 0,
+          "version_output": "One MiKTeX Utility 1.11 (MiKTeX 25.12)\n\n© 2025 Christian Schenk\n\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+          "stderr": ""
+        },
+        "kpsewhich": {
+          "path": "%LOCALAPPDATA%\\Programs\\MiKTeX\\miktex\\bin\\x64\\kpsewhich.exe",
+          "returncode": 0,
+          "version_output": "MiKTeX 25.12\nCopyright 2023 Karl Berry & Olaf Weber.\nLicense LGPLv2.1+: GNU Lesser GPL version 2.1 or later <https://gnu.org/licenses/lgpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.",
+          "stderr": ""
+        }
+      },
+      "files": {
+        "standalone.cls": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/standalone/standalone.cls",
+        "preview.sty": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/preview/preview.sty",
+        "babel.sty": "%LOCALAPPDATA%/Programs/MiKTeX/tex/generic/babel/babel.sty",
+        "english.ldf": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/babel-english/english.ldf",
+        "amsmath.sty": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/amsmath/amsmath.sty",
+        "amsfonts.sty": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/amsfonts/amsfonts.sty",
+        "amssymb.sty": "%LOCALAPPDATA%/Programs/MiKTeX/tex/latex/amsfonts/amssymb.sty"
+      },
+      "packages": {
+        "amsfonts": "3.04",
+        "amsmath": "2.17z",
+        "babel": "25.17",
+        "babel-english": "3.3r",
+        "preview": "14.0.6",
+        "standalone": "1.5a"
+      },
+      "installed_with_user_authorization": [
+        "preview==14.0.6"
+      ],
+      "path_solution": "temporary process PATH; existing user PATH already contains MiKTeX",
+      "path_checks": {
+        "in_inherited_process_path_at_start": false,
+        "in_user_persistent_path": true,
+        "in_machine_persistent_path": false,
+        "global_path_modified_by_agent": false
+      },
+      "installation_report": {
+        "CurrentVersion": "25.12",
+        "SharedSetup": "no",
+        "RootPrivileges": "no",
+        "AdminMode": "no",
+        "UserInstall": "%LOCALAPPDATA%\\Programs\\MiKTeX",
+        "UserConfig": "%USERPROFILE%\\AppData\\Roaming\\MiKTeX",
+        "UserData": "%LOCALAPPDATA%\\MiKTeX"
+      }
+    },
+    "independent_latex_validation": {
+      "latex_returncode": 0,
+      "dvi_bytes": 1704,
+      "dvisvgm_returncode": 0,
+      "svg": {
+        "bytes": 7575,
+        "paths": 7,
+        "glyph_uses": 7
+      },
+      "shell_commands": "disabled",
+      "automatic_installer": "disabled",
+      "visual_inspection": "PASS: formula visible, readable and fully framed in the rasterized SVG."
+    },
+    "python_validation": {
+      "application_versions_preserved": 146,
+      "pip": "26.2.1",
+      "manim": "0.22.1",
+      "source_hashes_preserved": 19,
+      "pytest": "25 passed in 3.53s",
+      "pip_check": "No broken requirements found."
+    }
+  },
+  {
+    "scene": "RegressionPlotTest",
+    "validated_on": "2026-12-15",
+    "stage": "0.3-B",
+    "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/plot_test.py RegressionPlotTest",
+    "returncode": 0,
+    "render_seconds": 2.064,
+    "log": "manim/media/validation/step03b/RegressionPlotTest.log",
+    "mp4": "manim/media/videos/plot_test/480p30/RegressionPlotTest.mp4",
+    "bytes": 95699,
+    "width": 854,
+    "height": 480,
+    "fps": 30.0,
+    "duration_seconds": 7.0,
+    "decoded_frames": 210,
+    "full_decode": "PASS",
+    "sample_frames": [
+      "manim/media/validation/step03b/RegressionPlotTest_0.75s.png",
+      "manim/media/validation/step03b/RegressionPlotTest_5.00s.png"
+    ],
+    "cached_segments": 6,
+    "cache_used": true,
+    "visual_inspection": "PASS: images extraites inspectées ; contenu lisible et entièrement cadré.",
+    "status": "PASS",
+    "history": [
+      {
+        "stage": "0.3 initiale",
+        "scene": "RegressionPlotTest",
+        "command": ".\\.venv\\Scripts\\python.exe -m manim --config_file manim.cfg manim/smoke_tests/plot_test.py RegressionPlotTest",
+        "returncode": 0,
+        "render_seconds": 2.533,
+        "log": "manim/media/validation/RegressionPlotTest.log",
+        "visual_inspection": "PASS: images extraites inspectées ; contenu lisible et entièrement cadré.",
+        "status": "PASS",
+        "mp4": "manim/media/videos/plot_test/480p30/RegressionPlotTest.mp4",
+        "bytes": 95699,
+        "width": 854,
+        "height": 480,
+        "fps": 30.0,
+        "duration_seconds": 7.0,
+        "decoded_frames": 210,
+        "sample_frames": [
+          "manim/media/validation/RegressionPlotTest_0.75s.png",
+          "manim/media/validation/RegressionPlotTest_5.00s.png"
+        ],
+        "background_corner_rgb": [
+          10,
+          17,
+          31
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4855 @@
+{
+  "audited_at_utc": "2026-12-16T00:05:42.699439+00:00",
+  "step": "1.2",
+  "technical_status": "PASS",
+  "data_quality_status": "utilisable avec réserves",
+  "source_integrity": {
+    "status": "PASS",
+    "before": {
+      "bike-sharing-dataset.zip": {
+        "path": "data/raw/bike-sharing-dataset.zip",
+        "size_bytes": 279992,
+        "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+      },
+      "hour.csv": {
+        "path": "data/raw/hour.csv",
+        "size_bytes": 1156736,
+        "sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+      },
+      "day.csv": {
+        "path": "data/raw/day.csv",
+        "size_bytes": 57569,
+        "sha256": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be"
+      },
+      "Readme.txt": {
+        "path": "data/raw/Readme.txt",
+        "size_bytes": 5607,
+        "sha256": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175"
+      },
+      "dataset_metadata.json": {
+        "path": "data/raw/dataset_metadata.json",
+        "size_bytes": 3251,
+        "sha256": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25"
+      }
+    },
+    "after": {
+      "bike-sharing-dataset.zip": {
+        "path": "data/raw/bike-sharing-dataset.zip",
+        "size_bytes": 279992,
+        "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+      },
+      "hour.csv": {
+        "path": "data/raw/hour.csv",
+        "size_bytes": 1156736,
+        "sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+      },
+      "day.csv": {
+        "path": "data/raw/day.csv",
+        "size_bytes": 57569,
+        "sha256": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be"
+      },
+      "Readme.txt": {
+        "path": "data/raw/Readme.txt",
+        "size_bytes": 5607,
+        "sha256": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175"
+      },
+      "dataset_metadata.json": {
+        "path": "data/raw/dataset_metadata.json",
+        "size_bytes": 3251,
+        "sha256": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25"
+      }
+    },
+    "identical": true
+  },
+  "files": {
+    "hour.csv": {
+      "rows": 17379,
+      "column_count": 17,
+      "columns": [
+        "instant",
+        "dteday",
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "casual",
+        "registered",
+        "cnt"
+      ],
+      "column_order_matches": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "duplicate_columns": [],
+      "detected_dtypes": {
+        "instant": "int64",
+        "dteday": "str",
+        "season": "int64",
+        "yr": "int64",
+        "mnth": "int64",
+        "hr": "int64",
+        "holiday": "int64",
+        "weekday": "int64",
+        "workingday": "int64",
+        "weathersit": "int64",
+        "temp": "float64",
+        "atemp": "float64",
+        "hum": "float64",
+        "windspeed": "float64",
+        "casual": "int64",
+        "registered": "int64",
+        "cnt": "int64"
+      },
+      "expected_types": {
+        "instant": "entier",
+        "dteday": "date YYYY-MM-DD",
+        "season": "entier",
+        "yr": "entier",
+        "mnth": "entier",
+        "hr": "entier",
+        "holiday": "entier",
+        "weekday": "entier",
+        "workingday": "entier",
+        "weathersit": "entier",
+        "temp": "réel normalisé",
+        "atemp": "réel normalisé",
+        "hum": "réel normalisé",
+        "windspeed": "réel normalisé",
+        "casual": "entier",
+        "registered": "entier",
+        "cnt": "entier"
+      },
+      "entirely_empty_columns": [],
+      "constant_columns": [],
+      "characters": {
+        "instant": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "dteday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "season": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "yr": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "mnth": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "hr": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "holiday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "weekday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "workingday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "weathersit": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "temp": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "atemp": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "hum": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "windspeed": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "casual": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "registered": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "cnt": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        }
+      },
+      "csv_layout": {
+        "header": [
+          "instant",
+          "dteday",
+          "season",
+          "yr",
+          "mnth",
+          "hr",
+          "holiday",
+          "weekday",
+          "workingday",
+          "weathersit",
+          "temp",
+          "atemp",
+          "hum",
+          "windspeed",
+          "casual",
+          "registered",
+          "cnt"
+        ],
+        "records": 17379,
+        "malformed_rows": [],
+        "duplicate_columns": [],
+        "unexpected_header_characters": []
+      },
+      "missing": {
+        "instant": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "dteday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "season": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "yr": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 8645
+        },
+        "mnth": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "hr": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 726
+        },
+        "holiday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 16879
+        },
+        "weekday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 2502
+        },
+        "workingday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 5514
+        },
+        "weathersit": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "temp": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "atemp": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 2
+        },
+        "hum": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 22
+        },
+        "windspeed": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 2180
+        },
+        "casual": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 1581
+        },
+        "registered": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 24
+        },
+        "cnt": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 17379,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        }
+      },
+      "domains": {
+        "instant": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier (identifiant)",
+          "minimum": 1,
+          "maximum": 17379,
+          "distinct_count": 17379,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "dteday": {
+          "observed_dtype": "str",
+          "expected_domain": "date valide YYYY-MM-DD",
+          "minimum": "2011-01-01",
+          "maximum": "2012-12-31",
+          "distinct_count": 731,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "season": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4}",
+          "minimum": 1,
+          "maximum": 4,
+          "distinct_count": 4,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "yr": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "mnth": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+          "minimum": 1,
+          "maximum": 12,
+          "distinct_count": 12,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "hr": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23}",
+          "minimum": 0,
+          "maximum": 23,
+          "distinct_count": 24,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "holiday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1, 2, 3, 4, 5, 6}",
+          "minimum": 0,
+          "maximum": 6,
+          "distinct_count": 7,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "weathersit": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4}",
+          "minimum": 1,
+          "maximum": 4,
+          "distinct_count": 4,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "temp": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.02,
+          "maximum": 1.0,
+          "distinct_count": 50,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "atemp": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_count": 65,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "hum": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "distinct_count": 89,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "windspeed": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0,
+          "maximum": 0.8507,
+          "distinct_count": 30,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "casual": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 0,
+          "maximum": 367,
+          "distinct_count": 322,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "registered": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 0,
+          "maximum": 886,
+          "distinct_count": 776,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "cnt": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 1,
+          "maximum": 977,
+          "distinct_count": 869,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        }
+      },
+      "duplicates": {
+        "exact": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "instant": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "temporal": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        }
+      },
+      "relations": {
+        "cnt_sum": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "year": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "month": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "checked_rows": 17379,
+          "correct_count": 17379,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday_convention": "0=dimanche, 1=lundi, ..., 6=samedi ; vérifiée par comparaison aux dates",
+        "monday_zero_mismatch_count": 17379
+      },
+      "temporal": {
+        "status": "PASS",
+        "first_timestamp": "2011-01-01T00:00:00",
+        "last_timestamp": "2012-12-31T23:00:00",
+        "invalid_dates": 0,
+        "invalid_timestamps": 0,
+        "chronological": true,
+        "distinct_dates": 731,
+        "years": [
+          2011,
+          2012
+        ],
+        "leap_day_2012_present": true,
+        "observed_rows": 17379,
+        "unique_timestamps": 17379,
+        "duplicate_timestamps": 0,
+        "theoretical_slots": 17544,
+        "missing_count": 165,
+        "missing_timestamps": [
+          "2011-01-02T05:00:00",
+          "2011-01-03T02:00:00",
+          "2011-01-03T03:00:00",
+          "2011-01-04T03:00:00",
+          "2011-01-05T03:00:00",
+          "2011-01-06T03:00:00",
+          "2011-01-07T03:00:00",
+          "2011-01-11T03:00:00",
+          "2011-01-11T04:00:00",
+          "2011-01-12T03:00:00",
+          "2011-01-12T04:00:00",
+          "2011-01-14T04:00:00",
+          "2011-01-18T00:00:00",
+          "2011-01-18T01:00:00",
+          "2011-01-18T02:00:00",
+          "2011-01-18T03:00:00",
+          "2011-01-18T04:00:00",
+          "2011-01-18T05:00:00",
+          "2011-01-18T06:00:00",
+          "2011-01-18T07:00:00",
+          "2011-01-18T08:00:00",
+          "2011-01-18T09:00:00",
+          "2011-01-18T10:00:00",
+          "2011-01-18T11:00:00",
+          "2011-01-19T03:00:00",
+          "2011-01-22T05:00:00",
+          "2011-01-23T04:00:00",
+          "2011-01-24T02:00:00",
+          "2011-01-25T03:00:00",
+          "2011-01-26T03:00:00",
+          "2011-01-26T04:00:00",
+          "2011-01-26T18:00:00",
+          "2011-01-26T19:00:00",
+          "2011-01-26T20:00:00",
+          "2011-01-26T21:00:00",
+          "2011-01-26T22:00:00",
+          "2011-01-26T23:00:00",
+          "2011-01-27T00:00:00",
+          "2011-01-27T01:00:00",
+          "2011-01-27T02:00:00",
+          "2011-01-27T03:00:00",
+          "2011-01-27T04:00:00",
+          "2011-01-27T05:00:00",
+          "2011-01-27T06:00:00",
+          "2011-01-27T07:00:00",
+          "2011-01-27T08:00:00",
+          "2011-01-27T09:00:00",
+          "2011-01-27T10:00:00",
+          "2011-01-27T11:00:00",
+          "2011-01-27T12:00:00",
+          "2011-01-27T13:00:00",
+          "2011-01-27T14:00:00",
+          "2011-01-27T15:00:00",
+          "2011-01-28T04:00:00",
+          "2011-01-29T05:00:00",
+          "2011-01-30T06:00:00",
+          "2011-02-01T04:00:00",
+          "2011-02-03T04:00:00",
+          "2011-02-04T04:00:00",
+          "2011-02-09T04:00:00",
+          "2011-02-10T03:00:00",
+          "2011-02-11T03:00:00",
+          "2011-02-11T04:00:00",
+          "2011-02-13T05:00:00",
+          "2011-02-15T03:00:00",
+          "2011-02-16T02:00:00",
+          "2011-02-20T05:00:00",
+          "2011-02-22T00:00:00",
+          "2011-02-22T01:00:00",
+          "2011-02-22T02:00:00",
+          "2011-02-22T03:00:00",
+          "2011-02-22T04:00:00",
+          "2011-02-22T05:00:00",
+          "2011-02-23T04:00:00",
+          "2011-02-24T04:00:00",
+          "2011-02-25T04:00:00",
+          "2011-02-27T05:00:00",
+          "2011-02-28T02:00:00",
+          "2011-02-28T04:00:00",
+          "2011-03-06T05:00:00",
+          "2011-03-07T02:00:00",
+          "2011-03-10T03:00:00",
+          "2011-03-10T04:00:00",
+          "2011-03-11T04:00:00",
+          "2011-03-13T02:00:00",
+          "2011-03-14T04:00:00",
+          "2011-03-15T03:00:00",
+          "2011-03-16T02:00:00",
+          "2011-03-18T04:00:00",
+          "2011-03-21T04:00:00",
+          "2011-03-23T04:00:00",
+          "2011-03-27T05:00:00",
+          "2011-03-28T04:00:00",
+          "2011-04-11T03:00:00",
+          "2011-08-27T18:00:00",
+          "2011-08-27T19:00:00",
+          "2011-08-27T20:00:00",
+          "2011-08-27T21:00:00",
+          "2011-08-27T22:00:00",
+          "2011-08-27T23:00:00",
+          "2011-08-28T00:00:00",
+          "2011-08-28T01:00:00",
+          "2011-08-28T02:00:00",
+          "2011-08-28T03:00:00",
+          "2011-08-28T04:00:00",
+          "2011-08-28T05:00:00",
+          "2011-08-28T06:00:00",
+          "2011-09-06T01:00:00",
+          "2011-09-08T02:00:00",
+          "2011-09-12T03:00:00",
+          "2011-10-19T03:00:00",
+          "2011-11-28T02:00:00",
+          "2011-12-25T04:00:00",
+          "2011-12-26T03:00:00",
+          "2011-12-28T04:00:00",
+          "2012-01-02T03:00:00",
+          "2012-01-10T03:00:00",
+          "2012-01-17T03:00:00",
+          "2012-02-06T03:00:00",
+          "2012-02-20T04:00:00",
+          "2012-02-21T03:00:00",
+          "2012-02-29T04:00:00",
+          "2012-03-11T02:00:00",
+          "2012-04-02T03:00:00",
+          "2012-04-11T04:00:00",
+          "2012-10-29T01:00:00",
+          "2012-10-29T02:00:00",
+          "2012-10-29T03:00:00",
+          "2012-10-29T04:00:00",
+          "2012-10-29T05:00:00",
+          "2012-10-29T06:00:00",
+          "2012-10-29T07:00:00",
+          "2012-10-29T08:00:00",
+          "2012-10-29T09:00:00",
+          "2012-10-29T10:00:00",
+          "2012-10-29T11:00:00",
+          "2012-10-29T12:00:00",
+          "2012-10-29T13:00:00",
+          "2012-10-29T14:00:00",
+          "2012-10-29T15:00:00",
+          "2012-10-29T16:00:00",
+          "2012-10-29T17:00:00",
+          "2012-10-29T18:00:00",
+          "2012-10-29T19:00:00",
+          "2012-10-29T20:00:00",
+          "2012-10-29T21:00:00",
+          "2012-10-29T22:00:00",
+          "2012-10-29T23:00:00",
+          "2012-10-30T00:00:00",
+          "2012-10-30T01:00:00",
+          "2012-10-30T02:00:00",
+          "2012-10-30T03:00:00",
+          "2012-10-30T04:00:00",
+          "2012-10-30T05:00:00",
+          "2012-10-30T06:00:00",
+          "2012-10-30T07:00:00",
+          "2012-10-30T08:00:00",
+          "2012-10-30T09:00:00",
+          "2012-10-30T10:00:00",
+          "2012-10-30T11:00:00",
+          "2012-10-30T12:00:00",
+          "2012-11-08T03:00:00",
+          "2012-11-29T03:00:00",
+          "2012-12-24T04:00:00",
+          "2012-12-25T03:00:00"
+        ],
+        "time_convention": "Heures locales naïves sans fuseau ni décalage UTC fourni ; aucune correction DST supposée.",
+        "days_24": 655,
+        "days_under_24": 76,
+        "days_over_24": 0,
+        "calendar_days": 731,
+        "day_counts": [
+          {
+            "dteday": "2011-01-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-02",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-03",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-01-04",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-05",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-06",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-07",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-11",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-01-12",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-01-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-14",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-18",
+            "observed_hours": 12
+          },
+          {
+            "dteday": "2011-01-19",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-01-22",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-23",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-24",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-25",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-26",
+            "observed_hours": 16
+          },
+          {
+            "dteday": "2011-01-27",
+            "observed_hours": 8
+          },
+          {
+            "dteday": "2011-01-28",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-29",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-30",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-01-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-01",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-03",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-04",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-09",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-10",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-11",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-02-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-13",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-15",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-16",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-20",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-22",
+            "observed_hours": 18
+          },
+          {
+            "dteday": "2011-02-23",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-24",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-25",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-02-27",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-02-28",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-03-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-06",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-07",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-10",
+            "observed_hours": 22
+          },
+          {
+            "dteday": "2011-03-11",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-13",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-14",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-15",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-16",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-18",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-21",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-23",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-27",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-28",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-03-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-03-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-11",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-04-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-04-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-05-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-06-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-07-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-27",
+            "observed_hours": 18
+          },
+          {
+            "dteday": "2011-08-28",
+            "observed_hours": 17
+          },
+          {
+            "dteday": "2011-08-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-08-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-06",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-09-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-08",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-09-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-12",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-09-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-09-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-19",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-10-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-10-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-28",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-11-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-11-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-25",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-12-26",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-12-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-28",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2011-12-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2011-12-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-02",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-01-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-10",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-01-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-17",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-01-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-01-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-06",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-02-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-20",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-02-21",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-02-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-02-29",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-03-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-11",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-03-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-03-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-02",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-04-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-11",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-04-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-04-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-05-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-06-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-07-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-08-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-09-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-10-29",
+            "observed_hours": 1
+          },
+          {
+            "dteday": "2012-10-30",
+            "observed_hours": 11
+          },
+          {
+            "dteday": "2012-10-31",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-08",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-11-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-24",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-25",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-11-29",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-11-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-01",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-02",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-03",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-04",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-05",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-06",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-07",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-08",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-09",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-10",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-11",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-12",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-13",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-14",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-15",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-16",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-17",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-18",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-19",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-20",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-21",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-22",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-23",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-24",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-12-25",
+            "observed_hours": 23
+          },
+          {
+            "dteday": "2012-12-26",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-27",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-28",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-29",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-30",
+            "observed_hours": 24
+          },
+          {
+            "dteday": "2012-12-31",
+            "observed_hours": 24
+          }
+        ],
+        "covers_full_2011_2012": true,
+        "full_period_expected_hours": 17544,
+        "full_period_row_difference": 165
+      }
+    },
+    "day.csv": {
+      "rows": 731,
+      "column_count": 16,
+      "columns": [
+        "instant",
+        "dteday",
+        "season",
+        "yr",
+        "mnth",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "casual",
+        "registered",
+        "cnt"
+      ],
+      "column_order_matches": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "duplicate_columns": [],
+      "detected_dtypes": {
+        "instant": "int64",
+        "dteday": "str",
+        "season": "int64",
+        "yr": "int64",
+        "mnth": "int64",
+        "holiday": "int64",
+        "weekday": "int64",
+        "workingday": "int64",
+        "weathersit": "int64",
+        "temp": "float64",
+        "atemp": "float64",
+        "hum": "float64",
+        "windspeed": "float64",
+        "casual": "int64",
+        "registered": "int64",
+        "cnt": "int64"
+      },
+      "expected_types": {
+        "instant": "entier",
+        "dteday": "date YYYY-MM-DD",
+        "season": "entier",
+        "yr": "entier",
+        "mnth": "entier",
+        "holiday": "entier",
+        "weekday": "entier",
+        "workingday": "entier",
+        "weathersit": "entier",
+        "temp": "réel normalisé",
+        "atemp": "réel normalisé",
+        "hum": "réel normalisé",
+        "windspeed": "réel normalisé",
+        "casual": "entier",
+        "registered": "entier",
+        "cnt": "entier"
+      },
+      "entirely_empty_columns": [],
+      "constant_columns": [],
+      "characters": {
+        "instant": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "dteday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "season": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "yr": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "mnth": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "holiday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "weekday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "workingday": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "weathersit": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "temp": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "atemp": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "hum": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "windspeed": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "casual": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "registered": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        },
+        "cnt": {
+          "surrounding_whitespace": 0,
+          "any_whitespace": 0,
+          "non_ascii_or_control": 0,
+          "unexpected_field_characters": 0
+        }
+      },
+      "csv_layout": {
+        "header": [
+          "instant",
+          "dteday",
+          "season",
+          "yr",
+          "mnth",
+          "holiday",
+          "weekday",
+          "workingday",
+          "weathersit",
+          "temp",
+          "atemp",
+          "hum",
+          "windspeed",
+          "casual",
+          "registered",
+          "cnt"
+        ],
+        "records": 731,
+        "malformed_rows": [],
+        "duplicate_columns": [],
+        "unexpected_header_characters": []
+      },
+      "missing": {
+        "instant": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "dteday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "season": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "yr": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 365
+        },
+        "mnth": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "holiday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 710
+        },
+        "weekday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 105
+        },
+        "workingday": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 231
+        },
+        "weathersit": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "temp": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "atemp": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "hum": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 1
+        },
+        "windspeed": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "casual": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "registered": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        },
+        "cnt": {
+          "missing_count": 0,
+          "missing_percent": 0.0,
+          "non_missing_count": 731,
+          "pandas_na_count": 0,
+          "empty_strings": 0,
+          "whitespace_only": 0,
+          "textual_markers": 0,
+          "valid_zero_count": 0
+        }
+      },
+      "domains": {
+        "instant": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier (identifiant)",
+          "minimum": 1,
+          "maximum": 731,
+          "distinct_count": 731,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "dteday": {
+          "observed_dtype": "str",
+          "expected_domain": "date valide YYYY-MM-DD",
+          "minimum": "2011-01-01",
+          "maximum": "2012-12-31",
+          "distinct_count": 731,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "season": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4}",
+          "minimum": 1,
+          "maximum": 4,
+          "distinct_count": 4,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "yr": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "mnth": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
+          "minimum": 1,
+          "maximum": 12,
+          "distinct_count": 12,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "holiday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1, 2, 3, 4, 5, 6}",
+          "minimum": 0,
+          "maximum": 6,
+          "distinct_count": 7,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {0, 1}",
+          "minimum": 0,
+          "maximum": 1,
+          "distinct_count": 2,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "weathersit": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier dans {1, 2, 3, 4}",
+          "minimum": 1,
+          "maximum": 3,
+          "distinct_count": 3,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "temp": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0591304,
+          "maximum": 0.861667,
+          "distinct_count": 499,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "atemp": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0790696,
+          "maximum": 0.840896,
+          "distinct_count": 690,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "hum": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0,
+          "maximum": 0.9725,
+          "distinct_count": 595,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "windspeed": {
+          "observed_dtype": "float64",
+          "expected_domain": "réel normalisé dans [0, 1] ; conventions physiques documentées séparément",
+          "minimum": 0.0223917,
+          "maximum": 0.507463,
+          "distinct_count": 650,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "casual": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 2,
+          "maximum": 3410,
+          "distinct_count": 606,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "registered": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 20,
+          "maximum": 6946,
+          "distinct_count": 679,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        },
+        "cnt": {
+          "observed_dtype": "int64",
+          "expected_domain": "entier >= 0",
+          "minimum": 22,
+          "maximum": 8714,
+          "distinct_count": 696,
+          "out_of_domain_count": 0,
+          "nonnumeric_count": 0,
+          "infinite_count": 0,
+          "noninteger_count": 0,
+          "invalid_examples": [],
+          "status": "PASS"
+        }
+      },
+      "duplicates": {
+        "exact": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "instant": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "temporal": {
+          "duplicate_count": 0,
+          "involved_rows": 0,
+          "examples": [],
+          "status": "PASS"
+        }
+      },
+      "relations": {
+        "cnt_sum": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "year": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "month": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "workingday": {
+          "checked_rows": 731,
+          "correct_count": 731,
+          "incorrect_count": 0,
+          "compliance_percent": 100.0,
+          "examples": [],
+          "status": "PASS"
+        },
+        "weekday_convention": "0=dimanche, 1=lundi, ..., 6=samedi ; vérifiée par comparaison aux dates",
+        "monday_zero_mismatch_count": 731
+      },
+      "temporal": {
+        "status": "PASS",
+        "first_timestamp": "2011-01-01T00:00:00",
+        "last_timestamp": "2012-12-31T00:00:00",
+        "invalid_dates": 0,
+        "invalid_timestamps": 0,
+        "chronological": true,
+        "distinct_dates": 731,
+        "years": [
+          2011,
+          2012
+        ],
+        "leap_day_2012_present": true,
+        "observed_rows": 731,
+        "unique_timestamps": 731,
+        "duplicate_timestamps": 0,
+        "theoretical_slots": 731,
+        "missing_count": 0,
+        "missing_timestamps": [],
+        "time_convention": "Heures locales naïves sans fuseau ni décalage UTC fourni ; aucune correction DST supposée."
+      }
+    }
+  },
+  "hourly_preview": {
+    "first_five": [
+      {
+        "instant": 1,
+        "dteday": "2011-01-01",
+        "season": 1,
+        "yr": 0,
+        "mnth": 1,
+        "hr": 0,
+        "holiday": 0,
+        "weekday": 6,
+        "workingday": 0,
+        "weathersit": 1,
+        "temp": 0.24,
+        "atemp": 0.2879,
+        "hum": 0.81,
+        "windspeed": 0.0,
+        "casual": 3,
+        "registered": 13,
+        "cnt": 16
+      },
+      {
+        "instant": 2,
+        "dteday": "2011-01-01",
+        "season": 1,
+        "yr": 0,
+        "mnth": 1,
+        "hr": 1,
+        "holiday": 0,
+        "weekday": 6,
+        "workingday": 0,
+        "weathersit": 1,
+        "temp": 0.22,
+        "atemp": 0.2727,
+        "hum": 0.8,
+        "windspeed": 0.0,
+        "casual": 8,
+        "registered": 32,
+        "cnt": 40
+      },
+      {
+        "instant": 3,
+        "dteday": "2011-01-01",
+        "season": 1,
+        "yr": 0,
+        "mnth": 1,
+        "hr": 2,
+        "holiday": 0,
+        "weekday": 6,
+        "workingday": 0,
+        "weathersit": 1,
+        "temp": 0.22,
+        "atemp": 0.2727,
+        "hum": 0.8,
+        "windspeed": 0.0,
+        "casual": 5,
+        "registered": 27,
+        "cnt": 32
+      },
+      {
+        "instant": 4,
+        "dteday": "2011-01-01",
+        "season": 1,
+        "yr": 0,
+        "mnth": 1,
+        "hr": 3,
+        "holiday": 0,
+        "weekday": 6,
+        "workingday": 0,
+        "weathersit": 1,
+        "temp": 0.24,
+        "atemp": 0.2879,
+        "hum": 0.75,
+        "windspeed": 0.0,
+        "casual": 3,
+        "registered": 10,
+        "cnt": 13
+      },
+      {
+        "instant": 5,
+        "dteday": "2011-01-01",
+        "season": 1,
+        "yr": 0,
+        "mnth": 1,
+        "hr": 4,
+        "holiday": 0,
+        "weekday": 6,
+        "workingday": 0,
+        "weathersit": 1,
+        "temp": 0.24,
+        "atemp": 0.2879,
+        "hum": 0.75,
+        "windspeed": 0.0,
+        "casual": 0,
+        "registered": 1,
+        "cnt": 1
+      }
+    ],
+    "last_five": [
+      {
+        "instant": 17375,
+        "dteday": "2012-12-31",
+        "season": 1,
+        "yr": 1,
+        "mnth": 12,
+        "hr": 19,
+        "holiday": 0,
+        "weekday": 1,
+        "workingday": 1,
+        "weathersit": 2,
+        "temp": 0.26,
+        "atemp": 0.2576,
+        "hum": 0.6,
+        "windspeed": 0.1642,
+        "casual": 11,
+        "registered": 108,
+        "cnt": 119
+      },
+      {
+        "instant": 17376,
+        "dteday": "2012-12-31",
+        "season": 1,
+        "yr": 1,
+        "mnth": 12,
+        "hr": 20,
+        "holiday": 0,
+        "weekday": 1,
+        "workingday": 1,
+        "weathersit": 2,
+        "temp": 0.26,
+        "atemp": 0.2576,
+        "hum": 0.6,
+        "windspeed": 0.1642,
+        "casual": 8,
+        "registered": 81,
+        "cnt": 89
+      },
+      {
+        "instant": 17377,
+        "dteday": "2012-12-31",
+        "season": 1,
+        "yr": 1,
+        "mnth": 12,
+        "hr": 21,
+        "holiday": 0,
+        "weekday": 1,
+        "workingday": 1,
+        "weathersit": 1,
+        "temp": 0.26,
+        "atemp": 0.2576,
+        "hum": 0.6,
+        "windspeed": 0.1642,
+        "casual": 7,
+        "registered": 83,
+        "cnt": 90
+      },
+      {
+        "instant": 17378,
+        "dteday": "2012-12-31",
+        "season": 1,
+        "yr": 1,
+        "mnth": 12,
+        "hr": 22,
+        "holiday": 0,
+        "weekday": 1,
+        "workingday": 1,
+        "weathersit": 1,
+        "temp": 0.26,
+        "atemp": 0.2727,
+        "hum": 0.56,
+        "windspeed": 0.1343,
+        "casual": 13,
+        "registered": 48,
+        "cnt": 61
+      },
+      {
+        "instant": 17379,
+        "dteday": "2012-12-31",
+        "season": 1,
+        "yr": 1,
+        "mnth": 12,
+        "hr": 23,
+        "holiday": 0,
+        "weekday": 1,
+        "workingday": 1,
+        "weathersit": 1,
+        "temp": 0.26,
+        "atemp": 0.2727,
+        "hum": 0.65,
+        "windspeed": 0.1343,
+        "casual": 12,
+        "registered": 37,
+        "cnt": 49
+      }
+    ]
+  },
+  "hourly_daily_comparison": {
+    "status": "PASS",
+    "common_dates": 731,
+    "dates_only_hour": [],
+    "dates_only_day": [],
+    "all_counters_identical_days": 731,
+    "all_counters_different_days": 0,
+    "counters": {
+      "casual": {
+        "identical_days": 731,
+        "different_days": 0,
+        "maximum_absolute_difference": 0,
+        "total_absolute_difference": 0
+      },
+      "registered": {
+        "identical_days": 731,
+        "different_days": 0,
+        "maximum_absolute_difference": 0,
+        "total_absolute_difference": 0
+      },
+      "cnt": {
+        "identical_days": 731,
+        "different_days": 0,
+        "maximum_absolute_difference": 0,
+        "total_absolute_difference": 0
+      }
+    },
+    "differences": [],
+    "examples": []
+  },
+  "findings": [
+    {
+      "file": "hour.csv",
+      "column_or_relation": "timestamps",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "165 créneaux absents de la grille naïve",
+      "potential_impact": "Couverture temporelle irrégulière ; absence différente de zéro location",
+      "recommendation": "Décider ultérieurement du traitement des lacunes, sans créer de lignes à cette étape.",
+      "kind": "data"
+    },
+    {
+      "file": "Readme.txt / page UCI",
+      "column_or_relation": "season",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Libellés officiels des saisons contradictoires",
+      "potential_impact": "Interprétation des codes ambiguë ; catégories numériques 1 à 4 valides",
+      "recommendation": "Conserver les codes ; clarifier le dictionnaire avant interprétation.",
+      "kind": "documentation"
+    },
+    {
+      "file": "Readme.txt / page UCI",
+      "column_or_relation": "temp / atemp",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Descriptions de normalisation différentes",
+      "potential_impact": "Conversion en températures physiques ambiguë",
+      "recommendation": "Ne pas inverser arbitrairement une formule ; documenter la convention retenue ultérieurement.",
+      "kind": "documentation"
+    },
+    {
+      "file": "hour.csv",
+      "column_or_relation": "fuseau horaire / DST",
+      "affected_observations": null,
+      "severity": "WARNING",
+      "nature": "Aucun fuseau ni décalage UTC par ligne",
+      "potential_impact": "Une grille naïve ne démontre pas des heures physiques manquantes liées au changement d'heure",
+      "recommendation": "Garder les timestamps naïfs et clarifier toute politique de fuseau ultérieurement.",
+      "kind": "limitation"
+    },
+    {
+      "file": "hour.csv / day.csv",
+      "column_or_relation": "casual + registered = cnt",
+      "affected_observations": null,
+      "severity": "INFO",
+      "nature": "Composantes de la cible : risque de fuite",
+      "potential_impact": "Entrées permettant de reconstruire directement la cible",
+      "recommendation": "Respecter l'exclusion prévue par AGENTS ; aucune sélection définitive effectuée ici.",
+      "kind": "constraint"
+    },
+    {
+      "file": "page UCI / Readme.txt",
+      "column_or_relation": "nombre d'instances",
+      "affected_observations": null,
+      "severity": "INFO",
+      "nature": "Page UCI : 17389 ; Readme et CSV : 17379 heures",
+      "potential_impact": "Confusion sur la taille attendue",
+      "recommendation": "Utiliser les comptages réels ; ne pas ajuster les données.",
+      "kind": "documentation"
+    }
+  ],
+  "severity_counts": {
+    "INFO": 2,
+    "WARNING": 4,
+    "ERROR": 0,
+    "CRITICAL": 0
+  },
+  "documentation": {
+    "url": "https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset",
+    "local_readme": "data/raw/Readme.txt",
+    "season_readme": "1=printemps, 2=été, 3=automne, 4=hiver",
+    "season_uci_page": "1=hiver, 2=printemps, 3=été, 4=automne",
+    "temperature_readme": "temp divisée par 41 ; atemp divisée par 50",
+    "temperature_uci_page": "temp : (t-(-8))/(39-(-8)) ; atemp : (t-(-16))/(50-(-16)), échelle horaire",
+    "normalized_check": "Bornes [0,1] ; aucune inversion de normalisation ni détection statistique des extrêmes."
+  },
+  "scope": "Diagnostic uniquement ; aucun EDA, nettoyage, imputation, séparation ou entraînement.",
+  "execution_validation": {
+    "pytest": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests -v --basetemp=.venv/.step12-validation/full-tests-tmp -o cache_dir=.venv/.step12-validation/full-tests-cache",
+      "returncode": 0,
+      "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- .\\.venv\\Scripts\\python.exe\ncachedir: .venv\\.step12-validation\\full-tests-cache\nrootdir: .\nplugins: anyio-4.16.0, platformdirs-4.14.9\ncollecting ... collected 71 items\n\ntests/test_data_inspection.py::test_conforming_dataset PASSED            [  1%]\ntests/test_data_inspection.py::test_required_column_missing PASSED       [  2%]\ntests/test_data_inspection.py::test_invalid_numeric_type PASSED          [  4%]\ntests/test_data_inspection.py::test_missing_value PASSED                 [  5%]\ntests/test_data_inspection.py::test_infinite_value PASSED                [  7%]\ntests/test_data_inspection.py::test_exact_duplicate PASSED               [  8%]\ntests/test_data_inspection.py::test_duplicate_identifier PASSED          [  9%]\ntests/test_data_inspection.py::test_duplicate_timestamp PASSED           [ 11%]\ntests/test_data_inspection.py::test_hour_outside_domain PASSED           [ 12%]\ntests/test_data_inspection.py::test_invalid_category PASSED              [ 14%]\ntests/test_data_inspection.py::test_negative_counter PASSED              [ 15%]\ntests/test_data_inspection.py::test_invalid_date PASSED                  [ 16%]\ntests/test_data_inspection.py::test_missing_hour PASSED                  [ 18%]\ntests/test_data_inspection.py::test_duplicate_does_not_hide_gap PASSED   [ 19%]\ntests/test_data_inspection.py::test_incorrect_count_relation PASSED      [ 21%]\ntests/test_data_inspection.py::test_incorrect_workingday PASSED          [ 22%]\ntests/test_data_inspection.py::test_calendar_relationship[yr-1-year] PASSED [ 23%]\ntests/test_data_inspection.py::test_calendar_relationship[mnth-2-month] PASSED [ 25%]\ntests/test_data_inspection.py::test_calendar_relationship[weekday-2-weekday] PASSED [ 26%]\ntests/test_data_inspection.py::test_weekday_convention_sunday_zero PASSED [ 28%]\ntests/test_data_inspection.py::test_daily_aggregation_matches PASSED     [ 29%]\ntests/test_data_inspection.py::test_daily_aggregation_differs PASSED     [ 30%]\ntests/test_data_inspection.py::test_dates_only_in_one_file PASSED        [ 32%]\ntests/test_data_inspection.py::test_input_frames_preserved PASSED        [ 33%]\ntests/test_data_inspection.py::test_csv_readonly_and_textual_missing PASSED [ 35%]\ntests/test_data_inspection.py::test_malformed_csv_detected PASSED        [ 36%]\ntests/test_data_inspection.py::test_duplicate_csv_columns_detected PASSED [ 38%]\ntests/test_data_inspection.py::test_noninteger_counter PASSED            [ 39%]\ntests/test_data_inspection.py::test_missing_calendar_day_reported PASSED [ 40%]\ntests/test_data_inspection.py::test_valid_json_reports_and_missing_csv PASSED [ 42%]\ntests/test_data_inspection.py::test_nonfinite_json_serialization PASSED  [ 43%]\ntests/test_data_inspection.py::test_integrity_mismatch_stops_inspection PASSED [ 45%]\ntests/test_download_dataset.py::test_valid_zip PASSED                    [ 46%]\ntests/test_download_dataset.py::test_sha256_known_bytes PASSED           [ 47%]\ntests/test_download_dataset.py::test_invalid_archive PASSED              [ 49%]\ntests/test_download_dataset.py::test_only_authorized_files_extracted PASSED [ 50%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[../outside.txt] PASSED [ 52%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[/absolute.txt] PASSED [ 53%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[C:/outside.txt] PASSED [ 54%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[..\\\\outside.txt] PASSED [ 56%]\ntests/test_download_dataset.py::test_dangerous_paths_rejected[\\\\\\\\server\\\\share\\\\file] PASSED [ 57%]\ntests/test_download_dataset.py::test_missing_file_rejected PASSED        [ 59%]\ntests/test_download_dataset.py::test_original_bytes_preserved PASSED     [ 60%]\ntests/test_download_dataset.py::test_preexisting_different_file_preserved PASSED [ 61%]\ntests/test_download_dataset.py::test_crc_corruption_rejected PASSED      [ 63%]\ntests/test_download_dataset.py::test_second_execution_does_not_download PASSED [ 64%]\ntests/test_environment.py::test_direct_dependency_import[numpy] PASSED   [ 66%]\ntests/test_environment.py::test_direct_dependency_import[pandas] PASSED  [ 67%]\ntests/test_environment.py::test_direct_dependency_import[matplotlib] PASSED [ 69%]\ntests/test_environment.py::test_direct_dependency_import[seaborn] PASSED [ 70%]\ntests/test_environment.py::test_direct_dependency_import[sklearn] PASSED [ 71%]\ntests/test_environment.py::test_direct_dependency_import[jupyterlab] PASSED [ 73%]\ntests/test_environment.py::test_direct_dependency_import[ipykernel] PASSED [ 74%]\ntests/test_environment.py::test_direct_dependency_import[nbconvert] PASSED [ 76%]\ntests/test_environment.py::test_direct_dependency_import[streamlit] PASSED [ 77%]\ntests/test_environment.py::test_direct_dependency_import[plotly] PASSED  [ 78%]\ntests/test_environment.py::test_direct_dependency_import[pytest] PASSED  [ 80%]\ntests/test_environment.py::test_numpy_vector_addition PASSED             [ 81%]\ntests/test_environment.py::test_pandas_mean PASSED                       [ 83%]\ntests/test_environment.py::test_mean_absolute_error PASSED               [ 84%]\ntests/test_environment.py::test_plotly_json_serialization PASSED         [ 85%]\ntests/test_manim_environment.py::test_manim_import_origin PASSED         [ 87%]\ntests/test_manim_environment.py::test_manim_classes_available[Scene] PASSED [ 88%]\ntests/test_manim_environment.py::test_manim_classes_available[MathTex] PASSED [ 90%]\ntests/test_manim_environment.py::test_manim_classes_available[Axes] PASSED [ 91%]\ntests/test_manim_environment.py::test_manim_classes_available[Dot] PASSED [ 92%]\ntests/test_manim_environment.py::test_circle_creation PASSED             [ 94%]\ntests/test_manim_environment.py::test_cairo_and_pango_components PASSED  [ 95%]\ntests/test_manim_environment.py::test_video_components PASSED            [ 97%]\ntests/test_manim_environment.py::test_latex_executable_available[latex] PASSED [ 98%]\ntests/test_manim_environment.py::test_latex_executable_available[dvisvgm] PASSED [100%]\n\n============================= 71 passed in 5.04s ==============================\n",
+      "stderr": "",
+      "passed": 71,
+      "previous_passed": 39,
+      "new_passed": 32,
+      "failed": 0,
+      "skipped": 0,
+      "xfailed": 0
+    },
+    "pip_check": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    "git_attributes": {
+      "command": "git check-attr text -- data/raw/hour.csv data/raw/day.csv data/raw/Readme.txt data/raw/bike-sharing-dataset.zip",
+      "returncode": 0,
+      "stdout": "data/raw/hour.csv: text: unset\ndata/raw/day.csv: text: unset\ndata/raw/Readme.txt: text: unset\ndata/raw/bike-sharing-dataset.zip: text: unset\n",
+      "stderr": ""
+    },
+    "git_autocrlf": {
+      "command": "git config --show-origin --get core.autocrlf",
+      "returncode": 0,
+      "stdout": "file:C:/Program Files/Git/etc/gitconfig\ttrue\n",
+      "stderr": ""
+    },
+    "script_from_project_root": 0,
+    "script_from_other_directory": 0,
+    "previous_tests_unchanged": true,
+    "requirements_unchanged": true,
+    "application_versions_preserved": 146,
+    "raw_sources_identical_to_initial_bytes": true,
+    "permanent_21_rules_preserved": true,
+    "issues_and_corrections": [
+      "Première suite unitaire : 32 tests réussis avec 18 avertissements de dépréciation dayofweek ; remplacement par day_of_week, puis 71 tests sans avertissement.",
+      "Contrôle Git hors bac à sable refusé pour propriété différente du dépôt ; relancé dans le contexte propriétaire, sans safe.directory ni changement global."
+    ],
+    "final_checks": {
+      "raw_sources_identical_to_initial_bytes": true,
+      "requirements_and_old_tests_unchanged": true,
+      "all_installed_versions_unchanged": true,
+      "permanent_rules_unchanged": true,
+      "strict_json_valid": true,
+      "all_ten_permanent_files_present_and_trackable": true,
+      "no_personal_paths_in_new_portable_files": true,
+      "no_processed_data": true,
+      "no_notebook_model_eda_or_business_streamlit": true,
+      "no_commit_remote_or_index_addition": true,
+      "temporary_files_cleaned": true,
+      "protected_sha256": {
+        "requirements.txt": "9c595084964efc0cb66d36023c92d2d384b50c8d7b47a5eec1b561a33721d4a5",
+        "requirements-lock.txt": "6f3173c76377fca478230a6844a3f2e2f278f6c8a1a655f98e79e94e6911a711",
+        ".gitignore": "813b60cdca9c7f0ac215ec1c96f44e59011cfd526a8a252690d292472bd7d760",
+        "scripts/download_dataset.py": "a09d86a97f8815fde308d2ae196320d688ed644bbeefc5a539615dfa5aa9b73a",
+        "reports/phase_0_validation.json": "af82323d5be708436ada91a5bcf12c582d72e7fb9e529d3cdb30c5b19790189a",
+        "tests\\test_download_dataset.py": "4722cefe3d7a643a891cfe61e7425970320a734bbbfb80060967cf7754380d7e",
+        "tests\\test_environment.py": "d345471d907b04bc02e368249930e323cdebd44140d3da3f5eef5b024236bb8a",
+        "tests\\test_manim_environment.py": "33ed122142fecc4183cee5d58a543214a8f40077b0c9a6ea0c1e9e9ae0aab8ce"
+      },
+      "post_cleanup_source_hashes_unchanged": true
+    }
+  }
+}

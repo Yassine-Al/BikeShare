@@ -1,0 +1,170 @@
+[
+  {
+    "name": "01_linear_regression",
+    "path": "video/animations/01_linear_regression.mp4",
+    "bytes": 962071,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "codec": "h264",
+    "audio_streams": 0,
+    "frames_reported": 600,
+    "duration": 20.0,
+    "frames_decoded": 600,
+    "keyframes": [
+      {
+        "time": 0.0,
+        "path": "reports/figures/manim/01_linear_regression_01.png"
+      },
+      {
+        "time": 6.0,
+        "path": "reports/figures/manim/01_linear_regression_02.png"
+      },
+      {
+        "time": 10.0,
+        "path": "reports/figures/manim/01_linear_regression_03.png"
+      },
+      {
+        "time": 14.5,
+        "path": "reports/figures/manim/01_linear_regression_04.png"
+      },
+      {
+        "time": 18.5,
+        "path": "reports/figures/manim/01_linear_regression_05.png"
+      },
+      {
+        "time": 19.9,
+        "path": "reports/figures/manim/01_linear_regression_06.png"
+      }
+    ],
+    "sha256": "622fbbd9e0cf51548c3a70f0b118616d25312b01ac11ad00339645c45ee54487",
+    "render_exit_code": 0,
+    "visual_review": "6 extracted keyframes inspected, not continuous playback"
+  },
+  {
+    "name": "02_mean_squared_error",
+    "path": "video/animations/02_mean_squared_error.mp4",
+    "bytes": 1062436,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "codec": "h264",
+    "audio_streams": 0,
+    "frames_reported": 750,
+    "duration": 25.0,
+    "frames_decoded": 750,
+    "keyframes": [
+      {
+        "time": 0.0,
+        "path": "reports/figures/manim/02_mean_squared_error_01.png"
+      },
+      {
+        "time": 5.5,
+        "path": "reports/figures/manim/02_mean_squared_error_02.png"
+      },
+      {
+        "time": 8.5,
+        "path": "reports/figures/manim/02_mean_squared_error_03.png"
+      },
+      {
+        "time": 12.0,
+        "path": "reports/figures/manim/02_mean_squared_error_04.png"
+      },
+      {
+        "time": 16.5,
+        "path": "reports/figures/manim/02_mean_squared_error_05.png"
+      },
+      {
+        "time": 24.9,
+        "path": "reports/figures/manim/02_mean_squared_error_06.png"
+      }
+    ],
+    "sha256": "b11267fa906917660a48105826928e84f96c339c52b8af335c4c4fe9fe27d470",
+    "render_exit_code": 0,
+    "visual_review": "6 extracted keyframes inspected, not continuous playback"
+  },
+  {
+    "name": "03_gradient_descent",
+    "path": "video/animations/03_gradient_descent.mp4",
+    "bytes": 1743104,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "codec": "h264",
+    "audio_streams": 0,
+    "frames_reported": 1050,
+    "duration": 35.0,
+    "frames_decoded": 1050,
+    "keyframes": [
+      {
+        "time": 0.0,
+        "path": "reports/figures/manim/03_gradient_descent_01.png"
+      },
+      {
+        "time": 6.0,
+        "path": "reports/figures/manim/03_gradient_descent_02.png"
+      },
+      {
+        "time": 14.0,
+        "path": "reports/figures/manim/03_gradient_descent_03.png"
+      },
+      {
+        "time": 18.5,
+        "path": "reports/figures/manim/03_gradient_descent_04.png"
+      },
+      {
+        "time": 25.5,
+        "path": "reports/figures/manim/03_gradient_descent_05.png"
+      },
+      {
+        "time": 34.9,
+        "path": "reports/figures/manim/03_gradient_descent_06.png"
+      }
+    ],
+    "sha256": "4a2332d493e9ef3c5b37300212d28e04eed817c3902664791af93016520dcbb3",
+    "render_exit_code": 0,
+    "visual_review": "6 extracted keyframes inspected, not continuous playback"
+  },
+  {
+    "name": "04_model_convergence",
+    "path": "video/animations/04_model_convergence.mp4",
+    "bytes": 1641263,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "codec": "h264",
+    "audio_streams": 0,
+    "frames_reported": 900,
+    "duration": 30.0,
+    "frames_decoded": 900,
+    "keyframes": [
+      {
+        "time": 0.0,
+        "path": "reports/figures/manim/04_model_convergence_01.png"
+      },
+      {
+        "time": 6.5,
+        "path": "reports/figures/manim/04_model_convergence_02.png"
+      },
+      {
+        "time": 12.0,
+        "path": "reports/figures/manim/04_model_convergence_03.png"
+      },
+      {
+        "time": 16.0,
+        "path": "reports/figures/manim/04_model_convergence_04.png"
+      },
+      {
+        "time": 22.0,
+        "path": "reports/figures/manim/04_model_convergence_05.png"
+      },
+      {
+        "time": 29.9,
+        "path": "reports/figures/manim/04_model_convergence_06.png"
+      }
+    ],
+    "sha256": "80d4b77b4645df6f8c6a86c6e023a064a188b2c77ec5467dc15314dd1bb9b83f",
+    "render_exit_code": 0,
+    "visual_review": "6 extracted keyframes inspected, not continuous playback"
+  }
+]

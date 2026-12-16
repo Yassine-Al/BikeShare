@@ -1,0 +1,1916 @@
+{
+  "schema_version": "1.0",
+  "step": "1.3",
+  "created_at_utc": "2026-12-16T00:33:00.927324+00:00",
+  "consultation_date": "2026-12-16",
+  "consultation_timezone": "Africa/Casablanca",
+  "dataset": "UCI Bike Sharing 275",
+  "primary_file": "data/raw/hour.csv",
+  "scope": "Documentation sémantique uniquement, aucune sélection définitive ni transformation.",
+  "sources": {
+    "R": {
+      "title": "Readme original UCI",
+      "path": "data/raw/Readme.txt",
+      "consulted_on": "2026-12-16",
+      "access": "Contenu intégral lu ; source originale inchangée."
+    },
+    "U": {
+      "title": "Page officielle UCI 275",
+      "url": "https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset",
+      "consulted_on": "2026-12-16",
+      "access": "Page et tableau de variables consultés."
+    },
+    "D": {
+      "title": "DOI officiel du dataset",
+      "url": "https://doi.org/10.24432/C5W894",
+      "consulted_on": "2026-12-16",
+      "access": "Ouverture directe impossible dans le navigateur de recherche ; DOI confirmé sur UCI, aucune définition supplémentaire tirée du résolveur."
+    },
+    "P": {
+      "title": "Fanaee-T et Gama, Event labeling combining ensemble detectors and background knowledge",
+      "url": "https://link.springer.com/article/10.1007/s13748-013-0040-3",
+      "doi": "10.1007/s13748-013-0040-3",
+      "consulted_on": "2026-12-16",
+      "access": "Résumé, références et notice accessibles ; texte intégral sous abonnement non consulté. Publication en ligne 2013, volume 2014. Ne confirme pas ici les formules météo."
+    },
+    "H": {
+      "title": "CSV horaire original",
+      "path": "data/raw/hour.csv",
+      "consulted_on": "2026-12-16",
+      "access": "Lecture locale uniquement, domaines et exemples calculés."
+    },
+    "J": {
+      "title": "CSV journalier original",
+      "path": "data/raw/day.csv",
+      "consulted_on": "2026-12-16",
+      "access": "Référence sémantique et calendaire uniquement."
+    },
+    "Q": {
+      "title": "Audit qualité validé 1.2",
+      "path": "reports/data_quality_report.json",
+      "consulted_on": "2026-12-16",
+      "access": "Rapport conservé inchangé."
+    }
+  },
+  "variables": [
+    {
+      "name": "instant",
+      "label_fr": "Identifiant de l’observation",
+      "label_en": "Record identifier",
+      "description_fr": "Index de ligne fourni par les auteurs, lié à l’ordre des observations ; ce n’est ni une quantité de demande ni une heure complète.",
+      "description_en": "Source record index; it is neither a demand measurement nor a full timestamp.",
+      "category": "identification",
+      "storage_type": "int64",
+      "semantic_type": "identifier",
+      "documented_domain": "entier identifiant ; unicité observée, pas une garantie universelle",
+      "observed_domain": {
+        "minimum": 1,
+        "maximum": 17379,
+        "values": null
+      },
+      "distinct_count": 17379,
+      "unit": {
+        "original": null,
+        "dataset": "index sans unité"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 1
+      },
+      "availability_at_prediction": "Index du fichier historique ; pas d’identifiant futur canonique garanti.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Index lié à l’ordre historique, pouvant encoder un effet de temps artificiel."
+      },
+      "related_variables": [
+        "dteday",
+        "hr"
+      ],
+      "future_processing_notes": "Discuter ultérieurement le rôle d’un identifiant ordonné ; ne pas le confondre avec un signal causal ou une feature déjà retenue.",
+      "interpretation_precautions": "Discuter ultérieurement le rôle d’un identifiant ordonné ; ne pas le confondre avec un signal causal ou une feature déjà retenue. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Index du fichier historique ; pas d’identifiant futur canonique garanti.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Discuter ultérieurement le rôle d’un identifiant ordonné ; ne pas le confondre avec un signal causal ou une feature déjà retenue.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "dteday",
+      "label_fr": "Date de l’observation",
+      "label_en": "Observation date",
+      "description_fr": "Date civile associée au compte ; dans hour.csv elle doit être combinée à hr pour repérer une heure.",
+      "description_en": "Calendar date of the observation; hour.csv also requires hr to locate an hourly record.",
+      "category": "calendar",
+      "storage_type": "str",
+      "semantic_type": "date",
+      "documented_domain": "date au format YYYY-MM-DD",
+      "observed_domain": {
+        "minimum": "2011-01-01",
+        "maximum": "2012-12-31",
+        "values": null
+      },
+      "distinct_count": 731,
+      "unit": {
+        "original": null,
+        "dataset": "date civile"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": "2011-01-01"
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "yr",
+        "mnth",
+        "weekday",
+        "hr"
+      ],
+      "future_processing_notes": "Extractions calendaires ou représentation temporelle envisageables plus tard ; aucun calcul de feature d’entraînement ici.",
+      "interpretation_precautions": "Extractions calendaires ou représentation temporelle envisageables plus tard ; aucun calcul de feature d’entraînement ici. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Extractions calendaires ou représentation temporelle envisageables plus tard ; aucun calcul de feature d’entraînement ici.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "season",
+      "label_fr": "Code de saison",
+      "label_en": "Season code",
+      "description_fr": "Catégorie saisonnière ; les codes sont documentés mais les noms des saisons se contredisent entre Readme et UCI.",
+      "description_en": "Season category with conflicting season labels in the Readme and UCI page.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "nominal_category",
+      "documented_domain": "codes entiers 1,2,3,4 ; signification discutée dans les conventions",
+      "observed_domain": {
+        "minimum": 1,
+        "maximum": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "distinct_count": 4,
+      "unit": {
+        "original": null,
+        "dataset": "code catégoriel"
+      },
+      "encoding": {
+        "1": {
+          "neutral_label": "Season 1",
+          "empirically_supported_label_fr": "hiver"
+        },
+        "2": {
+          "neutral_label": "Season 2",
+          "empirically_supported_label_fr": "printemps"
+        },
+        "3": {
+          "neutral_label": "Season 3",
+          "empirically_supported_label_fr": "été"
+        },
+        "4": {
+          "neutral_label": "Season 4",
+          "empirically_supported_label_fr": "automne"
+        }
+      },
+      "example": {
+        "instant": 1,
+        "value": 1
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday",
+        "mnth"
+      ],
+      "future_processing_notes": "Conserver les codes et proposer Season 1 à Season 4 comme libellés neutres ; libellés saisonniers UCI accompagnés du statut empirique seulement.",
+      "interpretation_precautions": "Conserver les codes et proposer Season 1 à Season 4 comme libellés neutres ; libellés saisonniers UCI accompagnés du statut empirique seulement. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "EMPIRICALLY_SUPPORTED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Conserver les codes et proposer Season 1 à Season 4 comme libellés neutres ; libellés saisonniers UCI accompagnés du statut empirique seulement.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "yr",
+      "label_fr": "Code de l’année",
+      "label_en": "Year code",
+      "description_fr": "Indicateur de l’année historique : 0 pour 2011 et 1 pour 2012, pas une année civile complète.",
+      "description_en": "Historical year indicator: 0 for 2011 and 1 for 2012, rather than a full year number.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "binary_category",
+      "documented_domain": "0=2011 ; 1=2012",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 1,
+        "values": [
+          0,
+          1
+        ]
+      },
+      "distinct_count": 2,
+      "unit": {
+        "original": null,
+        "dataset": "code binaire"
+      },
+      "encoding": {
+        "0": "2011",
+        "1": "2012"
+      },
+      "example": {
+        "instant": 1,
+        "value": 0
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday"
+      ],
+      "future_processing_notes": "Une année future ne se ramène pas automatiquement à 0/1 ; définir ultérieurement la portée temporelle du modèle.",
+      "interpretation_precautions": "Une année future ne se ramène pas automatiquement à 0/1 ; définir ultérieurement la portée temporelle du modèle. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Une année future ne se ramène pas automatiquement à 0/1 ; définir ultérieurement la portée temporelle du modèle.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "mnth",
+      "label_fr": "Mois de l’année",
+      "label_en": "Month of year",
+      "description_fr": "Numéro du mois civil, cyclique : décembre et janvier sont voisins dans le cycle annuel.",
+      "description_en": "Calendar month number; December and January are adjacent in the annual cycle.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "cyclic_category",
+      "documented_domain": "entier 1 à 12",
+      "observed_domain": {
+        "minimum": 1,
+        "maximum": 12,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "distinct_count": 12,
+      "unit": {
+        "original": null,
+        "dataset": "code de mois"
+      },
+      "encoding": {
+        "1": "janvier",
+        "2": "février",
+        "3": "mars",
+        "4": "avril",
+        "5": "mai",
+        "6": "juin",
+        "7": "juillet",
+        "8": "août",
+        "9": "septembre",
+        "10": "octobre",
+        "11": "novembre",
+        "12": "décembre"
+      },
+      "example": {
+        "instant": 1,
+        "value": 1
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday",
+        "season"
+      ],
+      "future_processing_notes": "Discuter encodage cyclique ou catégoriel ultérieurement ; aucun encodage appliqué.",
+      "interpretation_precautions": "Discuter encodage cyclique ou catégoriel ultérieurement ; aucun encodage appliqué. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features. Variable cyclique : la frontière du cycle doit être respectée.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Discuter encodage cyclique ou catégoriel ultérieurement ; aucun encodage appliqué.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "hr",
+      "label_fr": "Heure de la journée",
+      "label_en": "Hour of day",
+      "description_fr": "Heure civile de 0 à 23 ; 23 et 0 sont voisins dans le cycle quotidien ; aucun décalage UTC n’est fourni.",
+      "description_en": "Hour from 0 to 23, cyclic across midnight, with no supplied UTC offset.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "cyclic_category",
+      "documented_domain": "entier 0 à 23",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 23,
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "distinct_count": 24,
+      "unit": {
+        "original": null,
+        "dataset": "heure codée, pas une durée"
+      },
+      "encoding": {
+        "0": "00:00 (code horaire)",
+        "1": "01:00 (code horaire)",
+        "2": "02:00 (code horaire)",
+        "3": "03:00 (code horaire)",
+        "4": "04:00 (code horaire)",
+        "5": "05:00 (code horaire)",
+        "6": "06:00 (code horaire)",
+        "7": "07:00 (code horaire)",
+        "8": "08:00 (code horaire)",
+        "9": "09:00 (code horaire)",
+        "10": "10:00 (code horaire)",
+        "11": "11:00 (code horaire)",
+        "12": "12:00 (code horaire)",
+        "13": "13:00 (code horaire)",
+        "14": "14:00 (code horaire)",
+        "15": "15:00 (code horaire)",
+        "16": "16:00 (code horaire)",
+        "17": "17:00 (code horaire)",
+        "18": "18:00 (code horaire)",
+        "19": "19:00 (code horaire)",
+        "20": "20:00 (code horaire)",
+        "21": "21:00 (code horaire)",
+        "22": "22:00 (code horaire)",
+        "23": "23:00 (code horaire)"
+      },
+      "example": {
+        "instant": 1,
+        "value": 0
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday"
+      ],
+      "future_processing_notes": "Discuter encodage cyclique/catégoriel ; aucune transformation appliquée, attention à la convention horaire.",
+      "interpretation_precautions": "Discuter encodage cyclique/catégoriel ; aucune transformation appliquée, attention à la convention horaire. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features. Variable cyclique : la frontière du cycle doit être respectée.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Discuter encodage cyclique/catégoriel ; aucune transformation appliquée, attention à la convention horaire.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "holiday",
+      "label_fr": "Indicateur de jour férié",
+      "label_en": "Holiday indicator",
+      "description_fr": "Indicateur de jour férié du contexte historique de Washington D.C., référencé au calendrier DCHR par les auteurs.",
+      "description_en": "Holiday indicator for the historical Washington D.C. calendar referenced by the authors.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "binary_category",
+      "documented_domain": "0=non férié ; 1=férié",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 1,
+        "values": [
+          0,
+          1
+        ]
+      },
+      "distinct_count": 2,
+      "unit": {
+        "original": null,
+        "dataset": "code binaire"
+      },
+      "encoding": {
+        "0": "non férié",
+        "1": "férié (Washington D.C.)"
+      },
+      "example": {
+        "instant": 1,
+        "value": 0
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday",
+        "weekday",
+        "workingday"
+      ],
+      "future_processing_notes": "Employer ultérieurement un calendrier historique approprié ; ne pas substituer le calendrier marocain.",
+      "interpretation_precautions": "Employer ultérieurement un calendrier historique approprié ; ne pas substituer le calendrier marocain. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Employer ultérieurement un calendrier historique approprié ; ne pas substituer le calendrier marocain.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "weekday",
+      "label_fr": "Jour de la semaine",
+      "label_en": "Day of week",
+      "description_fr": "Code du jour ; la correspondance 0=dimanche à 6=samedi est vérifiée sur les dates, mais pas détaillée numériquement dans le Readme.",
+      "description_en": "Day-of-week code; Sunday=0 through Saturday=6 is confirmed empirically against the dates.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "cyclic_category",
+      "documented_domain": "codes 0 à 6 ; encodage numérique vérifié empiriquement",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 6,
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "distinct_count": 7,
+      "unit": {
+        "original": null,
+        "dataset": "code cyclique"
+      },
+      "encoding": {
+        "0": "dimanche",
+        "1": "lundi",
+        "2": "mardi",
+        "3": "mercredi",
+        "4": "jeudi",
+        "5": "vendredi",
+        "6": "samedi"
+      },
+      "example": {
+        "instant": 1,
+        "value": 6
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "dteday",
+        "workingday"
+      ],
+      "future_processing_notes": "Encodage cyclique ou catégoriel à discuter ; les distances entre codes ne sont pas métriques.",
+      "interpretation_precautions": "Encodage cyclique ou catégoriel à discuter ; les distances entre codes ne sont pas métriques. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features. Variable cyclique : la frontière du cycle doit être respectée.",
+      "documentation_status": "EMPIRICALLY_SUPPORTED",
+      "sources": [
+        "R",
+        "U",
+        "H",
+        "J",
+        "Q"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "R/U définissent le jour de la semaine sans table numérique explicite 0–6 ; la correspondance numérique vient des dates.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Les 17 379 heures et 731 jours vérifient 0=dimanche à 6=samedi contre dteday.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Encodage cyclique ou catégoriel à discuter ; les distances entre codes ne sont pas métriques.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "workingday",
+      "label_fr": "Indicateur de jour ouvrable",
+      "label_en": "Working-day indicator",
+      "description_fr": "Vaut 1 si la date n’est ni un samedi ou dimanche ni un jour férié, sinon 0.",
+      "description_en": "One when the date is neither a weekend nor a holiday, otherwise zero.",
+      "category": "calendar",
+      "storage_type": "int64",
+      "semantic_type": "binary_category",
+      "documented_domain": "0=non ouvrable ; 1=ouvrable",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 1,
+        "values": [
+          0,
+          1
+        ]
+      },
+      "distinct_count": 2,
+      "unit": {
+        "original": null,
+        "dataset": "code binaire"
+      },
+      "encoding": {
+        "0": "non ouvrable",
+        "1": "ouvrable"
+      },
+      "example": {
+        "instant": 1,
+        "value": 0
+      },
+      "availability_at_prediction": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+      "leakage_risk": {
+        "level": "LOW",
+        "reason": "Information calendaire ex ante possible ; respecter l’horizon de prédiction et le protocole chronologique futur."
+      },
+      "related_variables": [
+        "weekday",
+        "holiday"
+      ],
+      "future_processing_notes": "Évaluer plus tard la redondance avec weekday et holiday, sans choisir les features maintenant.",
+      "interpretation_precautions": "Évaluer plus tard la redondance avec weekday et holiday, sans choisir les features maintenant. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Potentiellement disponible depuis la date/heure demandée et le calendrier historique pertinent ; à définir pour le scénario futur.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Évaluer plus tard la redondance avec weekday et holiday, sans choisir les features maintenant.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "weathersit",
+      "label_fr": "Situation météorologique",
+      "label_en": "Weather situation",
+      "description_fr": "Catégorie combinant nébulosité, brume et précipitations ; l’ordre décrit une sévérité grossière, sans distance numérique métrique.",
+      "description_en": "Weather category combining cloud, mist and precipitation conditions; its rough severity ordering has no metric spacing.",
+      "category": "weather",
+      "storage_type": "int64",
+      "semantic_type": "ordinal_weather_category",
+      "documented_domain": "codes 1,2,3,4 ; descriptions détaillées dans les conventions",
+      "observed_domain": {
+        "minimum": 1,
+        "maximum": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "distinct_count": 4,
+      "unit": {
+        "original": null,
+        "dataset": "code catégoriel"
+      },
+      "encoding": {
+        "1": "Clair / peu nuageux",
+        "2": "Brume / nuages",
+        "3": "Pluie ou neige légère / orage possible",
+        "4": "Conditions sévères / neige et brouillard"
+      },
+      "example": {
+        "instant": 1,
+        "value": 1
+      },
+      "availability_at_prediction": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Utiliser la météo future réalisée à la place d’une prévision pourrait rendre une évaluation rétrospective irréaliste."
+      },
+      "related_variables": [
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed"
+      ],
+      "future_processing_notes": "Encodage catégoriel à étudier ; garder la catégorie rare 4 et ne pas imposer d’écarts métriques entre codes.",
+      "interpretation_precautions": "Encodage catégoriel à étudier ; garder la catégorie rare 4 et ne pas imposer d’écarts métriques entre codes. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Encodage catégoriel à étudier ; garder la catégorie rare 4 et ne pas imposer d’écarts métriques entre codes.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "temp",
+      "label_fr": "Température normalisée",
+      "label_en": "Normalized air temperature",
+      "description_fr": "Température de l’air exprimée sur une échelle normalisée ; la formule physique exacte est contradictoire entre les sources.",
+      "description_en": "Normalized air temperature with conflicting physical normalization formulas in the official sources.",
+      "category": "weather",
+      "storage_type": "float64",
+      "semantic_type": "continuous_normalized",
+      "documented_domain": "réel normalisé ; intervalle [0,1] contrôlé, formule physique non résolue",
+      "observed_domain": {
+        "minimum": 0.02,
+        "maximum": 1.0,
+        "values": null
+      },
+      "distinct_count": 50,
+      "unit": {
+        "original": "°C",
+        "dataset": "sans dimension"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 0.24
+      },
+      "availability_at_prediction": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Utiliser la météo future réalisée à la place d’une prévision pourrait rendre une évaluation rétrospective irréaliste."
+      },
+      "related_variables": [
+        "atemp"
+      ],
+      "future_processing_notes": "Future interface : échelle normalisée de référence ; aucune saisie Celsius convertie automatiquement tant que la formule exacte n’est pas confirmée.",
+      "interpretation_precautions": "Future interface : échelle normalisée de référence ; aucune saisie Celsius convertie automatiquement tant que la formule exacte n’est pas confirmée. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "UNRESOLVED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Future interface : échelle normalisée de référence ; aucune saisie Celsius convertie automatiquement tant que la formule exacte n’est pas confirmée.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "atemp",
+      "label_fr": "Température ressentie normalisée",
+      "label_en": "Normalized apparent temperature",
+      "description_fr": "Indicateur de température ressentie, distinct de la température de l’air ; calcul physique de ressenti non précisé, normalisation ambiguë.",
+      "description_en": "Normalized apparent temperature, distinct from air temperature; the physical apparent-temperature algorithm and exact normalization are not established here.",
+      "category": "weather",
+      "storage_type": "float64",
+      "semantic_type": "continuous_normalized",
+      "documented_domain": "réel normalisé ; intervalle [0,1] contrôlé, formule physique non résolue",
+      "observed_domain": {
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "values": null
+      },
+      "distinct_count": 65,
+      "unit": {
+        "original": "°C",
+        "dataset": "sans dimension"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 0.2879
+      },
+      "availability_at_prediction": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Utiliser la météo future réalisée à la place d’une prévision pourrait rendre une évaluation rétrospective irréaliste."
+      },
+      "related_variables": [
+        "temp",
+        "hum",
+        "windspeed"
+      ],
+      "future_processing_notes": "Même prudence pour l’interface ; ne pas inventer un calcul de température ressentie ou de conversion Celsius.",
+      "interpretation_precautions": "Même prudence pour l’interface ; ne pas inventer un calcul de température ressentie ou de conversion Celsius. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "UNRESOLVED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Même prudence pour l’interface ; ne pas inventer un calcul de température ressentie ou de conversion Celsius.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "hum",
+      "label_fr": "Humidité normalisée",
+      "label_en": "Normalized humidity",
+      "description_fr": "Humidité divisée par 100 d’après les deux descriptions ; la remise sur une échelle de pourcentage est documentable, sans protocole instrumental fourni.",
+      "description_en": "Humidity divided by 100 in both descriptions; its percentage scale can be documented, while measurement protocol is not supplied.",
+      "category": "weather",
+      "storage_type": "float64",
+      "semantic_type": "continuous_normalized",
+      "documented_domain": "réel normalisé, échelle [0,1], division documentée par 100",
+      "observed_domain": {
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "values": null
+      },
+      "distinct_count": 89,
+      "unit": {
+        "original": "%",
+        "dataset": "sans dimension"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 0.81
+      },
+      "availability_at_prediction": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Utiliser la météo future réalisée à la place d’une prévision pourrait rendre une évaluation rétrospective irréaliste."
+      },
+      "related_variables": [
+        "weathersit"
+      ],
+      "future_processing_notes": "Relation documentaire pourcentage = 100 × hum ; aucune fonction de conversion ni transformation produite ici.",
+      "interpretation_precautions": "Relation documentaire pourcentage = 100 × hum ; aucune fonction de conversion ni transformation produite ici. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Relation documentaire pourcentage = 100 × hum ; aucune fonction de conversion ni transformation produite ici.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "windspeed",
+      "label_fr": "Vitesse du vent normalisée",
+      "label_en": "Normalized wind speed",
+      "description_fr": "Vitesse du vent divisée par 67 ; le coefficient est documenté mais l’unité physique d’origine n’est pas précisée par les sources consultées.",
+      "description_en": "Wind speed divided by 67; the coefficient is documented but the original physical unit is unspecified in consulted sources.",
+      "category": "weather",
+      "storage_type": "float64",
+      "semantic_type": "continuous_normalized",
+      "documented_domain": "réel normalisé, échelle [0,1], division documentée par 67",
+      "observed_domain": {
+        "minimum": 0.0,
+        "maximum": 0.8507,
+        "values": null
+      },
+      "distinct_count": 30,
+      "unit": {
+        "original": null,
+        "dataset": "sans dimension"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 0.0
+      },
+      "availability_at_prediction": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+      "leakage_risk": {
+        "level": "CONDITIONAL",
+        "reason": "Utiliser la météo future réalisée à la place d’une prévision pourrait rendre une évaluation rétrospective irréaliste."
+      },
+      "related_variables": [
+        "weathersit"
+      ],
+      "future_processing_notes": "67 × windspeed revient à l’échelle d’origine inconnue ; ne pas afficher km/h, m/s ou mph sans preuve.",
+      "interpretation_precautions": "67 × windspeed revient à l’échelle d’origine inconnue ; ne pas afficher km/h, m/s ou mph sans preuve. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "UNRESOLVED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Conditionnelle : observation au moment courant ou prévision disponible à l’horizon choisi ; les CSV ne fournissent pas des prévisions météo.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "67 × windspeed revient à l’échelle d’origine inconnue ; ne pas afficher km/h, m/s ou mph sans preuve.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "casual",
+      "label_fr": "Locations des usagers occasionnels",
+      "label_en": "Casual-user rental count",
+      "description_fr": "Nombre de locations d’usagers non enregistrés dans l’intervalle, composante directe du total cnt ; ce n’est pas un nombre d’usagers uniques établi.",
+      "description_en": "Rental count for casual users during the interval, directly contributing to cnt; it is not an established count of unique people.",
+      "category": "count_component",
+      "storage_type": "int64",
+      "semantic_type": "discrete_count",
+      "documented_domain": "entier >= 0",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 367,
+        "values": null
+      },
+      "distinct_count": 322,
+      "unit": {
+        "original": "location de vélo",
+        "dataset": "locations par observation horaire"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 3
+      },
+      "availability_at_prediction": "Non disponible pour l’heure future avant réalisation des locations.",
+      "leakage_risk": {
+        "level": "DIRECT_TARGET_COMPONENT",
+        "reason": "casual et registered reconstruisent exactement cnt ; exclusion permanente du modèle principal."
+      },
+      "related_variables": [
+        "registered",
+        "cnt"
+      ],
+      "future_processing_notes": "Exclusion du modèle principal déjà imposée par AGENTS ; aucune sélection supplémentaire des autres variables.",
+      "interpretation_precautions": "Exclusion du modèle principal déjà imposée par AGENTS ; aucune sélection supplémentaire des autres variables. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Non disponible pour l’heure future avant réalisation des locations.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Exclusion du modèle principal déjà imposée par AGENTS ; aucune sélection supplémentaire des autres variables.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "registered",
+      "label_fr": "Locations des usagers enregistrés",
+      "label_en": "Registered-user rental count",
+      "description_fr": "Nombre de locations d’usagers enregistrés dans l’intervalle ; composante directe du total, pas un nombre distinct de personnes établi.",
+      "description_en": "Rental count for registered users during the interval, directly contributing to the total rather than an established unique-person count.",
+      "category": "count_component",
+      "storage_type": "int64",
+      "semantic_type": "discrete_count",
+      "documented_domain": "entier >= 0",
+      "observed_domain": {
+        "minimum": 0,
+        "maximum": 886,
+        "values": null
+      },
+      "distinct_count": 776,
+      "unit": {
+        "original": "location de vélo",
+        "dataset": "locations par observation horaire"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 13
+      },
+      "availability_at_prediction": "Non disponible pour l’heure future avant réalisation des locations.",
+      "leakage_risk": {
+        "level": "DIRECT_TARGET_COMPONENT",
+        "reason": "casual et registered reconstruisent exactement cnt ; exclusion permanente du modèle principal."
+      },
+      "related_variables": [
+        "casual",
+        "cnt"
+      ],
+      "future_processing_notes": "Exclusion du modèle principal déjà imposée par AGENTS ; ne pas utiliser une valeur réalisée future comme entrée.",
+      "interpretation_precautions": "Exclusion du modèle principal déjà imposée par AGENTS ; ne pas utiliser une valeur réalisée future comme entrée. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": false,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Non disponible pour l’heure future avant réalisation des locations.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "Exclusion du modèle principal déjà imposée par AGENTS ; ne pas utiliser une valeur réalisée future comme entrée.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "name": "cnt",
+      "label_fr": "Nombre total de locations",
+      "label_en": "Total rental count",
+      "description_fr": "Nombre total de locations effectivement observées durant l’heure ; proxy de demande réalisée, sans mesure directe de demande non satisfaite.",
+      "description_en": "Total observed rentals during the hour, a proxy for realized demand rather than a direct measure of unmet demand.",
+      "category": "target",
+      "storage_type": "int64",
+      "semantic_type": "discrete_count",
+      "documented_domain": "entier >= 0 ; cible de régression",
+      "observed_domain": {
+        "minimum": 1,
+        "maximum": 977,
+        "values": null
+      },
+      "distinct_count": 869,
+      "unit": {
+        "original": "location de vélo",
+        "dataset": "locations par observation horaire"
+      },
+      "encoding": null,
+      "example": {
+        "instant": 1,
+        "value": 16
+      },
+      "availability_at_prediction": "Inconnue avant l’heure à prédire ; observée après réalisation des locations.",
+      "leakage_risk": {
+        "level": "TARGET",
+        "reason": "Cible à estimer, jamais une entrée de sa propre prédiction."
+      },
+      "related_variables": [
+        "casual",
+        "registered"
+      ],
+      "future_processing_notes": "La régression produira une estimation continue ; politique d’arrondi d’affichage et de prédictions négatives à décider plus tard, sans modifier la cible.",
+      "interpretation_precautions": "La régression produira une estimation continue ; politique d’arrondi d’affichage et de prédictions négatives à décider plus tard, sans modifier la cible. Les statuts portent sur la documentation ; ils ne constituent pas une sélection de features.",
+      "documentation_status": "CONFIRMED",
+      "sources": [
+        "R",
+        "U",
+        "H"
+      ],
+      "is_target": true,
+      "evidence": [
+        {
+          "kind": "DOCUMENTED",
+          "text": "Définition et codage relus dans les sources R/U ; contradictions conservées dans les investigations.",
+          "sources": [
+            "R",
+            "U"
+          ]
+        },
+        {
+          "kind": "OBSERVED",
+          "text": "Type, domaine, cardinalité et exemple recalculés sur le CSV horaire, sans transformation enregistrée.",
+          "sources": [
+            "H"
+          ]
+        },
+        {
+          "kind": "DEDUCED",
+          "text": "Nature statistique et relations interprétées à partir de la définition ; ne prouvent pas une relation causale.",
+          "sources": [
+            "R",
+            "H"
+          ]
+        },
+        {
+          "kind": "HYPOTHESIS",
+          "text": "Inconnue avant l’heure à prédire ; observée après réalisation des locations.",
+          "sources": []
+        },
+        {
+          "kind": "PROJECT_CONVENTION",
+          "text": "La régression produira une estimation continue ; politique d’arrondi d’affichage et de prédictions négatives à décider plus tard, sans modifier la cible.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "calendar_evidence": {
+    "hour.csv": {
+      "rows": 17379,
+      "yr_correct": 17379,
+      "month_correct": 17379,
+      "weekday_sunday_zero_correct": 17379,
+      "workingday_correct": 17379,
+      "hour_codes_valid": 17379
+    },
+    "day.csv": {
+      "rows": 731,
+      "yr_correct": 731,
+      "month_correct": 731,
+      "weekday_sunday_zero_correct": 731,
+      "workingday_correct": 731,
+      "hour_codes_valid": null
+    }
+  },
+  "calendar_codes": {
+    "yr": {
+      "0": "2011",
+      "1": "2012"
+    },
+    "mnth": {
+      "1": "janvier",
+      "2": "février",
+      "3": "mars",
+      "4": "avril",
+      "5": "mai",
+      "6": "juin",
+      "7": "juillet",
+      "8": "août",
+      "9": "septembre",
+      "10": "octobre",
+      "11": "novembre",
+      "12": "décembre"
+    },
+    "hr": {
+      "0": "00:00 (code horaire)",
+      "1": "01:00 (code horaire)",
+      "2": "02:00 (code horaire)",
+      "3": "03:00 (code horaire)",
+      "4": "04:00 (code horaire)",
+      "5": "05:00 (code horaire)",
+      "6": "06:00 (code horaire)",
+      "7": "07:00 (code horaire)",
+      "8": "08:00 (code horaire)",
+      "9": "09:00 (code horaire)",
+      "10": "10:00 (code horaire)",
+      "11": "11:00 (code horaire)",
+      "12": "12:00 (code horaire)",
+      "13": "13:00 (code horaire)",
+      "14": "14:00 (code horaire)",
+      "15": "15:00 (code horaire)",
+      "16": "16:00 (code horaire)",
+      "17": "17:00 (code horaire)",
+      "18": "18:00 (code horaire)",
+      "19": "19:00 (code horaire)",
+      "20": "20:00 (code horaire)",
+      "21": "21:00 (code horaire)",
+      "22": "22:00 (code horaire)",
+      "23": "23:00 (code horaire)"
+    },
+    "weekday": {
+      "0": "dimanche",
+      "1": "lundi",
+      "2": "mardi",
+      "3": "mercredi",
+      "4": "jeudi",
+      "5": "vendredi",
+      "6": "samedi"
+    },
+    "holiday": {
+      "0": "non férié",
+      "1": "férié (Washington D.C.)"
+    },
+    "workingday": {
+      "0": "non ouvrable",
+      "1": "ouvrable"
+    }
+  },
+  "season_investigation": {
+    "readme_mapping": {
+      "1": "springer",
+      "2": "summer",
+      "3": "fall",
+      "4": "winter"
+    },
+    "uci_mapping": {
+      "1": "winter",
+      "2": "spring",
+      "3": "summer",
+      "4": "fall"
+    },
+    "periods": [
+      {
+        "year": 2011,
+        "code": 1,
+        "start": "2011-01-01",
+        "end": "2011-03-20"
+      },
+      {
+        "year": 2011,
+        "code": 2,
+        "start": "2011-03-21",
+        "end": "2011-06-20"
+      },
+      {
+        "year": 2011,
+        "code": 3,
+        "start": "2011-06-21",
+        "end": "2011-09-22"
+      },
+      {
+        "year": 2011,
+        "code": 4,
+        "start": "2011-09-23",
+        "end": "2011-12-20"
+      },
+      {
+        "year": 2011,
+        "code": 1,
+        "start": "2011-12-21",
+        "end": "2011-12-31"
+      },
+      {
+        "year": 2012,
+        "code": 1,
+        "start": "2012-01-01",
+        "end": "2012-03-20"
+      },
+      {
+        "year": 2012,
+        "code": 2,
+        "start": "2012-03-21",
+        "end": "2012-06-20"
+      },
+      {
+        "year": 2012,
+        "code": 3,
+        "start": "2012-06-21",
+        "end": "2012-09-22"
+      },
+      {
+        "year": 2012,
+        "code": 4,
+        "start": "2012-09-23",
+        "end": "2012-12-20"
+      },
+      {
+        "year": 2012,
+        "code": 1,
+        "start": "2012-12-21",
+        "end": "2012-12-31"
+      }
+    ],
+    "hourly_rows_matching_daily_code": 17379,
+    "month_membership": {
+      "1": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "2": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "3": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "4": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "interpretation_status": "EMPIRICALLY_SUPPORTED",
+    "presentation_convention": "Libellés neutres Season 1–4 ; correspondance UCI présentable comme interprétation empirique, pas comme confirmation des auteurs."
+  },
+  "weather_codes": [
+    {
+      "code": 1,
+      "official_description_fr": "Temps clair ou peu nuageux, avec des variantes de nébulosité partielle.",
+      "description_en": "Clear to partly cloudy.",
+      "display_label_fr": "Clair / peu nuageux",
+      "limit": "Regroupe plusieurs niveaux de nébulosité ; ne garantit pas un ciel sans nuage.",
+      "hourly_count": 11413,
+      "daily_count": 463
+    },
+    {
+      "code": 2,
+      "official_description_fr": "Brume seule ou associée à un ciel nuageux, à des nuages fragmentés ou à peu de nuages.",
+      "description_en": "Mist, possibly with cloud cover.",
+      "display_label_fr": "Brume / nuages",
+      "limit": "La brume est une composante de la définition, pas simplement un ciel couvert.",
+      "hourly_count": 4544,
+      "daily_count": 247
+    },
+    {
+      "code": 3,
+      "official_description_fr": "Neige légère, pluie légère avec orage et nuages épars, ou pluie légère avec nuages épars.",
+      "description_en": "Light snow or light rain, possibly with thunderstorms.",
+      "display_label_fr": "Pluie ou neige légère / orage possible",
+      "limit": "Ne pas réduire à la pluie ; la catégorie inclut neige et certaines situations orageuses.",
+      "hourly_count": 1419,
+      "daily_count": 21
+    },
+    {
+      "code": 4,
+      "official_description_fr": "Forte pluie avec granules de glace, orage et brume, ou neige et brouillard.",
+      "description_en": "Severe rain/ice/thunderstorm/mist, or snow and fog.",
+      "display_label_fr": "Conditions sévères / neige et brouillard",
+      "limit": "Les phénomènes sont regroupés ; un code ne prouve pas leur présence simultanée.",
+      "hourly_count": 3,
+      "daily_count": 0
+    }
+  ],
+  "rare_weather_diagnostic": {
+    "definition": "Rareté descriptive uniquement, pas de seuil de suppression ni effet sur cnt.",
+    "code_4_hourly_examples": [
+      {
+        "instant": 586,
+        "dteday": "2011-01-26",
+        "hr": 16,
+        "weathersit": 4
+      },
+      {
+        "instant": 8855,
+        "dteday": "2012-01-09",
+        "hr": 18,
+        "weathersit": 4
+      },
+      {
+        "instant": 9124,
+        "dteday": "2012-01-21",
+        "hr": 1,
+        "weathersit": 4
+      }
+    ]
+  },
+  "normalization": {
+    "temp": {
+      "readme_definition": "Normalized temperature in Celsius. The values are divided to 41 (max)",
+      "readme_formula": "temp = T_C / 41",
+      "readme_scope": "Description commune aux fichiers, sans précision horaire/journalière spécifique.",
+      "uci_formula": "temp = (T_C + 8) / 47",
+      "uci_parameters": {
+        "t_min": -8,
+        "t_max": 39
+      },
+      "uci_scope": "Explicitement échelle horaire ; aucune extension au journalier prouvée.",
+      "inverse_candidates": {
+        "readme": "T_C = 41 * temp",
+        "uci": "T_C = 47 * temp - 8"
+      },
+      "status": "UNRESOLVED",
+      "reliable_inverse_confirmed": false
+    },
+    "atemp": {
+      "readme_definition": "Normalized feeling temperature in Celsius. The values are divided to 50 (max)",
+      "readme_formula": "atemp = A_C / 50",
+      "readme_scope": "Description commune, portée spécifique non précisée.",
+      "uci_formula": "atemp = (A_C + 16) / 66",
+      "uci_parameters": {
+        "t_min": -16,
+        "t_max": 50
+      },
+      "uci_scope": "Explicitement échelle horaire ; extension au journalier non établie.",
+      "inverse_candidates": {
+        "readme": "A_C = 50 * atemp",
+        "uci": "A_C = 66 * atemp - 16"
+      },
+      "status": "UNRESOLVED",
+      "reliable_inverse_confirmed": false
+    },
+    "hum": {
+      "formula": "hum = H_percent / 100",
+      "justified_algebraic_inverse": "H_percent = 100 * hum",
+      "inverse_evidence_kind": "DEDUCED",
+      "status": "CONFIRMED",
+      "physical_measurement_protocol": null
+    },
+    "windspeed": {
+      "formula": "windspeed = W_original / 67",
+      "justified_scale_inverse": "W_original = 67 * windspeed",
+      "inverse_evidence_kind": "DEDUCED",
+      "coefficient_status": "CONFIRMED",
+      "physical_unit": null,
+      "status": "UNRESOLVED"
+    }
+  },
+  "missing_hours_convention": {
+    "status": "EMPIRICALLY_SUPPORTED",
+    "theoretical_naive_slots": 17544,
+    "observed_rows": 17379,
+    "absent_slots": 165,
+    "incomplete_days": 76,
+    "missing_cells": 0,
+    "proposal": "Conserver les observations existantes sans générer les créneaux absents, sauf justification ultérieure ; non implémenté.",
+    "distinction": "Cellule manquante = champ absent dans une ligne ; créneau absent = aucune ligne ; zéro location = ligne présente avec cnt=0. hour.csv ne contient aucun cnt=0 observé."
+  },
+  "time_zone_convention": {
+    "status": "UNRESOLVED",
+    "timezone": null,
+    "strategy": "Conserver les heures naïves, sans correction DST ni conversion géographique supposée."
+  },
+  "validation": {
+    "status": "PASS",
+    "commands_and_results": {
+      "validator_root": {
+        "command": ".\\.venv\\Scripts\\python.exe scripts/validate_data_dictionary.py",
+        "returncode": 0,
+        "stdout": "PASS : 17 variables uniques et ordonnees ; champs, types, domaines, exemples reels, cible, fuites et portabilite conformes.\n",
+        "stderr": ""
+      },
+      "validator_other_directory": {
+        "command": ".\\.venv\\Scripts\\python.exe .\\scripts\\validate_data_dictionary.py",
+        "returncode": 0,
+        "stdout": "PASS : 17 variables uniques et ordonnees ; champs, types, domaines, exemples reels, cible, fuites et portabilite conformes.\n",
+        "stderr": ""
+      },
+      "pytest": {
+        "command": ".\\.venv\\Scripts\\python.exe -m pytest tests -v --basetemp=.venv/.step13-validation/full-tmp -o cache_dir=.venv/.step13-validation/full-cache",
+        "returncode": 0,
+        "stdout": "============================= 105 passed in 5.73s =============================",
+        "stderr": ""
+      },
+      "pip_check": {
+        "command": ".\\.venv\\Scripts\\python.exe -m pip check",
+        "returncode": 0,
+        "stdout": "No broken requirements found.\n",
+        "stderr": ""
+      }
+    },
+    "pytest": {
+      "passed": 105,
+      "old_passed": 71,
+      "new_passed": 34,
+      "failed": 0,
+      "skipped": 0
+    },
+    "integrity": {
+      "initial_sha256": {
+        "bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+        "hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25"
+      },
+      "final_sha256": {
+        "bike-sharing-dataset.zip": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+        "hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+        "day.csv": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be",
+        "Readme.txt": "b92c8628622948bf0828c43a1b315d1517c3d7fd63654730d0dea379b8e88175",
+        "dataset_metadata.json": "bc93dfb69b3df4159bc057baaa59d041fafc6ce50448b73c78b832a480f6ee25"
+      },
+      "identical_bytes": true,
+      "previous_reports_unchanged": true,
+      "requirements_unchanged": true,
+      "application_versions_preserved": 146,
+      "permanent_21_rules_preserved": true
+    },
+    "temporary_files_cleaned": true
+  }
+}

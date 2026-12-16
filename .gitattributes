@@ -1,0 +1,25 @@
+# Publication reproductible : préserver les octets de tous les fichiers, même
+# avec core.autocrlf=true. Les rapports et manifestes contiennent des SHA-256.
+* -text
+
+# Conserver les octets officiels, y compris les fins de ligne, lors des checkouts.
+/data/raw/hour.csv -text
+/data/raw/day.csv -text
+/data/raw/Readme.txt -text
+/data/raw/bike-sharing-dataset.zip -text
+/data/raw/dataset_metadata.json -text
+
+# Les empreintes d'artefacts doivent survivre aux checkouts Windows (core.autocrlf).
+/models/preprocessors/*.json -text
+/data/processed/** -text
+
+# Conserver les signatures de sélection et d'évaluation des phases 6/7.
+/models/trained/*.json -text
+/config/*.json -text
+/src/linear_regression.py -text
+/src/metrics.py -text
+/src/training.py -text
+/src/evaluation.py -text
+/reports/training_summary.json -text
+/reports/evaluation_summary.json -text
+/reports/model_test_predictions.csv -text

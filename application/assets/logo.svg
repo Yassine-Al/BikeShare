@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" role="img" aria-label="BikeShare Demand AI">
+<rect width="56" height="56" x="0" y="12" rx="16" fill="#2563EB"/>
+<g stroke="#FFFFFF" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="14" cy="48" r="9"/><circle cx="42" cy="48" r="9"/>
+<path d="M14 48l10-20 8 20H14l14-13h9l5 13M21 27h7M35 24h7l-5 11"/></g>
+<text x="70" y="37" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#F8FAFC">BikeShare</text>
+<text x="71" y="59" font-family="Arial,sans-serif" font-weight="600" font-size="15" letter-spacing="2" fill="#99F6E4">DEMAND AI</text>
+</svg>

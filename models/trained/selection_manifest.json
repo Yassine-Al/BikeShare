@@ -1,0 +1,202 @@
+{
+  "application_policy": "non_negative",
+  "demand_thresholds_train_only": [
+    34.0,
+    234.0
+  ],
+  "display_policy": "max(0,raw), optional floor(value+0.5); never rounded for metrics",
+  "integrity_sha256": "ea680b554473a74c6a864a86733f665f93c1b94e311d8840e8bb7282455acf71",
+  "locked_at_utc": "2026-12-16T13:34:41.497756+00:00",
+  "locked_files": {
+    "config/feature_spec.json": "ada9ab3ac7ecc86e1048c4f2b419f879e76f4429787320cef00d5562a29a4421",
+    "config/split_spec.json": "5353f0400bba30b837948265d5e695748f47c10b7994033f3543113450176604",
+    "data/processed/V1/test.npy": "aba6440d76fe395389debb7440e2908b95dcbb0623c8a52bba613bd725807e98",
+    "data/processed/V1/train.npy": "2ce5ae55f5dfaa4cf9f73dc54ac66a3479d6f4c64aeee00dcfe637d9ec49fb34",
+    "data/processed/V1/validation.npy": "e40c1981d8e3e2a41aa4805b88039f372ae851169815a3d29896d075f193497b",
+    "data/processed/V2/test.npy": "29a1280ed095d987a9d0f2c70335e9a99658e14dc50a20ea5d500dcffb2cfa7f",
+    "data/processed/V2/train.npy": "e88d7e08d9b60247c2b33c12dd9d906006df164b9c35cd4077cc11334290906c",
+    "data/processed/V2/validation.npy": "3a7ac1380a2997aff1d904c9433f48adcbd150d7288a156f60577f97cbf59508",
+    "data/processed/common/test_rows.json": "aec97f0258eacf37a80afef0436a4fa94c331fb219d4a5f92b01ced205ae5716",
+    "data/processed/common/test_y.npy": "5f9bccf720041439a5716b3dae1939eeefd7a173a57f0c4357d3c715b618631b",
+    "data/processed/common/train_rows.json": "0ef787a500a9433e462459a8aec4f9f6fe2de96c03864172eaeddb358b1f84ad",
+    "data/processed/common/train_y.npy": "33492a4c1e30119325df000091beb5edf898be1c96c4615300295656f402da8b",
+    "data/processed/common/validation_rows.json": "bef644af939af3df388c11394503b6d06987d7e5ae2181817f4d2dbee74f51e2",
+    "data/processed/common/validation_y.npy": "a5f707e7960243d8dcbbf9e1e4af9e199bb63c59ec2de687d065ae1a62e5fe0e",
+    "data/processed/manifest.json": "4d038e16e83d6bfb67d30ae2f159bbcecd7ae50ab18341001b2bbb31d916e3e0",
+    "models/preprocessors/v1.json": "1550ccae3a96e6196ee29d4e3517710b545673eb92168c6b6ceb574cd8d83dd8",
+    "models/preprocessors/v2.json": "0f00a9cf3a8415912765d249e122a7facb8feed5bcde45021572c1e991d1f36a",
+    "models/trained/mean_baseline.json": "8610d6a4687b553b2a5b709f2798153c45ed793b02d826216f3ddbd6845e9ad9",
+    "models/trained/sklearn_v1.json": "db7a03111d0d33c0d543ab11d94f6bbaa6316681c0cbef7cba994271eaa7776a",
+    "models/trained/sklearn_v2.json": "70e504a52a98aeebdce99bd9069d67a41458f0f955c140e6492c50fc32489e79",
+    "models/trained/v1.json": "934af2d07cfeb72196972aaca21876a746b5125be40da5efa49a6e2dd9e41e26",
+    "models/trained/v2.json": "cf05939d0387eb8af7fbebbdd044effa8d861de3dc20878ab247f10d803c6384",
+    "reports/training_summary.json": "fcf7ce0490b6a2c69a06dbb137c8753cd94b1463de4ce2a78f43aaae1c526b46",
+    "src/evaluation.py": "4f3c065af0bc2b6efc7b33b30a924e3c64be3cd604c12aa22d98967d8e9a73c4",
+    "src/linear_regression.py": "9fdad108e24b856cfad1c2d42ba160c82a3cb5c2879a051366b8ebe4b787751e",
+    "src/metrics.py": "19a4151670aefecebf9a1df1f977c0b2c4ea56ce44ea8dbc76bad694479b9ced",
+    "src/training.py": "71f8a8dfba03bba1755dec69748c40e7de73be4c5aaca92d50170a10b7882f22"
+  },
+  "mae_tie_tolerance": 1e-09,
+  "models": {
+    "V1": {
+      "artifact": {
+        "path": "models/trained/v1.json",
+        "sha256": "934af2d07cfeb72196972aaca21876a746b5125be40da5efa49a6e2dd9e41e26"
+      },
+      "feature_names": [
+        "season_2",
+        "season_3",
+        "season_4",
+        "hr",
+        "workingday",
+        "weathersit_2",
+        "weathersit_3",
+        "weathersit_4",
+        "temp",
+        "hum",
+        "windspeed"
+      ],
+      "hyperparameters": {
+        "divergence_factor": 1000000000000.0,
+        "learning_rate": 0.4167204170121289,
+        "max_iterations": 30000,
+        "record_parameter_history": false,
+        "tolerance": 0.001
+      },
+      "preprocessor": {
+        "path": "models/preprocessors/v1.json",
+        "sha256": "1550ccae3a96e6196ee29d4e3517710b545673eb92168c6b6ceb574cd8d83dd8"
+      }
+    },
+    "V2": {
+      "artifact": {
+        "path": "models/trained/v2.json",
+        "sha256": "cf05939d0387eb8af7fbebbdd044effa8d861de3dc20878ab247f10d803c6384"
+      },
+      "feature_names": [
+        "season_2",
+        "season_3",
+        "season_4",
+        "hr_1",
+        "hr_2",
+        "hr_3",
+        "hr_4",
+        "hr_5",
+        "hr_6",
+        "hr_7",
+        "hr_8",
+        "hr_9",
+        "hr_10",
+        "hr_11",
+        "hr_12",
+        "hr_13",
+        "hr_14",
+        "hr_15",
+        "hr_16",
+        "hr_17",
+        "hr_18",
+        "hr_19",
+        "hr_20",
+        "hr_21",
+        "hr_22",
+        "hr_23",
+        "workingday",
+        "weathersit_2",
+        "weathersit_3",
+        "weathersit_4",
+        "temp",
+        "hum",
+        "windspeed",
+        "hr_1_x_workingday",
+        "hr_2_x_workingday",
+        "hr_3_x_workingday",
+        "hr_4_x_workingday",
+        "hr_5_x_workingday",
+        "hr_6_x_workingday",
+        "hr_7_x_workingday",
+        "hr_8_x_workingday",
+        "hr_9_x_workingday",
+        "hr_10_x_workingday",
+        "hr_11_x_workingday",
+        "hr_12_x_workingday",
+        "hr_13_x_workingday",
+        "hr_14_x_workingday",
+        "hr_15_x_workingday",
+        "hr_16_x_workingday",
+        "hr_17_x_workingday",
+        "hr_18_x_workingday",
+        "hr_19_x_workingday",
+        "hr_20_x_workingday",
+        "hr_21_x_workingday",
+        "hr_22_x_workingday",
+        "hr_23_x_workingday"
+      ],
+      "hyperparameters": {
+        "divergence_factor": 1000000000000.0,
+        "learning_rate": 0.40332418321698604,
+        "max_iterations": 30000,
+        "record_parameter_history": false,
+        "tolerance": 0.001
+      },
+      "preprocessor": {
+        "path": "models/preprocessors/v2.json",
+        "sha256": "0f00a9cf3a8415912765d249e122a7facb8feed5bcde45021572c1e991d1f36a"
+      }
+    }
+  },
+  "refit_train_validation": false,
+  "report_models": [
+    "Mean Baseline",
+    "V1",
+    "V2",
+    "sklearn_V1",
+    "sklearn_V2"
+  ],
+  "reported_output_policies": [
+    "raw",
+    "non_negative"
+  ],
+  "schema_version": "1.0",
+  "selected_model": "V2",
+  "selection_criterion": "validation.raw.mae",
+  "status": "LOCKED_BEFORE_TEST",
+  "temporal_window_fixed_before_test": {
+    "end": "2012-09-19",
+    "start": "2012-09-13"
+  },
+  "test_targets_loaded": false,
+  "validation_scores": {
+    "V1": {
+      "n": 2616,
+      "negative_count": 0,
+      "non_negative": {
+        "mae": 142.74449963591792,
+        "mse": 40793.524892970316,
+        "r2": 0.18578910248727043,
+        "rmse": 201.97406985296482
+      },
+      "raw": {
+        "mae": 142.74449963591792,
+        "mse": 40793.524892970316,
+        "r2": 0.18578910248727043,
+        "rmse": 201.97406985296482
+      }
+    },
+    "V2": {
+      "n": 2616,
+      "negative_count": 26,
+      "non_negative": {
+        "mae": 98.65763677012728,
+        "mse": 18584.46829795933,
+        "r2": 0.6290667047679942,
+        "rmse": 136.32486309532584
+      },
+      "raw": {
+        "mae": 98.82475410816173,
+        "mse": 18594.172510917007,
+        "r2": 0.6288730153047115,
+        "rmse": 136.36045068463585
+      }
+    }
+  }
+}
